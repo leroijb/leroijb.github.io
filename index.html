@@ -242,6 +242,46 @@
             line-height: 1.7;
         }
 
+        /* Central research question */
+
+        .research-question {
+            background: linear-gradient(
+                135deg,
+                var(--navy),
+                var(--dark-teal)
+            );
+            color: var(--white);
+            border-radius: 8px;
+            padding: 55px 60px;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .research-question h2 {
+            color: var(--light-teal);
+            font-size: 14px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin: 0;
+        }
+
+        .question-divider {
+            width: 45px;
+            height: 3px;
+            background-color: var(--light-teal);
+            margin: 20px auto 25px;
+        }
+
+        .research-question p {
+            color: var(--white);
+            font-size: clamp(22px, 3vw, 32px);
+            font-weight: 500;
+            line-height: 1.5;
+            max-width: 950px;
+            margin: 0 auto;
+        }
+
         /* Typography */
 
         h1 {
@@ -295,6 +335,18 @@
 
             .legend-item {
                 font-size: 12px;
+            }
+
+            .research-question {
+                padding: 35px 25px;
+            }
+
+            .research-question h2 {
+                font-size: 12px;
+            }
+
+            .research-question p {
+                font-size: 22px;
             }
         }
 
@@ -503,16 +555,12 @@
 
                         <text x="190" y="25"
                               fill="#A44343">
-
                             Impaired Glucose Oxidation
-
                         </text>
 
                         <text x="530" y="25"
                               fill="#287E78">
-
                             Ketogenic Bypass
-
                         </text>
 
                     </g>
@@ -523,19 +571,13 @@
                        stroke="#A6B6BF"
                        stroke-width="1.2">
 
-                        <!-- Glucose -->
-
                         <rect x="110" y="45"
                               width="160" height="38"
                               rx="6"/>
 
-                        <!-- Cytosolic pyruvate -->
-
                         <rect x="110" y="120"
                               width="160" height="38"
                               rx="6"/>
-
-                        <!-- Mitochondrial pyruvate -->
 
                         <rect x="110" y="240"
                               width="160" height="38"
@@ -583,9 +625,7 @@
                           font-family="Arial"
                           font-size="12"
                           fill="#647984">
-
                         Glycolysis
-
                     </text>
 
                     <!-- Lactate production -->
@@ -601,9 +641,7 @@
                           font-size="14"
                           text-anchor="middle"
                           fill="#A44343">
-
                         Lactate
-
                     </text>
 
                     <path d="M110 139 H90"
@@ -617,9 +655,7 @@
                           font-size="11"
                           text-anchor="middle"
                           fill="#A44343">
-
                         LDH
-
                     </text>
 
                     <!-- Impaired PDH pathway -->
@@ -643,9 +679,7 @@
                           font-weight="bold"
                           text-anchor="middle"
                           fill="#A44343">
-
                         PDH Complex
-
                     </text>
 
                     <text x="190" y="349"
@@ -653,9 +687,7 @@
                           font-size="12"
                           text-anchor="middle"
                           fill="#A44343">
-
                         Reduced activity
-
                     </text>
 
                     <!-- PDH inhibition symbol -->
@@ -672,25 +704,17 @@
                        stroke="#78B5A5"
                        stroke-width="1.2">
 
-                        <!-- Beta-hydroxybutyrate -->
-
                         <rect x="440" y="45"
                               width="180" height="38"
                               rx="6"/>
-
-                        <!-- Mitochondrial beta-hydroxybutyrate -->
 
                         <rect x="440" y="240"
                               width="180" height="38"
                               rx="6"/>
 
-                        <!-- Acetoacetate -->
-
                         <rect x="440" y="310"
                               width="180" height="38"
                               rx="6"/>
-
-                        <!-- Acetoacetyl-CoA -->
 
                         <rect x="440" y="380"
                               width="180" height="38"
@@ -766,13 +790,9 @@
                        stroke="#287E78"
                        stroke-width="1.5">
 
-                        <!-- Acetyl-CoA -->
-
                         <rect x="280" y="426"
                               width="160" height="38"
                               rx="6"/>
-
-                        <!-- TCA cycle -->
 
                         <rect x="280" y="492"
                               width="160" height="38"
@@ -824,18 +844,14 @@
                           font-family="Arial"
                           font-size="12"
                           fill="#287E78">
-
                         NADH / FADH₂
-
                     </text>
 
                     <text x="373" y="566"
                           font-family="Arial"
                           font-size="12"
                           fill="#287E78">
-
                         Oxidative phosphorylation
-
                     </text>
 
                     <!-- ATP production -->
@@ -852,9 +868,7 @@
                           font-weight="bold"
                           text-anchor="middle"
                           fill="#FFFFFF">
-
                         ATP Production
-
                     </text>
 
                 </svg>
@@ -889,20 +903,37 @@
 
                 </div>
 
-                <!-- Figure caption -->
+                <!-- Temporary figure caption -->
 
-               <figcaption class="figure-caption">
+                <figcaption class="figure-caption">
 
-    <strong>Figure 1.</strong>
-    Lorem ipsum dolor sit amet, consectetur
-    adipiscing elit. Sed do eiusmod tempor
-    incididunt ut labore et dolore magna aliqua.
-    Ut enim ad minim veniam, quis nostrud
-    exercitation ullamco laboris.
+                    <strong>Figure 1.</strong>
+                    Lorem ipsum dolor sit amet, consectetur
+                    adipiscing elit. Sed do eiusmod tempor
+                    incididunt ut labore et dolore magna aliqua.
+                    Ut enim ad minim veniam, quis nostrud
+                    exercitation ullamco laboris.
 
-</figcaption>
+                </figcaption>
 
             </figure>
+
+        </section>
+
+        <!-- Central research question -->
+
+        <section class="research-question">
+
+            <h2>Central Research Question</h2>
+
+            <div class="question-divider"></div>
+
+            <p>
+                How does ketone body metabolism bypass the
+                pyruvate dehydrogenase complex in PDCD to
+                restore mitochondrial acetyl-CoA production
+                and ATP synthesis?
+            </p>
 
         </section>
 

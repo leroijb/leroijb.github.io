@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -95,6 +96,35 @@
             margin: 30px auto 0;
         }
 
+        /* Authors */
+
+        .authors {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px 15px;
+            color: #D1E0E7;
+            font-size: 16px;
+            font-weight: 400;
+            margin-top: 25px;
+        }
+
+        .author-separator {
+            color: var(--light-teal);
+        }
+
+        @media (max-width: 600px) {
+            .authors {
+                flex-direction: column;
+                gap: 5px;
+            }
+
+            .author-separator {
+                display: none;
+            }
+        }
+
         /* Main content */
 
         main {
@@ -134,7 +164,7 @@
     <header class="title-banner">
 
         <div class="course-label">
-            McMaster University | BIOCHEM 3D03
+            Biochemistry and Biomedical Sciences | BIOCHEM 3D03
         </div>
 
         <h1>
@@ -143,6 +173,26 @@
         </h1>
 
         <div class="title-divider"></div>
+
+        <!-- Project authors -->
+
+        <div class="authors">
+
+            <span>Benjamin LeRoij</span>
+
+            <span class="author-separator">·</span>
+
+            <span>Benjamin Goldenberg</span>
+
+            <span class="author-separator">·</span>
+
+            <span>Daniel Tsay</span>
+
+            <span class="author-separator">·</span>
+
+            <span>Lindsay Ngo</span>
+
+        </div>
 
     </header>
 
@@ -157,3 +207,4 @@
 </body>
 
 </html>
+

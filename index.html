@@ -8,607 +8,7 @@
 
     <title>Ketogenic Metabolic Bypass in PDCD</title>
 
-    <style>
-
-        /* Colour palette */
-
-        :root {
-            --navy: #102B38;
-            --dark-teal: #153D4B;
-            --teal: #287E78;
-            --light-teal: #91D5C9;
-            --background: #F4F7F8;
-            --white: #FFFFFF;
-            --text: #263B45;
-            --border: #DCE5E8;
-        }
-
-        /* General page design */
-
-        body {
-            margin: 0;
-            font-family: Arial, Helvetica, sans-serif;
-            background: var(--background);
-            color: var(--text);
-            line-height: 1.7;
-        }
-
-        /* Navigation bar */
-
-        nav {
-            background: var(--navy);
-            padding: 20px 5%;
-            border-bottom: 4px solid var(--teal);
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 15px 25px;
-        }
-
-        nav a {
-            color: var(--white);
-            text-decoration: none;
-            font-size: 14px;
-            font-weight: 500;
-            transition: color 0.2s;
-        }
-
-        nav a:hover,
-        nav a.active {
-            color: var(--light-teal);
-        }
-
-        /* Title banner */
-
-        .title-banner {
-            background: linear-gradient(
-                135deg,
-                var(--navy),
-                var(--dark-teal)
-            );
-            color: var(--white);
-            text-align: center;
-            padding: 65px 8%;
-        }
-
-        .course-label {
-            color: var(--light-teal);
-            font-size: 13px;
-            font-weight: bold;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-            margin-bottom: 20px;
-        }
-
-        .title-banner h1 {
-            color: var(--white);
-            font-size: clamp(28px, 4vw, 48px);
-            line-height: 1.3;
-            max-width: 1100px;
-            margin: 0 auto;
-        }
-
-        .title-divider {
-            width: 65px;
-            height: 3px;
-            background: var(--light-teal);
-            margin: 30px auto 0;
-        }
-
-        /* Authors */
-
-        .authors {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 8px 15px;
-            color: #D1E0E7;
-            font-size: 16px;
-            font-weight: 400;
-            margin-top: 25px;
-        }
-
-        .author-separator {
-            color: var(--light-teal);
-        }
-
-        /* Main content */
-
-        main {
-            max-width: 1200px;
-            margin: auto;
-            padding: 40px 5%;
-        }
-
-        /* Project overview and illustration */
-
-        .overview,
-        .illustration {
-            background: var(--white);
-            border: 1px solid var(--border);
-            border-radius: 8px;
-            padding: 40px 50px;
-            margin-bottom: 30px;
-        }
-
-        .overview h2,
-        .illustration h2,
-        .explore h2 {
-            color: var(--navy);
-            font-size: 30px;
-            line-height: 1.3;
-            margin: 0;
-        }
-
-        .section-divider {
-            width: 50px;
-            height: 3px;
-            background: var(--teal);
-            margin: 15px 0 25px;
-        }
-
-        .overview p {
-            font-size: 17px;
-            line-height: 1.9;
-            margin: 0 0 20px;
-        }
-
-        .overview p:last-child {
-            margin-bottom: 0;
-        }
-
-        /* Metabolic illustration */
-
-        .illustration h2 {
-            text-align: center;
-        }
-
-        .illustration-subtitle {
-            color: #647984;
-            font-size: 16px;
-            text-align: center;
-            margin: 10px 0 30px;
-        }
-
-        .pathway-diagram {
-            max-width: 850px;
-            margin: 0 auto;
-        }
-
-        .pathway-diagram svg {
-            display: block;
-            width: 100%;
-            height: auto;
-        }
-
-        /* Figure legend */
-
-        .figure-legend {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 15px 30px;
-            margin-top: 25px;
-        }
-
-        .legend-item {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            font-size: 14px;
-        }
-
-        .legend-colour {
-            width: 12px;
-            height: 12px;
-            border-radius: 2px;
-        }
-
-        .legend-red {
-            background: #B44B4B;
-        }
-
-        .legend-green {
-            background: #287E78;
-        }
-
-        .legend-grey {
-            background: #647984;
-        }
-
-        /* Figure caption */
-
-        .figure-caption {
-            border-top: 1px solid var(--border);
-            margin-top: 25px;
-            padding-top: 20px;
-            color: #52636C;
-            font-size: 14px;
-            line-height: 1.7;
-        }
-
-        /* Central research question */
-
-        .research-question {
-            background: linear-gradient(
-                135deg,
-                var(--navy),
-                var(--dark-teal)
-            );
-            color: var(--white);
-            border-radius: 8px;
-            padding: 55px 60px;
-            margin-bottom: 30px;
-            text-align: center;
-        }
-
-        .research-question h2 {
-            color: var(--light-teal);
-            font-size: 14px;
-            font-weight: bold;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-            margin: 0;
-        }
-
-        .question-divider {
-            width: 45px;
-            height: 3px;
-            background: var(--light-teal);
-            margin: 20px auto 25px;
-        }
-
-        .research-question p {
-            color: var(--white);
-            font-size: clamp(22px, 3vw, 32px);
-            font-weight: 500;
-            line-height: 1.5;
-            max-width: 950px;
-            margin: 0 auto;
-        }
-
-        /* Explore the Research */
-
-        .explore {
-            margin: 40px 0 30px;
-        }
-
-        .explore-intro {
-            color: #52636C;
-            margin: 0 0 25px;
-        }
-
-        /* Topic card grid */
-
-        .topic-grid {
-            display: grid;
-            grid-template-columns: repeat(3, minmax(0, 1fr));
-            gap: 20px;
-        }
-
-        /* Individual topic cards */
-
-        .topic-card {
-            display: flex;
-            flex-direction: column;
-            gap: 14px;
-            background: var(--white);
-            border: 1px solid var(--border);
-            border-radius: 8px;
-            padding: 25px;
-            text-decoration: none;
-            color: var(--text);
-            transition:
-                transform 0.2s,
-                border-color 0.2s,
-                box-shadow 0.2s;
-        }
-
-        .topic-card:hover,
-        .topic-card:focus-visible {
-            transform: translateY(-4px);
-            border-color: var(--teal);
-            box-shadow: 0 8px 20px #102b3812;
-        }
-
-        .topic-card:focus-visible {
-            outline: 2px solid var(--teal);
-            outline-offset: 3px;
-        }
-
-        /* Card icons and numbering */
-
-        .card-top {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-        }
-
-        .topic-icon {
-            width: 44px;
-            height: 44px;
-            border-radius: 8px;
-            background: #E0F2EB;
-            color: var(--teal);
-            display: grid;
-            place-items: center;
-            flex-shrink: 0;
-        }
-
-        .topic-icon svg {
-            width: 24px;
-            height: 24px;
-            fill: none;
-            stroke: currentColor;
-            stroke-width: 1.7;
-            stroke-linecap: round;
-            stroke-linejoin: round;
-        }
-
-        .topic-number {
-            color: #647984;
-            font-size: 14px;
-        }
-
-        /* Card typography */
-
-        .topic-card h3 {
-            color: var(--navy);
-            font-size: 19px;
-            line-height: 1.4;
-            margin: 0;
-        }
-
-        .topic-card p {
-            color: #52636C;
-            font-size: 15px;
-            margin: 0;
-        }
-
-        .topic-link {
-            color: var(--teal);
-            font-size: 14px;
-            font-weight: bold;
-            margin-top: auto;
-        }
-
-        /* Full-width conclusion card */
-
-        .conclusion-card {
-            grid-column: 1 / -1;
-            flex-direction: row;
-            align-items: center;
-            gap: 20px;
-        }
-
-        .conclusion-copy {
-            flex: 1;
-        }
-
-        .conclusion-card .topic-link {
-            margin: 0;
-            font-size: 22px;
-        }
-
-        /* Website footer */
-
-        footer {
-            background: var(--navy);
-            color: #D1E0E7;
-            border-top: 4px solid var(--teal);
-            padding: 45px 5% 20px;
-        }
-
-        .footer-container {
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-
-        .footer-content {
-            display: grid;
-            grid-template-columns: 2fr 1fr;
-            gap: 50px;
-            padding-bottom: 30px;
-        }
-
-        .footer-label {
-            color: var(--light-teal);
-            font-size: 12px;
-            font-weight: bold;
-            letter-spacing: 1.5px;
-            text-transform: uppercase;
-            margin-bottom: 15px;
-        }
-
-        .footer-title {
-            color: var(--white);
-            font-size: 21px;
-            font-weight: bold;
-            line-height: 1.4;
-            margin: 0 0 15px;
-        }
-
-        .footer-content p {
-            color: #D1E0E7;
-            font-size: 14px;
-            line-height: 1.8;
-            margin: 0;
-        }
-
-        .footer-authors {
-            list-style: none;
-            padding: 0;
-            margin: 0;
-        }
-
-        .footer-authors li {
-            font-size: 14px;
-            line-height: 1.9;
-        }
-
-        .footer-bottom {
-            border-top: 1px solid #36515E;
-            padding-top: 20px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 15px;
-        }
-
-        .footer-bottom p {
-            font-size: 13px;
-            color: #D1E0E7;
-            margin: 0;
-        }
-
-        .footer-links {
-            display: flex;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 25px;
-        }
-
-        .footer-links a {
-            color: var(--light-teal);
-            text-decoration: none;
-            font-size: 13px;
-            transition: color 0.2s;
-        }
-
-        .footer-links a:hover {
-            color: var(--white);
-            text-decoration: underline;
-        }
-
-        /* General typography */
-
-        h1 {
-            color: var(--navy);
-            font-size: 36px;
-            line-height: 1.3;
-        }
-
-        p {
-            font-size: 17px;
-        }
-
-        html {
-            scroll-behavior: smooth;
-        }
-
-        /* Tablet design */
-
-        @media (max-width: 900px) {
-
-            .topic-grid {
-                grid-template-columns: repeat(2, minmax(0, 1fr));
-            }
-
-        }
-
-        /* Mobile design */
-
-        @media (max-width: 600px) {
-
-            .authors {
-                flex-direction: column;
-                gap: 5px;
-            }
-
-            .author-separator {
-                display: none;
-            }
-
-            nav {
-                gap: 12px 18px;
-            }
-
-            nav a {
-                font-size: 13px;
-            }
-
-            .overview,
-            .illustration {
-                padding: 25px;
-            }
-
-            .overview h2,
-            .illustration h2,
-            .explore h2 {
-                font-size: 25px;
-            }
-
-            .overview p {
-                font-size: 16px;
-            }
-
-            .figure-legend {
-                gap: 10px 15px;
-            }
-
-            .legend-item {
-                font-size: 12px;
-            }
-
-            .research-question {
-                padding: 35px 25px;
-            }
-
-            .research-question h2 {
-                font-size: 12px;
-            }
-
-            .research-question p {
-                font-size: 22px;
-            }
-
-            .topic-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .topic-card {
-                padding: 20px;
-            }
-
-            .footer-content {
-                grid-template-columns: 1fr;
-                gap: 30px;
-            }
-
-            .footer-bottom {
-                flex-direction: column;
-                align-items: flex-start;
-            }
-
-            .footer-title {
-                font-size: 19px;
-            }
-
-        }
-
-        /* Accessibility */
-
-        @media (prefers-reduced-motion: reduce) {
-
-            html {
-                scroll-behavior: auto;
-            }
-
-            .topic-card {
-                transition: none;
-            }
-
-            .topic-card:hover {
-                transform: none;
-            }
-
-        }
-
-    </style>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body id="top">
@@ -659,15 +59,12 @@
         <div class="authors">
 
             <span>Benjamin Goldenberg</span>
-
             <span class="author-separator">·</span>
 
             <span>Benjamin LeRoij</span>
-
             <span class="author-separator">·</span>
 
             <span>Lindsay Ngo</span>
-
             <span class="author-separator">·</span>
 
             <span>Daniel Tsay</span>
@@ -687,8 +84,6 @@
             <h2>Project Overview</h2>
 
             <div class="section-divider"></div>
-
-            <!-- Temporary placeholder text -->
 
             <p>
                 Test test test test test test test test test test
@@ -747,10 +142,8 @@
                                 refX="6"
                                 refY="3.5"
                                 orient="auto">
-
                             <path d="M0 0 L7 3.5 L0 7 Z"
                                   fill="#647984"/>
-
                         </marker>
 
                         <marker id="arrow-green"
@@ -759,10 +152,8 @@
                                 refX="6"
                                 refY="3.5"
                                 orient="auto">
-
                             <path d="M0 0 L7 3.5 L0 7 Z"
                                   fill="#287E78"/>
-
                         </marker>
 
                         <marker id="arrow-red"
@@ -771,10 +162,8 @@
                                 refX="6"
                                 refY="3.5"
                                 orient="auto">
-
                             <path d="M0 0 L7 3.5 L0 7 Z"
                                   fill="#B44B4B"/>
-
                         </marker>
 
                     </defs>
@@ -796,13 +185,9 @@
                        font-weight="bold"
                        fill="#657D83">
 
-                        <text x="30" y="183">
-                            CYTOSOL
-                        </text>
+                        <text x="30" y="183">CYTOSOL</text>
 
-                        <text x="30" y="218">
-                            MITOCHONDRION
-                        </text>
+                        <text x="30" y="218">MITOCHONDRION</text>
 
                     </g>
 
@@ -813,13 +198,11 @@
                        font-weight="bold"
                        text-anchor="middle">
 
-                        <text x="190" y="25"
-                              fill="#A44343">
+                        <text x="190" y="25" fill="#A44343">
                             Impaired Glucose Oxidation
                         </text>
 
-                        <text x="530" y="25"
-                              fill="#287E78">
+                        <text x="530" y="25" fill="#287E78">
                             Ketogenic Bypass
                         </text>
 
@@ -832,16 +215,13 @@
                        stroke-width="1.2">
 
                         <rect x="110" y="45"
-                              width="160" height="38"
-                              rx="6"/>
+                              width="160" height="38" rx="6"/>
 
                         <rect x="110" y="120"
-                              width="160" height="38"
-                              rx="6"/>
+                              width="160" height="38" rx="6"/>
 
                         <rect x="110" y="240"
-                              width="160" height="38"
-                              rx="6"/>
+                              width="160" height="38" rx="6"/>
 
                     </g>
 
@@ -852,17 +232,11 @@
                        text-anchor="middle"
                        fill="#263B45">
 
-                        <text x="190" y="69">
-                            Glucose
-                        </text>
+                        <text x="190" y="69">Glucose</text>
 
-                        <text x="190" y="144">
-                            Pyruvate
-                        </text>
+                        <text x="190" y="144">Pyruvate</text>
 
-                        <text x="190" y="264">
-                            Pyruvate
-                        </text>
+                        <text x="190" y="264">Pyruvate</text>
 
                     </g>
 
@@ -878,8 +252,6 @@
                         <path d="M190 158 V240"/>
 
                     </g>
-
-                    <!-- Glycolysis label -->
 
                     <text x="202" y="105"
                           font-family="Arial"
@@ -965,20 +337,16 @@
                        stroke-width="1.2">
 
                         <rect x="440" y="45"
-                              width="180" height="38"
-                              rx="6"/>
+                              width="180" height="38" rx="6"/>
 
                         <rect x="440" y="240"
-                              width="180" height="38"
-                              rx="6"/>
+                              width="180" height="38" rx="6"/>
 
                         <rect x="440" y="310"
-                              width="180" height="38"
-                              rx="6"/>
+                              width="180" height="38" rx="6"/>
 
                         <rect x="440" y="380"
-                              width="180" height="38"
-                              rx="6"/>
+                              width="180" height="38" rx="6"/>
 
                     </g>
 
@@ -1030,17 +398,11 @@
                        font-size="12"
                        fill="#287E78">
 
-                        <text x="542" y="299">
-                            BDH1
-                        </text>
+                        <text x="542" y="299">BDH1</text>
 
-                        <text x="542" y="369">
-                            SCOT
-                        </text>
+                        <text x="542" y="369">SCOT</text>
 
-                        <text x="540" y="438">
-                            Thiolase
-                        </text>
+                        <text x="540" y="438">Thiolase</text>
 
                     </g>
 
@@ -1051,16 +413,12 @@
                        stroke-width="1.5">
 
                         <rect x="280" y="426"
-                              width="160" height="38"
-                              rx="6"/>
+                              width="160" height="38" rx="6"/>
 
                         <rect x="280" y="492"
-                              width="160" height="38"
-                              rx="6"/>
+                              width="160" height="38" rx="6"/>
 
                     </g>
-
-                    <!-- Impaired contribution to acetyl-CoA -->
 
                     <path d="M280 420 V426"
                           stroke="#B44B4B"
@@ -1075,13 +433,9 @@
                        text-anchor="middle"
                        fill="#263B45">
 
-                        <text x="360" y="450">
-                            Acetyl-CoA
-                        </text>
+                        <text x="360" y="450">Acetyl-CoA</text>
 
-                        <text x="360" y="516">
-                            TCA Cycle
-                        </text>
+                        <text x="360" y="516">TCA Cycle</text>
 
                     </g>
 
@@ -1098,7 +452,7 @@
 
                     </g>
 
-                    <!-- Oxidative phosphorylation label -->
+                    <!-- Oxidative phosphorylation -->
 
                     <text x="373" y="550"
                           font-family="Arial"
@@ -1154,7 +508,7 @@
 
                 </div>
 
-                <!-- Temporary figure caption -->
+                <!-- Figure caption -->
 
                 <figcaption class="figure-caption">
 
@@ -1258,16 +612,13 @@
                                  aria-hidden="true">
 
                                 <rect x="9" y="2"
-                                      width="6" height="6"
-                                      rx="1"/>
+                                      width="6" height="6" rx="1"/>
 
                                 <rect x="2" y="16"
-                                      width="6" height="6"
-                                      rx="1"/>
+                                      width="6" height="6" rx="1"/>
 
                                 <rect x="16" y="16"
-                                      width="6" height="6"
-                                      rx="1"/>
+                                      width="6" height="6" rx="1"/>
 
                                 <path d="M12 8v4
                                          M5 16v-4h14v4"/>
@@ -1531,9 +882,7 @@
                         Department of Biochemistry and Biomedical Sciences
                     </p>
 
-                    <p>
-                        McMaster University
-                    </p>
+                    <p>McMaster University</p>
 
                 </div>
 
@@ -1565,9 +914,7 @@
 
             <div class="footer-bottom">
 
-                <p>
-                    Fall 2026 | McMaster University
-                </p>
+                <p>Fall 2026 | McMaster University</p>
 
                 <div class="footer-links">
 
@@ -1590,4 +937,3 @@
 </body>
 
 </html>
-

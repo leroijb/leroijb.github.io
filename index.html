@@ -20,6 +20,7 @@
             --background: #F4F7F8;
             --white: #FFFFFF;
             --text: #263B45;
+            --border: #DCE5E8;
         }
 
         /* General page design */
@@ -116,7 +117,64 @@
             color: var(--light-teal);
         }
 
+        /* Main content */
+
+        main {
+            max-width: 1200px;
+            margin: auto;
+            padding: 40px 5%;
+        }
+
+        /* Project overview */
+
+        .overview {
+            background-color: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 40px 50px;
+            margin-bottom: 30px;
+        }
+
+        .overview h2 {
+            color: var(--navy);
+            font-size: 30px;
+            line-height: 1.3;
+            margin: 0;
+        }
+
+        .section-divider {
+            width: 50px;
+            height: 3px;
+            background-color: var(--teal);
+            margin: 15px 0 25px;
+        }
+
+        .overview p {
+            font-size: 17px;
+            line-height: 1.9;
+            margin: 0 0 20px;
+        }
+
+        .overview p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* Typography */
+
+        h1 {
+            color: var(--navy);
+            font-size: 36px;
+            line-height: 1.3;
+        }
+
+        p {
+            font-size: 17px;
+        }
+
+        /* Mobile design */
+
         @media (max-width: 600px) {
+
             .authors {
                 flex-direction: column;
                 gap: 5px;
@@ -133,26 +191,18 @@
             nav a {
                 font-size: 13px;
             }
-        }
 
-        /* Main content */
+            .overview {
+                padding: 25px;
+            }
 
-        main {
-            max-width: 1200px;
-            margin: auto;
-            padding: 40px 5%;
-        }
+            .overview h2 {
+                font-size: 25px;
+            }
 
-        /* Typography */
-
-        h1 {
-            color: var(--navy);
-            font-size: 36px;
-            line-height: 1.3;
-        }
-
-        p {
-            font-size: 17px;
+            .overview p {
+                font-size: 16px;
+            }
         }
 
     </style>
@@ -225,7 +275,33 @@
 
     <main>
 
-        <p>Welcome to my research website.</p>
+        <!-- Project overview -->
+
+        <section class="overview">
+
+            <h2>Project Overview</h2>
+
+            <div class="section-divider"></div>
+
+            <!-- Temporary placeholder text -->
+
+            <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing
+                elit. Sed do eiusmod tempor incididunt ut labore
+                et dolore magna aliqua. Ut enim ad minim veniam,
+                quis nostrud exercitation ullamco laboris nisi
+                ut aliquip ex ea commodo consequat.
+            </p>
+
+            <p>
+                Duis aute irure dolor in reprehenderit in voluptate
+                velit esse cillum dolore eu fugiat nulla pariatur.
+                Excepteur sint occaecat cupidatat non proident,
+                sunt in culpa qui officia deserunt mollit anim
+                id est laborum.
+            </p>
+
+        </section>
 
     </main>
 

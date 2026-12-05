@@ -1,1 +1,672 @@
 
+/* =========================================
+   BIOCHEM 3D03 | My Way Project
+   Shared Website Stylesheet
+   ========================================= */
+
+
+/* 1. Colour palette */
+
+:root {
+    --navy: #102B38;
+    --dark-teal: #153D4B;
+    --teal: #287E78;
+    --light-teal: #91D5C9;
+    --background: #F4F7F8;
+    --white: #FFFFFF;
+    --text: #263B45;
+    --border: #DCE5E8;
+}
+
+
+/* 2. General page design */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+h1 {
+    color: var(--navy);
+    font-size: 36px;
+    line-height: 1.3;
+}
+
+p {
+    font-size: 17px;
+}
+
+
+/* 3. Navigation bar */
+
+nav {
+    background: var(--navy);
+    padding: 20px 5%;
+    border-bottom: 4px solid var(--teal);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px 25px;
+}
+
+nav a {
+    color: var(--white);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+nav a:hover,
+nav a.active {
+    color: var(--light-teal);
+}
+
+
+/* 4. Homepage title banner */
+
+.title-banner {
+    background: linear-gradient(
+        135deg,
+        var(--navy),
+        var(--dark-teal)
+    );
+    color: var(--white);
+    text-align: center;
+    padding: 65px 8%;
+}
+
+.course-label {
+    color: var(--light-teal);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.title-banner h1 {
+    color: var(--white);
+    font-size: clamp(28px, 4vw, 48px);
+    line-height: 1.3;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.title-divider {
+    width: 65px;
+    height: 3px;
+    background: var(--light-teal);
+    margin: 30px auto 0;
+}
+
+
+/* 5. Subpage title banners */
+
+.subpage .title-banner {
+    padding: 50px 8%;
+}
+
+.subpage .title-banner h1 {
+    font-size: clamp(28px, 4vw, 42px);
+}
+
+
+/* 6. Project authors */
+
+.authors {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px 15px;
+    color: #D1E0E7;
+    font-size: 16px;
+    font-weight: 400;
+    margin-top: 25px;
+}
+
+.author-separator {
+    color: var(--light-teal);
+}
+
+
+/* 7. Main content */
+
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 40px 5%;
+}
+
+
+/* 8. Project overview and illustration panels */
+
+.overview,
+.illustration {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 40px 50px;
+    margin-bottom: 30px;
+}
+
+.overview h2,
+.illustration h2,
+.explore h2 {
+    color: var(--navy);
+    font-size: 30px;
+    line-height: 1.3;
+    margin: 0;
+}
+
+.section-divider {
+    width: 50px;
+    height: 3px;
+    background: var(--teal);
+    margin: 15px 0 25px;
+}
+
+.overview p {
+    font-size: 17px;
+    line-height: 1.9;
+    margin: 0 0 20px;
+}
+
+.overview p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* 9. Metabolic pathway illustration */
+
+.illustration h2 {
+    text-align: center;
+}
+
+.illustration-subtitle {
+    color: #647984;
+    font-size: 16px;
+    text-align: center;
+    margin: 10px 0 30px;
+}
+
+.pathway-diagram {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.pathway-diagram svg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+
+/* 10. Figure legend */
+
+.figure-legend {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px 30px;
+    margin-top: 25px;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+}
+
+.legend-colour {
+    width: 12px;
+    height: 12px;
+    border-radius: 2px;
+}
+
+.legend-red {
+    background: #B44B4B;
+}
+
+.legend-green {
+    background: #287E78;
+}
+
+.legend-grey {
+    background: #647984;
+}
+
+
+/* 11. Figure captions */
+
+.figure-caption {
+    border-top: 1px solid var(--border);
+    margin-top: 25px;
+    padding-top: 20px;
+    color: #52636C;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+/* 12. Central research question */
+
+.research-question {
+    background: linear-gradient(
+        135deg,
+        var(--navy),
+        var(--dark-teal)
+    );
+    color: var(--white);
+    border-radius: 8px;
+    padding: 55px 60px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.research-question h2 {
+    color: var(--light-teal);
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.question-divider {
+    width: 45px;
+    height: 3px;
+    background: var(--light-teal);
+    margin: 20px auto 25px;
+}
+
+.research-question p {
+    color: var(--white);
+    font-size: clamp(22px, 3vw, 32px);
+    font-weight: 500;
+    line-height: 1.5;
+    max-width: 950px;
+    margin: 0 auto;
+}
+
+
+/* 13. Explore the Research */
+
+.explore {
+    margin: 40px 0 30px;
+}
+
+.explore-intro {
+    color: #52636C;
+    margin: 0 0 25px;
+}
+
+
+/* 14. Topic card grid */
+
+.topic-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+
+/* 15. Individual topic cards */
+
+.topic-card {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 25px;
+    text-decoration: none;
+    color: var(--text);
+    transition:
+        transform 0.2s,
+        border-color 0.2s,
+        box-shadow 0.2s;
+}
+
+.topic-card:hover,
+.topic-card:focus-visible {
+    transform: translateY(-4px);
+    border-color: var(--teal);
+    box-shadow: 0 8px 20px #102b3812;
+}
+
+.topic-card:focus-visible {
+    outline: 2px solid var(--teal);
+    outline-offset: 3px;
+}
+
+
+/* 16. Topic card icons and numbering */
+
+.card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.topic-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 8px;
+    background: #E0F2EB;
+    color: var(--teal);
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+}
+
+.topic-icon svg {
+    width: 24px;
+    height: 24px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.topic-number {
+    color: #647984;
+    font-size: 14px;
+}
+
+
+/* 17. Topic card typography */
+
+.topic-card h3 {
+    color: var(--navy);
+    font-size: 19px;
+    line-height: 1.4;
+    margin: 0;
+}
+
+.topic-card p {
+    color: #52636C;
+    font-size: 15px;
+    margin: 0;
+}
+
+.topic-link {
+    color: var(--teal);
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: auto;
+}
+
+
+/* 18. Conclusion and Future Directions card */
+
+.conclusion-card {
+    grid-column: 1 / -1;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+}
+
+.conclusion-copy {
+    flex: 1;
+}
+
+.conclusion-card .topic-link {
+    margin: 0;
+    font-size: 22px;
+}
+
+
+/* 19. Website footer */
+
+footer {
+    background: var(--navy);
+    color: #D1E0E7;
+    border-top: 4px solid var(--teal);
+    padding: 45px 5% 20px;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 50px;
+    padding-bottom: 30px;
+}
+
+.footer-label {
+    color: var(--light-teal);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+.footer-title {
+    color: var(--white);
+    font-size: 21px;
+    font-weight: bold;
+    line-height: 1.4;
+    margin: 0 0 15px;
+}
+
+.footer-content p {
+    color: #D1E0E7;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+
+/* 20. Footer authors */
+
+.footer-authors {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-authors li {
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+
+/* 21. Footer bottom bar */
+
+.footer-bottom {
+    border-top: 1px solid #36515E;
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.footer-bottom p {
+    font-size: 13px;
+    color: #D1E0E7;
+    margin: 0;
+}
+
+.footer-links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.footer-links a {
+    color: var(--light-teal);
+    text-decoration: none;
+    font-size: 13px;
+    transition: color 0.2s;
+}
+
+.footer-links a:hover {
+    color: var(--white);
+    text-decoration: underline;
+}
+
+
+/* =========================================
+   Responsive Website Design
+   ========================================= */
+
+
+/* 22. Tablet design */
+
+@media (max-width: 900px) {
+
+    .topic-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* 23. Mobile design */
+
+@media (max-width: 600px) {
+
+    /* Navigation */
+
+    nav {
+        gap: 12px 18px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+
+    /* Subpage title banner */
+
+    .subpage .title-banner {
+        padding: 40px 6%;
+    }
+
+
+    /* Authors */
+
+    .authors {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .author-separator {
+        display: none;
+    }
+
+
+    /* Content panels */
+
+    .overview,
+    .illustration {
+        padding: 25px;
+    }
+
+    .overview h2,
+    .illustration h2,
+    .explore h2 {
+        font-size: 25px;
+    }
+
+    .overview p {
+        font-size: 16px;
+    }
+
+
+    /* Figure legend */
+
+    .figure-legend {
+        gap: 10px 15px;
+    }
+
+    .legend-item {
+        font-size: 12px;
+    }
+
+
+    /* Research question */
+
+    .research-question {
+        padding: 35px 25px;
+    }
+
+    .research-question h2 {
+        font-size: 12px;
+    }
+
+    .research-question p {
+        font-size: 22px;
+    }
+
+
+    /* Topic cards */
+
+    .topic-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .topic-card {
+        padding: 20px;
+    }
+
+
+    /* Footer */
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .footer-title {
+        font-size: 19px;
+    }
+
+}
+
+
+/* 24. Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    .topic-card {
+        transition: none;
+    }
+
+    .topic-card:hover {
+        transform: none;
+    }
+
+}
+

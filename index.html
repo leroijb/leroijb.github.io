@@ -39,14 +39,16 @@
             padding: 20px 5%;
             border-bottom: 4px solid var(--teal);
             display: flex;
+            justify-content: center;
+            align-items: center;
             flex-wrap: wrap;
-            gap: 30px;
+            gap: 15px 25px;
         }
 
         nav a {
             color: var(--white);
             text-decoration: none;
-            font-size: 16px;
+            font-size: 14px;
             font-weight: 500;
             transition: color 0.2s;
         }
@@ -123,6 +125,14 @@
             .author-separator {
                 display: none;
             }
+
+            nav {
+                gap: 12px 18px;
+            }
+
+            nav a {
+                font-size: 13px;
+            }
         }
 
         /* Main content */
@@ -152,11 +162,26 @@
 
     <!-- Navigation bar -->
 
-    <nav>
+    <nav aria-label="Main navigation">
+
         <a href="index.html" class="active">Home</a>
-        <a href="test1.html">Test 1</a>
-        <a href="test2.html">Test 2</a>
-        <a href="test3.html">Test 3</a>
+
+        <a href="pdcd.html">PDCD</a>
+
+        <a href="metabolic-pathways.html">Metabolic Pathways</a>
+
+        <a href="metabolic-dysfunction.html">Metabolic Dysfunction</a>
+
+        <a href="ketogenic-bypass.html">Ketogenic Bypass</a>
+
+        <a href="clinical-manifestations.html">Clinical Manifestations</a>
+
+        <a href="treatments.html">Treatments</a>
+
+        <a href="conclusion.html">Conclusion</a>
+
+        <a href="references.html">References</a>
+
     </nav>
 
     <!-- Project title -->
@@ -207,5 +232,3 @@
 </body>
 
 </html>
-
-

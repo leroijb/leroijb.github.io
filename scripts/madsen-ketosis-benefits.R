@@ -1,4 +1,3 @@
-
 library(ggplot2)
 
 # Create figure directory
@@ -111,12 +110,22 @@ p <- ggplot(
 
 print(p)
 
-# Export graph as SVG
+# Export using R's built-in SVG device
 
-ggsave(
+grDevices::svg(
   filename = "figures/madsen-ketosis-benefits.svg",
-  plot = p,
   width = 11,
   height = 7,
   bg = "white"
+)
+
+print(p)
+
+dev.off()
+
+# Confirm file location
+
+message(
+  "Figure saved to: ",
+  normalizePath("figures/madsen-ketosis-benefits.svg")
 )

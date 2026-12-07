@@ -1,122 +1,45 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Pyruvate Dehydrogenase Complex Deficiency | BIOCHEM 3D03</title>
 
-    <style>
-        :root {
-            --navy: #102B38;
-            --dark-teal: #153D4B;
-            --teal: #287E78;
-            --light-teal: #91D5C9;
-            --background: #F4F7F8;
-            --white: #FFFFFF;
-            --text: #263B45;
-        }
-
-        body {
-            margin: 0;
-            font-family: Arial, Helvetica, sans-serif;
-            background: var(--background);
-            color: var(--text);
-            line-height: 1.7;
-        }
-
-        nav {
-            background: var(--navy);
-            padding: 20px 5%;
-            border-bottom: 4px solid var(--teal);
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 15px 25px;
-        }
-
-        nav a {
-            color: var(--white);
-            text-decoration: none;
-            font-size: 14px;
-            font-weight: 500;
-            transition: color 0.2s;
-        }
-
-        nav a:hover,
-        nav a.active {
-            color: var(--light-teal);
-        }
-
-        .title-banner {
-            background: linear-gradient(
-                135deg,
-                var(--navy),
-                var(--dark-teal)
-            );
-            color: var(--white);
-            text-align: center;
-            padding: 50px 8%;
-        }
-
-        .course-label {
-            color: var(--light-teal);
-            font-size: 13px;
-            font-weight: bold;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-            margin-bottom: 20px;
-        }
-
-        .title-banner h1 {
-            font-size: clamp(28px, 4vw, 42px);
-            line-height: 1.3;
-            max-width: 1100px;
-            margin: 0 auto;
-        }
-
-        .title-divider {
-            width: 65px;
-            height: 3px;
-            background: var(--light-teal);
-            margin: 30px auto 0;
-        }
-
-        main {
-            max-width: 1200px;
-            margin: auto;
-            padding: 40px 5%;
-        }
-
-        @media (max-width: 600px) {
-            nav {
-                gap: 12px 18px;
-            }
-
-            nav a {
-                font-size: 13px;
-            }
-
-            .title-banner {
-                padding: 40px 6%;
-            }
-        }
-    </style>
+    <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
+<body class="subpage" id="top">
+
+    <!-- Navigation bar -->
 
     <nav aria-label="Main navigation">
+
         <a href="index.html">Home</a>
-        <a href="pdcd.html" class="active" aria-current="page">PDCD</a>
+
+        <a href="pdcd.html" class="active"
+           aria-current="page">PDCD</a>
+
         <a href="metabolic-pathways.html">Metabolic Pathways</a>
+
         <a href="metabolic-dysfunction.html">Metabolic Dysfunction</a>
+
         <a href="ketogenic-bypass.html">Ketogenic Bypass</a>
+
         <a href="clinical-manifestations.html">Clinical Manifestations</a>
+
         <a href="treatments.html">Treatments</a>
+
         <a href="conclusion.html">Conclusion</a>
+
         <a href="references.html">References</a>
+
     </nav>
+
+
+    <!-- Page title -->
 
     <header class="title-banner">
 
@@ -130,11 +53,312 @@
 
     </header>
 
+
+    <!-- Main page content -->
+
     <main>
 
-        <!-- Future page content -->
+        <!-- Section 1: Overview of disease -->
+
+        <section class="content-section">
+
+            <div class="section-label">
+                01 — Disease Overview
+            </div>
+
+            <h2>Overview of disease</h2>
+
+            <div class="section-divider"></div>
+
+            <div class="content-split">
+
+                <div class="content-text">
+
+                    <p>
+                        Pyruvate Dehydrogenase Complex Deficiency (PDCD) is a rare, life-threatening genetic mitochondrial disorder of aerobic carbohydrate oxidation, and one of the most common causes of congenital lactic acidosis <span class="citation">(patel)</span>. Individuals with PDCD have reduced cellular activity of the pyruvate dehydrogenase complex (PDC), impairing oxidation of pyruvate to acetyl-CoA and promoting reduction to lactate <span class="citation">(patel)</span>. This leads to decreased ATP production and a severe energy deficit.
+                    </p>
+
+                    <p>
+                        The defect can be caused by mutations in any of the four core PDC subunits, with the most common cause being X-linked mutations in the <i>E1α </i>subunit. This mutation impairs the protein’s ability to bind its cofactor TPP, E1 heterotetramer assembly/stability, and catalytic activity <span class="citation">(Gray)</span>.
+                    </p>
+
+                </div>
+
+
+                <!-- Image placeholder 1 -->
+
+                <figure class="scientific-figure">
+
+                    <div class="image-placeholder">
+
+                        <svg viewBox="0 0 24 24"
+                             aria-hidden="true">
+
+                            <rect x="3" y="3"
+                                  width="18" height="18"
+                                  rx="2"/>
+
+                            <circle cx="8.5" cy="8.5"
+                                    r="1.5"/>
+
+                            <path d="M21 15l-5-5L5 21"/>
+
+                        </svg>
+
+                        <strong>Figure Placeholder</strong>
+
+                        <span>
+                            Structure of the pyruvate
+                            dehydrogenase complex
+                        </span>
+
+                    </div>
+
+                    <figcaption class="figure-caption">
+
+                        <strong>Figure placeholder.</strong>
+                        Caption and source to be added.
+
+                    </figcaption>
+
+                </figure>
+
+            </div>
+
+
+            <!-- Remaining disease overview -->
+
+            <p>
+                Due to the heavy reliance of the brain on aerobic glucose and pyruvate oxidation for ATP, it is hit especially hard by this disease. Loss of PDC activity causes cellular energy failure, progressive neurological and neuromuscular deterioration and, often, death during early childhood <span class="citation">(patel)</span>. Most patients present with symptoms during the first few months of life, and in a study of 59 subjects with PDCD, 23/59 died, 91% of them before the age of 4, 61% before age 1, and 43% before 3 months <span class="citation">(Debrosse)</span>. The primary causes of death were severe lactic acidosis, respiratory failure, and infection. Of those who survived past 6 months, 81% had some level of intellectual disability, with 33% having profound intellectual disability (CQ/IQ&lt;25) <span class="citation">(DeBrosse)</span>. PDCD is difficult to treat, with no FDA approved drug yet available. Current treatment options, such as the ketogenic diet, focus on avoidance of glycolysis activation <span class="citation">(Betesh-Abay)</span>.
+            </p>
+
+        </section>
+
+
+        <!-- Section 2: Functioning Metabolic Pathway -->
+
+        <section class="content-section">
+
+            <div class="section-label">
+                02 — Normal Metabolism
+            </div>
+
+            <h2>Functioning Metabolic Pathway</h2>
+
+            <div class="section-divider"></div>
+
+            <p>
+                In the cytosol, glucose is broken down through glycolysis into two molecules of pyruvate, yielding 2 net ATP per glucose. Pyruvate then enters into the mitochondrial matrix through the mitochondrial pyruvate carrier. Once in the matrix, pyruvate dehydrogenase (PDH) irreversibly converts pyruvate and NAD+ into acetyl-CoA, NADH, and CO2. Acetyl-CoA then enters the tricarboxylic acid (TCA) cycle, where NADH and FADH2 are produced, and subsequently used to generate the proton gradient necessary for oxidative phosphorylation. PDH serves as a bridge between glycolytic metabolism in the cytosol, and the TCA cycle and oxidative phosphorylation. Since acetyl-CoA cannot be converted back to pyruvate, PDH is tightly regulated, with activity matched to cellular energy state. It is also rapidly controlled through reversible phosphorylation, inactivated via phosphorylation by PDH kinase (e.g. during fasting to save pyruvate for gluconeogenesis), and reactivated via dephosphorylation by PDH phosphatase.
+            </p>
+
+
+            <!-- Image placeholder 2 -->
+
+            <figure class="scientific-figure wide-figure">
+
+                <div class="image-placeholder">
+
+                    <svg viewBox="0 0 24 24"
+                         aria-hidden="true">
+
+                        <rect x="3" y="3"
+                              width="18" height="18"
+                              rx="2"/>
+
+                        <circle cx="8.5" cy="8.5"
+                                r="1.5"/>
+
+                        <path d="M21 15l-5-5L5 21"/>
+
+                    </svg>
+
+                    <strong>Figure Placeholder</strong>
+
+                    <span>
+                        Functioning metabolic pathway
+                    </span>
+
+                </div>
+
+                <figcaption class="figure-caption">
+
+                    <strong>Figure placeholder.</strong>
+                    Caption and source to be added.
+
+                </figcaption>
+
+            </figure>
+
+        </section>
+
+
+        <!-- Section 3: In PDCD -->
+
+        <section class="content-section">
+
+            <div class="section-label">
+                03 — Impaired Metabolism
+            </div>
+
+            <h2>In PDCD</h2>
+
+            <div class="section-divider"></div>
+
+            <p>
+                PDCD activity is reduced due to one of many possible mutations, with the most common being the X-linked mutation PDHA1 affecting the <i>E1α </i>subunit <span class="citation">(gray)</span>. Defective PDC blocks mitochondrial conversion of pyruvate to acetyl-CoA, starving the TCA cycle of carbon input and sharply reducing NADH/FADH2 production and delivery to the electron transport chain (ETC). This forces the cell to rely on low yield glycolysis for energy (providing only 2 ATP per glucose), leading to high consumption of cytosolic NAD+. To prevent glycolysis from stalling due to lack of NAD+, lactate dehydrogenase (LDH) rapidly reduces accumulating pyruvate to lactate, while oxidizing NADH back to NAD+ <span class="citation">(gray)</span>. This allows glycolysis to continue, but causes massive lactate and proton accumulation, leading to lactic acidosis <span class="citation">(gray)</span>. This process provides limited energy, but far less than complete aerobic oxidation of glucose (2 ATP vs. theoretical yield of 38 ATP) <span class="citation">(find source for ATP numbers)</span>.
+            </p>
+
+
+            <!-- Image placeholder 3 -->
+
+            <figure class="scientific-figure wide-figure">
+
+                <div class="image-placeholder">
+
+                    <svg viewBox="0 0 24 24"
+                         aria-hidden="true">
+
+                        <rect x="3" y="3"
+                              width="18" height="18"
+                              rx="2"/>
+
+                        <circle cx="8.5" cy="8.5"
+                                r="1.5"/>
+
+                        <path d="M21 15l-5-5L5 21"/>
+
+                    </svg>
+
+                    <strong>Figure Placeholder</strong>
+
+                    <span>
+                        Impaired metabolic pathway in PDCD
+                    </span>
+
+                </div>
+
+                <figcaption class="figure-caption">
+
+                    <strong>Figure placeholder.</strong>
+                    Caption and source to be added.
+
+                </figcaption>
+
+            </figure>
+
+        </section>
+
+
+        <!-- Previous and next page navigation -->
+
+        <div class="page-navigation">
+
+            <a class="page-nav-link"
+               href="index.html">
+
+                <span class="page-nav-label">
+                    &larr; Previous
+                </span>
+
+                <strong>Home</strong>
+
+            </a>
+
+            <a class="page-nav-link next-page"
+               href="metabolic-pathways.html">
+
+                <span class="page-nav-label">
+                    Next &rarr;
+                </span>
+
+                <strong>Metabolic Pathways</strong>
+
+            </a>
+
+        </div>
 
     </main>
 
+
+    <!-- Website footer -->
+
+    <footer>
+
+        <div class="footer-container">
+
+            <div class="footer-content">
+
+                <!-- Project information -->
+
+                <div class="footer-project">
+
+                    <div class="footer-label">
+                        BIOCHEM 3D03 | My Way Project
+                    </div>
+
+                    <h2 class="footer-title">
+                        Ketogenic Metabolic Bypass in PDCD
+                    </h2>
+
+                    <p>
+                        Department of Biochemistry and Biomedical Sciences
+                    </p>
+
+                    <p>McMaster University</p>
+
+                </div>
+
+
+                <!-- Project authors -->
+
+                <div class="footer-author-section">
+
+                    <div class="footer-label">
+                        Project Authors
+                    </div>
+
+                    <ul class="footer-authors">
+
+                        <li>Benjamin Goldenberg</li>
+
+                        <li>Benjamin LeRoij</li>
+
+                        <li>Lindsay Ngo</li>
+
+                        <li>Daniel Tsay</li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <!-- Footer bottom bar -->
+
+            <div class="footer-bottom">
+
+                <p>Fall 2026 | McMaster University</p>
+
+                <div class="footer-links">
+
+                    <a href="references.html">
+                        References
+                    </a>
+
+                    <a href="#top">
+                        Back to top &uarr;
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
 </body>
+
 </html>
+

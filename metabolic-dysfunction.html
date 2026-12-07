@@ -1,16 +1,327 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
+
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
 
     <title>Metabolic Dysfunction | BIOCHEM 3D03</title>
 
     <link rel="stylesheet" href="style.css">
+
+    <style>
+
+        .content-section {
+            background: #FFFFFF;
+            border: 1px solid #DCE5E8;
+            border-radius: 8px;
+            padding: 40px 50px;
+            margin-bottom: 30px;
+        }
+
+        .content-section h2 {
+            color: #102B38;
+            font-size: 25px;
+            line-height: 1.4;
+            margin: 0;
+        }
+
+        .content-section h3 {
+            color: #102B38;
+            font-size: 19px;
+            margin: 25px 0 15px;
+        }
+
+        .content-section p,
+        .content-section li {
+            font-size: 17px;
+            line-height: 1.9;
+        }
+
+        .content-section p {
+            margin: 0 0 20px;
+        }
+
+        .content-section p:last-child {
+            margin-bottom: 0;
+        }
+
+        .content-section ul {
+            padding-left: 25px;
+            margin: 15px 0 25px;
+        }
+
+        .content-section li {
+            margin-bottom: 8px;
+        }
+
+        .content-section li::marker {
+            color: #287E78;
+        }
+
+        .table-container {
+            width: 100%;
+            overflow-x: auto;
+            margin: 30px 0;
+            border: 1px solid #DCE5E8;
+            border-radius: 8px;
+        }
+
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .data-table thead {
+            background: #102B38;
+            color: #FFFFFF;
+        }
+
+        .data-table th {
+            padding: 15px 12px;
+            text-align: left;
+            vertical-align: middle;
+            font-weight: 600;
+        }
+
+        .data-table td {
+            padding: 13px 12px;
+            border-bottom: 1px solid #DCE5E8;
+            vertical-align: middle;
+        }
+
+        .data-table tbody tr:nth-child(even) {
+            background: #F4F7F8;
+        }
+
+        .data-table tbody tr:hover {
+            background: #E0F2EB;
+        }
+
+        .data-table tbody tr:last-child td {
+            border-bottom: none;
+        }
+
+        .data-table tbody td:first-child {
+            font-weight: bold;
+            color: #102B38;
+        }
+
+        .total-row {
+            background: #E0F2EB;
+            font-weight: 600;
+        }
+
+        .mutation-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin: 25px 0;
+        }
+
+        .mutation-card {
+            background: #F4F7F8;
+            border: 1px solid #DCE5E8;
+            border-top: 3px solid #287E78;
+            border-radius: 8px;
+            padding: 25px;
+        }
+
+        .mutation-card h3 {
+            margin-top: 0;
+        }
+
+        .mutation-card ul {
+            margin-bottom: 0;
+        }
+
+        .findings-panel {
+            background: #F0F5F5;
+            border-left: 4px solid #287E78;
+            border-radius: 0 6px 6px 0;
+            padding: 20px 25px;
+            margin: 25px 0;
+        }
+
+        .findings-panel h3 {
+            margin-top: 0;
+        }
+
+        .findings-panel ul {
+            margin-bottom: 0;
+        }
+
+        .figure-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin: 30px 0;
+        }
+
+        .study-figure {
+            background: #FFFFFF;
+            border: 1px solid #DCE5E8;
+            border-radius: 8px;
+            margin: 0;
+            padding: 15px;
+        }
+
+        .study-figure img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        .concentration-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin: 25px 0;
+        }
+
+        .concentration-card {
+            background: #F4F7F8;
+            border: 1px solid #DCE5E8;
+            border-radius: 8px;
+            padding: 25px;
+        }
+
+        .concentration-card p {
+            color: #102B38;
+            font-weight: 600;
+            margin: 0 0 10px;
+        }
+
+        .concentration-card ul {
+            margin: 0;
+        }
+
+        .concentration-card li {
+            color: #287E78;
+            font-size: 15px;
+        }
+
+        .summary-table {
+            font-size: 16px;
+        }
+
+        .summary-table td {
+            vertical-align: top;
+            padding: 20px;
+            line-height: 1.8;
+        }
+
+        .summary-table th {
+            padding: 15px 20px;
+        }
+
+        .summary-table td:first-child {
+            width: 12%;
+            font-size: 18px;
+            color: #287E78;
+        }
+
+        .summary-table td:nth-child(2) {
+            width: 38%;
+        }
+
+        .page-navigation {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-top: 40px;
+        }
+
+        .page-nav-link {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            background: #FFFFFF;
+            border: 1px solid #DCE5E8;
+            border-radius: 8px;
+            padding: 20px 25px;
+            text-decoration: none;
+            color: #287E78;
+            transition: border-color 0.2s;
+        }
+
+        .page-nav-link:hover {
+            border-color: #287E78;
+        }
+
+        .page-nav-label {
+            font-size: 13px;
+            color: #647984;
+        }
+
+        .next-page {
+            text-align: right;
+        }
+
+        @media (max-width: 900px) {
+
+            .figure-grid {
+                grid-template-columns: 1fr;
+            }
+
+        }
+
+        @media (max-width: 600px) {
+
+            .content-section {
+                padding: 25px;
+            }
+
+            .content-section h2 {
+                font-size: 22px;
+            }
+
+            .content-section p,
+            .content-section li {
+                font-size: 16px;
+            }
+
+            .mutation-grid,
+            .concentration-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .data-table {
+                min-width: 650px;
+                font-size: 13px;
+            }
+
+            .mutation-card,
+            .concentration-card {
+                padding: 20px;
+            }
+
+            .page-navigation {
+                gap: 10px;
+            }
+
+            .page-nav-link {
+                padding: 15px;
+                font-size: 14px;
+            }
+
+        }
+
+    </style>
+
 </head>
 
+
 <body class="subpage" id="top">
+
+
+    <!-- Navigation -->
 
     <nav aria-label="Main navigation">
 
@@ -18,13 +329,23 @@
 
         <a href="pdcd.html">PDCD</a>
 
-        <a href="metabolic-pathways.html">Metabolic Pathways</a>
+        <a href="metabolic-pathways.html">
+            Metabolic Pathways
+        </a>
 
-        <a href="metabolic-dysfunction.html" class="active" aria-current="page">Metabolic Dysfunction</a>
+        <a href="metabolic-dysfunction.html"
+           class="active"
+           aria-current="page">
+            Metabolic Dysfunction
+        </a>
 
-        <a href="ketogenic-bypass.html">Ketogenic Bypass</a>
+        <a href="ketogenic-bypass.html">
+            Ketogenic Bypass
+        </a>
 
-        <a href="clinical-manifestations.html">Clinical Manifestations</a>
+        <a href="clinical-manifestations.html">
+            Clinical Manifestations
+        </a>
 
         <a href="treatments.html">Treatments</a>
 
@@ -33,6 +354,9 @@
         <a href="references.html">References</a>
 
     </nav>
+
+
+    <!-- Page title -->
 
     <header class="title-banner">
 
@@ -46,12 +370,720 @@
 
     </header>
 
+
     <main>
 
-        <!-- Future scientific content -->
+
+        <!-- =====================================
+             STUDY OVERVIEW
+             ===================================== -->
+
+        <section class="content-section">
+
+            <h2>Study Overview</h2>
+
+            <div class="section-divider"></div>
+
+            <p>
+                Reviewed 371 cases of PDCD between 1970-2010
+            </p>
+
+            <p>
+                These cases involved subunit E1a and E1b defects and enzyme components E1, E2, E3, and E3 binding protein complex defects
+            </p>
+
+        </section>
+
+
+        <!-- =====================================
+             RESIDUAL PDC ACTIVITY
+             ===================================== -->
+
+        <section class="content-section">
+
+            <h2>Residual PDC Activity</h2>
+
+            <div class="section-divider"></div>
+
+
+            <!-- Original table 1 -->
+
+            <div class="table-container">
+
+                <table class="data-table"
+                       aria-label="PDC activity and clinical onset">
+
+                    <thead>
+
+                        <tr>
+                            <th></th>
+                            <th>Patients (%)</th>
+                            <th>Males (%)</th>
+                            <th>Consanguinity (%)</th>
+                            <th>PDC Activity (% of nl)</th>
+                            <th>Age of clinical onset (mos)</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+
+                        <tr class="total-row">
+                            <td>Total</td>
+                            <td>371 (100)</td>
+                            <td>52.1</td>
+                            <td>6.8</td>
+                            <td>37 ± 34.6</td>
+                            <td>8.0 ± 15.8</td>
+                        </tr>
+
+                        <tr>
+                            <td>E1</td>
+                            <td>65 (17.5)</td>
+                            <td>58.4</td>
+                            <td>0</td>
+                            <td>38.8 ± 25.9</td>
+                            <td>7.3 ± 15.7</td>
+                        </tr>
+
+                        <tr>
+                            <td>E1a</td>
+                            <td>210 (56.6)</td>
+                            <td>50.4</td>
+                            <td>1</td>
+                            <td>41.7 ± 39.2</td>
+                            <td>8.9 ± 17.3</td>
+                        </tr>
+
+                        <tr>
+                            <td>E1b</td>
+                            <td>9 (2.4)</td>
+                            <td>55.6</td>
+                            <td>55.6</td>
+                            <td>24.2 ± 22.2</td>
+                            <td>3.1 ± 6.2</td>
+                        </tr>
+
+                        <tr>
+                            <td>E2</td>
+                            <td>4 (1.1)</td>
+                            <td>50</td>
+                            <td>66.7</td>
+                            <td>48.5 ± 16</td>
+                            <td>9.0 ± 8.6</td>
+                        </tr>
+
+                        <tr>
+                            <td>E3</td>
+                            <td>20 (5.1)</td>
+                            <td>66.7</td>
+                            <td>13.3</td>
+                            <td>48.5 ± 21.2</td>
+                            <td>5.9 ± 9.5</td>
+                        </tr>
+
+                        <tr>
+                            <td>E3BP</td>
+                            <td>23 (6.2)</td>
+                            <td>60.8</td>
+                            <td>60.8</td>
+                            <td>18.1 ± 13.2</td>
+                            <td>5 ± 10.2</td>
+                        </tr>
+
+                        <tr>
+                            <td>Unclassified</td>
+                            <td>40 (10.8)</td>
+                            <td>46.9</td>
+                            <td>0</td>
+                            <td>42.3 ± 30.2</td>
+                            <td>9.3 ± 16.6</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+
+            <!-- Original findings -->
+
+            <p>
+                Average PDC activity in patients was 37% ± 34.6% of the normal
+            </p>
+
+            <ul>
+
+                <li>
+                    Average 63% of PDC activity lost in PDCD patients
+                </li>
+
+            </ul>
+
+            <p>
+                Highest residual activity is E2 and E3 with 48.5% ± 16% and 48.5% ± 21.2%
+            </p>
+
+            <p>
+                Lowest residual activity is E3BP with 18.1% ± 13.2%
+            </p>
+
+            <p>
+                E1a defect is most common and found in 56.6% of patients
+            </p>
+
+            <p>
+                E2 defect is least common and found in 1.1% of patients
+            </p>
+
+            <p>
+                Symptoms of PDCD in this group appear at age 8 ± 15.8 months
+            </p>
+
+            <p>
+                E1b and E3BP have the lowest residual PDC activity, and also the youngest age of clinical onset (3.1 ± 6.2 months and 5 ± 10.2 months)
+            </p>
+
+        </section>
+
+
+        <!-- =====================================
+             IMPACT OF MUTATION TYPE
+             ===================================== -->
+
+        <section class="content-section">
+
+            <h2>Impact of Mutation Type</h2>
+
+            <div class="section-divider"></div>
+
+
+            <!-- Original table 2 -->
+
+            <div class="table-container">
+
+                <table class="data-table"
+                       aria-label="Missense and frameshift mutation comparison">
+
+                    <thead>
+
+                        <tr>
+                            <th>Mutation</th>
+                            <th>% Males</th>
+                            <th>% Females</th>
+                            <th>Enzyme Activity</th>
+                            <th>Age of Clinical Onset</th>
+                            <th>Max. Blood Lactate</th>
+                            <th>% Alive</th>
+                            <th>% Deceased</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>Missense</td>
+                            <td>62.7 (96)</td>
+                            <td>36.3 (57)</td>
+                            <td>37.8 ± 35.20 (142)</td>
+                            <td>7.78 ± 12.90 (111)</td>
+                            <td>7.81 ± 5.70 (95)</td>
+                            <td>65.6 (86)</td>
+                            <td>34.3 (45)</td>
+                        </tr>
+
+                        <tr>
+                            <td>Frameshift</td>
+                            <td>38.6 (27)</td>
+                            <td>61.4 (43)</td>
+                            <td>32.7 ± 29.30 (64)</td>
+                            <td>3.60 ± 7.70 (47)</td>
+                            <td>7.41 ± 4.20 (35)</td>
+                            <td>63.5 (33)</td>
+                            <td>36.5 (19)</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+
+            <!-- Original mutation findings -->
+
+            <div class="mutation-grid">
+
+                <div class="mutation-card">
+
+                    <h3>For PDCD via missense mutation</h3>
+
+                    <ul>
+
+                        <li>
+                            Residual enzyme activity is 37.8 ± 35.2%
+                        </li>
+
+                        <li>
+                            Age of clinical onset is 7.78 ± 12.9 months
+                        </li>
+
+                        <li>
+                            Max blood lactate is 7.81 ± 5.7 mmol/L
+                        </li>
+
+                    </ul>
+
+                </div>
+
+
+                <div class="mutation-card">
+
+                    <h3>For PDCD via frameshift mutation</h3>
+
+                    <ul>
+
+                        <li>
+                            Residual enzyme activity is 32.7 ± 29.3%
+                        </li>
+
+                        <li>
+                            Age of clinical onset is 3.6 ± 7.7 months
+                        </li>
+
+                        <li>
+                            Max blood lactate is 7.41 ± 4.2 mmol/L
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <div class="findings-panel">
+
+                <h3>Key findings</h3>
+
+                <ul>
+
+                    <li>
+                        Missense mutation PDCD is more common in males, frameshift mutation PDCD is more common in females
+                    </li>
+
+                    <li>
+                        Frameshift mutation PDCD is more severe in comparison to residual PDC activity with an average of 32.7% vs 37.8% of the normal
+                    </li>
+
+                    <li>
+                        Frameshift mutation PDCD causes symptoms much earlier than missense mutation PDCD with an average of 3.6 months to 7.78 months
+                    </li>
+
+                    <li>
+                        Max blood lactate levels are both extremely elevated compared to normal
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             LACTATE AND PYRUVATE
+             ===================================== -->
+
+        <section class="content-section">
+
+            <h2>Lactate and Pyruvate Concentrations</h2>
+
+            <div class="section-divider"></div>
+
+
+            <!-- Original table 3 -->
+
+            <div class="table-container">
+
+                <table class="data-table"
+                       aria-label="Blood and CSF metabolite concentrations">
+
+                    <thead>
+
+                        <tr>
+                            <th></th>
+                            <th>Blood Lactate (mmol/L)</th>
+                            <th>Blood Pyruvate (mmol/L)</th>
+                            <th>Blood L:P Ratio</th>
+                            <th>CSF Lactate (mmol/L)</th>
+                            <th>CSF Pyruvate (mmol/L)</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+
+                        <tr class="total-row">
+                            <td>Total</td>
+                            <td>7.8 ± 5.6 (216)</td>
+                            <td>0.76 ± 2.3 (118)</td>
+                            <td>19.6 ± 22 (45)</td>
+                            <td>6.1 ± 3.04 (123)</td>
+                            <td>0.47 ± 0.27 (43)</td>
+                        </tr>
+
+                        <tr>
+                            <td>E1</td>
+                            <td>9.9 ± 8.2 (16)</td>
+                            <td>0.67 ± 0.99 (15)</td>
+                            <td>18.6 ± 7.2 (5)</td>
+                            <td>5.90 ± 4.5 (9)</td>
+                            <td>0.57 ± 0.4 (4)</td>
+                        </tr>
+
+                        <tr>
+                            <td>E1a</td>
+                            <td>7.02 ± 5.8 (115)</td>
+                            <td>0.56 ± 0.83 (66)</td>
+                            <td>20.1 ± 25.6 (32)</td>
+                            <td>6.07 ± 3 (74)</td>
+                            <td>0.48 ± 0.27 (26)</td>
+                        </tr>
+
+                        <tr>
+                            <td>E1b</td>
+                            <td>11.8 ± 6.6 (8)</td>
+                            <td></td>
+                            <td>20.2 ± 0.28 (2)</td>
+                            <td></td>
+                            <td></td>
+                        </tr>
+
+                        <tr>
+                            <td>E2</td>
+                            <td>2.58 ± 2.1 (3)</td>
+                            <td>0.137 (1)</td>
+                            <td></td>
+                            <td>1.4 ± 0.39 (2)</td>
+                            <td></td>
+                        </tr>
+
+                        <tr>
+                            <td>E3</td>
+                            <td>11.3 ± 4.6 (15)</td>
+                            <td>4.37 ± 8.6 (7)</td>
+                            <td></td>
+                            <td>3.01 ± 1.47 (4)</td>
+                            <td></td>
+                        </tr>
+
+                        <tr>
+                            <td>E3BP</td>
+                            <td>10.3 ± 6.9 (21)</td>
+                            <td>0.56 ± 0.43 (10)</td>
+                            <td>13.4 ± 4.7 (5)</td>
+                            <td>6.03 ± 2.3 (6)</td>
+                            <td>0.53 ± 0.06 (2)</td>
+                        </tr>
+
+                        <tr>
+                            <td>Unclassified</td>
+                            <td>6.0 ± 2.6 (38)</td>
+                            <td>0.37 ± 0.19 (19)</td>
+                            <td>17.6 (1)</td>
+                            <td>6.9 ± 2.8 (28)</td>
+                            <td>0.40 ± 0.26 (11)</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+
+            <!-- Original concentration findings -->
+
+            <div class="concentration-grid">
+
+                <div class="concentration-card">
+
+                    <p>
+                        Blood lactate for all patients is 7.8 ± 5.6 mmol/L
+                    </p>
+
+                    <ul>
+                        <li>
+                            Normal blood lactate is 0.5 - 2.0 mmol/L
+                        </li>
+                    </ul>
+
+                </div>
+
+
+                <div class="concentration-card">
+
+                    <p>
+                        Blood pyruvate for all patients is 0.76 ± 2.3 mmol/L
+                    </p>
+
+                    <ul>
+                        <li>
+                            Normal blood pyruvate is 0.03 - 0.16 mmol/L
+                        </li>
+                    </ul>
+
+                </div>
+
+
+                <div class="concentration-card">
+
+                    <p>
+                        CSF lactate for all patients is 6.1 ± 3.04 mmol/L
+                    </p>
+
+                    <ul>
+                        <li>
+                            Normal CSF lactate is 1.1 - 2.4 mmol/L
+                        </li>
+                    </ul>
+
+                </div>
+
+
+                <div class="concentration-card">
+
+                    <p>
+                        CSF pyruvate for all patients is 0.47 ± 0.27 mmol/L
+                    </p>
+
+                    <ul>
+                        <li>
+                            Normal CSF pyruvate is 0.03 - 0.19 mmol/L
+                        </li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <!-- Original graphs, reformatted in R -->
+
+            <div class="figure-grid">
+
+                <figure class="study-figure">
+
+                    <img
+                        src="figures/pyruvate-normal-vs-pdcd.svg"
+                        alt="Blood and CSF Pyruvate Concentration: Normal vs PDCD"
+                        loading="lazy">
+
+                </figure>
+
+
+                <figure class="study-figure">
+
+                    <img
+                        src="figures/lactate-normal-vs-pdcd.svg"
+                        alt="Blood and CSF Lactate Concentration: Normal vs PDCD"
+                        loading="lazy">
+
+                </figure>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             SUMMARY TABLE
+             ===================================== -->
+
+        <section class="content-section">
+
+            <h2>SUMMARY TABLE:</h2>
+
+            <div class="section-divider"></div>
+
+            <div class="table-container">
+
+                <table class="data-table summary-table"
+                       aria-label="Summary of metabolic dysfunction">
+
+                    <thead>
+
+                        <tr>
+                            <th>Enzyme/Complex</th>
+                            <th>Normal vs PDCD</th>
+                            <th>Metabolic Pathway</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+
+                            <td>PDC</td>
+
+                            <td>
+                                Enzyme activity drops on average 63% with some subunits dropping even more (E1b dropping ~75.8%)
+                            </td>
+
+                            <td>
+                                Cells are unable to convert pyruvate to acetyl-CoA efficiently, meaning the TCA cycle is stalled and producing less ATP
+                            </td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td>LDH</td>
+
+                            <td>
+                                More substrate available in PDCD individuals as blood pyruvate is increased (0.76 mmol/L in PDCD vs 0.03-0.16 mmol/L in normal)
+                            </td>
+
+                            <td>
+                                Excess pyruvate in the cytosol is converted into lactate (7.8 mmol/L in PDCD vs 0.5-2.0 mmol/L in normal) to regenerate NAD+ for glycolysis causing lactic acidosis
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             DISCUSSION
+             ===================================== -->
+
+        <section class="content-section">
+
+            <h2>Discussion</h2>
+
+            <div class="section-divider"></div>
+
+            <p>
+                In pyruvate dehydrogenase complex deficiency, enzymatic activity in the PDC is severely defective which impacts many downstream metabolic pathways. In a study of 371 patients with PDCD, the residual PDC enzyme activity dropped to an average of 37% ± 34.6% of the normal, highlighting an average of 63% loss of enzymatic function. A mutation in the E1a subunit was most commonly associated with PDCD with 56% of patients having it, while a dysfunctional E2 subunit was least common with only 1.1% of patients having it. Residual PDC activity is also correlated with the age of clinical onset as seen with E3BP and E1b having enzymatic activities of 18.1 ± 13.2% and 24.2 ± 22.2%, respectively, while being presented at 5.0 ± 10.2 months and 3.1 ± 6.2 months, respectively. Frameshift mutations causing PDCD cause a residual enzymatic activity average of 32.7 ± 29.3% of the normal, which was found to be more severe compared to missense mutations with an average of 37.8 ± 35.2%. Additionally, frameshift mutation clinical onset appears more than twice as early compared to missense mutation PDCD (3.60 ± 7.70 months vs 7.78 ± 12.9 months). Without sufficient PDC activity, pyruvate cannot be converted into acetyl-CoA which stalls the TCA cycle and produces far less ATP per glucose molecule. This results in the accumulation of pyruvate in the blood with an average of 0.76 ± 2.3 mmol/L which is around 5x larger than normal levels (0.03-0.16 mmol/L). To regenerate NAD+ for glycolysis, excess pyruvate is converted into lactic acid, elevating lactic acid levels to 7.8 ± 5.6 mmol/L, well above the normal 0.5-2.0 mmol/L. The blood lactate to pyruvate ratio was found to be normal at 19.6 ± 22, indicating the electron transport chain is still complete, but lacks NADH and FADH2 generated from acetyl-CoA to function. Pyruvate levels in the cerebrospinal fluid (CSF) also increased to 0.47 ± 0.27 mmol/L, around 2.5x the normal 0.03-0.19 mmol/L. Consequently, CSF lactate levels also increased to 6.1 ± 3.04 mmol/L, around 2.5x the normal 1.1-2.4 mmol/L. As a result of the ATP depletion, the body lacks energy needed to support vital tissues, resulting in developmental delay which was found in ~57% of patients, hypotonia/hypertonia which was found in ~46% of patients, and seizures which was found in ~26% of patients.
+            </p>
+
+        </section>
+
+
+        <!-- Previous and next page navigation -->
+
+        <div class="page-navigation">
+
+            <a class="page-nav-link"
+               href="metabolic-pathways.html">
+
+                <span class="page-nav-label">
+                    &larr; Previous
+                </span>
+
+                <strong>Metabolic Pathways</strong>
+
+            </a>
+
+            <a class="page-nav-link next-page"
+               href="ketogenic-bypass.html">
+
+                <span class="page-nav-label">
+                    Next &rarr;
+                </span>
+
+                <strong>Ketogenic Bypass</strong>
+
+            </a>
+
+        </div>
 
     </main>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <div class="footer-container">
+
+            <div class="footer-content">
+
+                <div class="footer-project">
+
+                    <div class="footer-label">
+                        BIOCHEM 3D03 | My Way Project
+                    </div>
+
+                    <h2 class="footer-title">
+                        Ketogenic Metabolic Bypass in PDCD
+                    </h2>
+
+                    <p>
+                        Department of Biochemistry and Biomedical Sciences
+                    </p>
+
+                    <p>McMaster University</p>
+
+                </div>
+
+
+                <div class="footer-author-section">
+
+                    <div class="footer-label">
+                        Project Authors
+                    </div>
+
+                    <ul class="footer-authors">
+
+                        <li>Benjamin Goldenberg</li>
+
+                        <li>Benjamin LeRoij</li>
+
+                        <li>Lindsay Ngo</li>
+
+                        <li>Daniel Tsay</li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-bottom">
+
+                <p>Fall 2026 | McMaster University</p>
+
+                <div class="footer-links">
+
+                    <a href="references.html">
+                        References
+                    </a>
+
+                    <a href="#top">
+                        Back to top &uarr;
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
 
 </body>
 
 </html>
+

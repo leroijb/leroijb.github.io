@@ -69,6 +69,55 @@
         }
 
 
+        /* Ketogenic metabolic pathway diagram */
+
+        .content-section figure.bypass-diagram {
+            max-width: 780px;
+        }
+
+        .content-section figure.bypass-diagram svg {
+            display: block;
+            width: 100%;
+            height: auto;
+            margin: 0 auto;
+        }
+
+        .bypass-diagram .figure-legend {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px 24px;
+            margin: 20px 0;
+        }
+
+        .bypass-diagram .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 13px;
+            color: #52636C;
+        }
+
+        .bypass-diagram .legend-colour {
+            display: inline-block;
+            width: 22px;
+            height: 4px;
+            border-radius: 2px;
+        }
+
+        .bypass-diagram .legend-red {
+            background: #B44B4B;
+        }
+
+        .bypass-diagram .legend-green {
+            background: #287E78;
+        }
+
+        .bypass-diagram .legend-grey {
+            background: #647984;
+        }
+
+
         /* Dedicated scientific figure captions */
 
         .content-section figure.study-figure > figcaption.study-caption {
@@ -249,6 +298,14 @@
                 font-size: 12px;
             }
 
+            .bypass-diagram .figure-legend {
+                gap: 10px 15px;
+            }
+
+            .bypass-diagram .legend-item {
+                font-size: 11px;
+            }
+
             .page-navigation {
                 gap: 10px;
             }
@@ -362,6 +419,456 @@
             <p>
                 In the brain, ketone bodies are converted back into acetyl-CoA, where they can enter the TCA cycle to generate ATP. Specifically, β-hydroxybutyrate is converted into acetoacetate by BDH1, which is converted to acetoacetyl-CoA by SCOT, and finally acetyl-CoA by thiolase. This is especially important for the brain, which typically relies on glucose for energy under normal circumstances (Ojeda and Hurley, 2023). During carbohydrate deprivation, such as that induced by the ketogenic diet, ketone bodies can be used as an alternative source of energy (Ojeda and Hurley, 2023).
             </p>
+
+
+            <!-- Original homepage metabolic pathway diagram -->
+
+            <figure class="study-figure bypass-diagram"
+                    aria-labelledby="bypass-diagram-caption">
+
+                <svg viewBox="0 0 720 640"
+                     xmlns="http://www.w3.org/2000/svg"
+                     role="img"
+                     aria-labelledby="diagram-title diagram-description">
+
+                    <title id="diagram-title">
+                        Ketogenic metabolic bypass in PDCD
+                    </title>
+
+                    <desc id="diagram-description">
+                        Impaired pyruvate dehydrogenase activity
+                        limits glucose-derived acetyl-CoA production.
+                        Ketone body metabolism provides an alternative
+                        pathway for mitochondrial acetyl-CoA production,
+                        supporting the TCA cycle and ATP synthesis.
+                    </desc>
+
+
+                    <!-- Arrow definitions -->
+
+                    <defs>
+
+                        <marker id="arrow-grey"
+                                markerWidth="7"
+                                markerHeight="7"
+                                refX="6"
+                                refY="3.5"
+                                orient="auto">
+
+                            <path d="M0 0 L7 3.5 L0 7 Z"
+                                  fill="#647984"/>
+
+                        </marker>
+
+                        <marker id="arrow-green"
+                                markerWidth="7"
+                                markerHeight="7"
+                                refX="6"
+                                refY="3.5"
+                                orient="auto">
+
+                            <path d="M0 0 L7 3.5 L0 7 Z"
+                                  fill="#287E78"/>
+
+                        </marker>
+
+                        <marker id="arrow-red"
+                                markerWidth="7"
+                                markerHeight="7"
+                                refX="6"
+                                refY="3.5"
+                                orient="auto">
+
+                            <path d="M0 0 L7 3.5 L0 7 Z"
+                                  fill="#B44B4B"/>
+
+                        </marker>
+
+                    </defs>
+
+
+                    <!-- Mitochondrial compartment -->
+
+                    <rect x="15" y="195"
+                          width="690" height="430"
+                          rx="25"
+                          fill="#F0F7F6"
+                          stroke="#8FB6B2"
+                          stroke-width="1.5"
+                          stroke-dasharray="6 4"/>
+
+
+                    <!-- Compartment labels -->
+
+                    <g font-family="Arial"
+                       font-size="12"
+                       font-weight="bold"
+                       fill="#657D83">
+
+                        <text x="30" y="183">CYTOSOL</text>
+
+                        <text x="30" y="218">MITOCHONDRION</text>
+
+                    </g>
+
+
+                    <!-- Pathway headings -->
+
+                    <g font-family="Arial"
+                       font-size="17"
+                       font-weight="bold"
+                       text-anchor="middle">
+
+                        <text x="190" y="25" fill="#A44343">
+                            Impaired Glucose Oxidation
+                        </text>
+
+                        <text x="530" y="25" fill="#287E78">
+                            Ketogenic Bypass
+                        </text>
+
+                    </g>
+
+
+                    <!-- Glucose metabolism boxes -->
+
+                    <g fill="#F0F3F5"
+                       stroke="#A6B6BF"
+                       stroke-width="1.2">
+
+                        <rect x="110" y="45"
+                              width="160" height="38" rx="6"/>
+
+                        <rect x="110" y="120"
+                              width="160" height="38" rx="6"/>
+
+                        <rect x="110" y="240"
+                              width="160" height="38" rx="6"/>
+
+                    </g>
+
+
+                    <!-- Glucose metabolism labels -->
+
+                    <g font-family="Arial"
+                       font-size="15"
+                       text-anchor="middle"
+                       fill="#263B45">
+
+                        <text x="190" y="69">Glucose</text>
+
+                        <text x="190" y="144">Pyruvate</text>
+
+                        <text x="190" y="264">Pyruvate</text>
+
+                    </g>
+
+
+                    <!-- Glucose metabolism arrows -->
+
+                    <g fill="none"
+                       stroke="#647984"
+                       stroke-width="2"
+                       marker-end="url(#arrow-grey)">
+
+                        <path d="M190 83 V120"/>
+
+                        <path d="M190 158 V240"/>
+
+                    </g>
+
+                    <text x="202" y="105"
+                          font-family="Arial"
+                          font-size="12"
+                          fill="#647984">
+                        Glycolysis
+                    </text>
+
+
+                    <!-- Lactate production -->
+
+                    <rect x="15" y="120"
+                          width="75" height="38"
+                          rx="6"
+                          fill="#F9E4E4"
+                          stroke="#C47B7B"/>
+
+                    <text x="52.5" y="144"
+                          font-family="Arial"
+                          font-size="14"
+                          text-anchor="middle"
+                          fill="#A44343">
+                        Lactate
+                    </text>
+
+                    <path d="M110 139 H90"
+                          fill="none"
+                          stroke="#B44B4B"
+                          stroke-width="2"
+                          marker-end="url(#arrow-red)"/>
+
+                    <text x="100" y="110"
+                          font-family="Arial"
+                          font-size="11"
+                          text-anchor="middle"
+                          fill="#A44343">
+                        LDH
+                    </text>
+
+
+                    <!-- Impaired PDH pathway -->
+
+                    <path d="M190 278 V420 H280"
+                          fill="none"
+                          stroke="#B44B4B"
+                          stroke-width="2"
+                          stroke-dasharray="6 4"/>
+
+                    <rect x="110" y="310"
+                          width="160" height="52"
+                          rx="6"
+                          fill="#F9E4E4"
+                          stroke="#B44B4B"
+                          stroke-width="1.5"/>
+
+                    <text x="190" y="331"
+                          font-family="Arial"
+                          font-size="14"
+                          font-weight="bold"
+                          text-anchor="middle"
+                          fill="#A44343">
+                        PDH Complex
+                    </text>
+
+                    <text x="190" y="349"
+                          font-family="Arial"
+                          font-size="12"
+                          text-anchor="middle"
+                          fill="#A44343">
+                        Reduced activity
+                    </text>
+
+
+                    <!-- PDH inhibition symbol -->
+
+                    <path d="M178 380 L202 404
+                             M202 380 L178 404"
+                          stroke="#B44B4B"
+                          stroke-width="4"
+                          stroke-linecap="round"/>
+
+
+                    <!-- Ketogenic pathway boxes -->
+
+                    <g fill="#E0F2EB"
+                       stroke="#78B5A5"
+                       stroke-width="1.2">
+
+                        <rect x="440" y="45"
+                              width="180" height="38" rx="6"/>
+
+                        <rect x="440" y="240"
+                              width="180" height="38" rx="6"/>
+
+                        <rect x="440" y="310"
+                              width="180" height="38" rx="6"/>
+
+                        <rect x="440" y="380"
+                              width="180" height="38" rx="6"/>
+
+                    </g>
+
+
+                    <!-- Ketogenic pathway labels -->
+
+                    <g font-family="Arial"
+                       font-size="14"
+                       text-anchor="middle"
+                       fill="#263B45">
+
+                        <text x="530" y="69">
+                            β-Hydroxybutyrate
+                        </text>
+
+                        <text x="530" y="264">
+                            β-Hydroxybutyrate
+                        </text>
+
+                        <text x="530" y="334">
+                            Acetoacetate
+                        </text>
+
+                        <text x="530" y="404">
+                            Acetoacetyl-CoA
+                        </text>
+
+                    </g>
+
+
+                    <!-- Ketogenic pathway arrows -->
+
+                    <g fill="none"
+                       stroke="#287E78"
+                       stroke-width="2"
+                       marker-end="url(#arrow-green)">
+
+                        <path d="M530 83 V240"/>
+
+                        <path d="M530 278 V310"/>
+
+                        <path d="M530 348 V380"/>
+
+                        <path d="M530 418 V445 H440"/>
+
+                    </g>
+
+
+                    <!-- Ketogenic enzyme labels -->
+
+                    <g font-family="Arial"
+                       font-size="12"
+                       fill="#287E78">
+
+                        <text x="542" y="299">BDH1</text>
+
+                        <text x="542" y="369">SCOT</text>
+
+                        <text x="540" y="438">Thiolase</text>
+
+                    </g>
+
+
+                    <!-- Shared metabolic pathway -->
+
+                    <g fill="#D5EBE3"
+                       stroke="#287E78"
+                       stroke-width="1.5">
+
+                        <rect x="280" y="426"
+                              width="160" height="38" rx="6"/>
+
+                        <rect x="280" y="492"
+                              width="160" height="38" rx="6"/>
+
+                    </g>
+
+                    <path d="M280 420 V426"
+                          stroke="#B44B4B"
+                          stroke-width="2"
+                          stroke-dasharray="4 3"/>
+
+
+                    <!-- Shared pathway labels -->
+
+                    <g font-family="Arial"
+                       font-size="15"
+                       font-weight="bold"
+                       text-anchor="middle"
+                       fill="#263B45">
+
+                        <text x="360" y="450">Acetyl-CoA</text>
+
+                        <text x="360" y="516">TCA Cycle</text>
+
+                    </g>
+
+
+                    <!-- Shared pathway arrows -->
+
+                    <g fill="none"
+                       stroke="#287E78"
+                       stroke-width="2"
+                       marker-end="url(#arrow-green)">
+
+                        <path d="M360 464 V492"/>
+
+                        <path d="M360 530 V580"/>
+
+                    </g>
+
+
+                    <!-- Oxidative phosphorylation -->
+
+                    <text x="373" y="550"
+                          font-family="Arial"
+                          font-size="12"
+                          fill="#287E78">
+                        NADH / FADH₂
+                    </text>
+
+                    <text x="373" y="566"
+                          font-family="Arial"
+                          font-size="12"
+                          fill="#287E78">
+                        Oxidative phosphorylation
+                    </text>
+
+
+                    <!-- ATP production -->
+
+                    <rect x="255" y="580"
+                          width="210" height="36"
+                          rx="6"
+                          fill="#287E78"
+                          stroke="#287E78"/>
+
+                    <text x="360" y="603"
+                          font-family="Arial"
+                          font-size="15"
+                          font-weight="bold"
+                          text-anchor="middle"
+                          fill="#FFFFFF">
+                        ATP Production
+                    </text>
+
+                </svg>
+
+
+                <!-- Figure legend -->
+
+                <div class="figure-legend">
+
+                    <div class="legend-item">
+
+                        <span class="legend-colour legend-red"></span>
+
+                        Impaired pathway
+
+                    </div>
+
+                    <div class="legend-item">
+
+                        <span class="legend-colour legend-green"></span>
+
+                        Alternative pathway
+
+                    </div>
+
+                    <div class="legend-item">
+
+                        <span class="legend-colour legend-grey"></span>
+
+                        Conventional metabolism
+
+                    </div>
+
+                </div>
+
+
+                <!-- Pathway diagram caption -->
+
+                <figcaption class="study-caption"
+                            id="bypass-diagram-caption">
+
+                    <strong>
+                        Pathway diagram. Conventional glucose metabolism and ketogenic metabolic bypass in PDCD.
+                    </strong>
+
+                    Reduced pyruvate dehydrogenase complex activity impairs glucose-derived acetyl-CoA production. Ketone body metabolism provides an alternative route for acetyl-CoA production, supporting the TCA cycle and mitochondrial ATP synthesis.
+
+                </figcaption>
+
+            </figure>
 
         </section>
 

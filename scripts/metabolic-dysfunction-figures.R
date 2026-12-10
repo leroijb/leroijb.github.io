@@ -1,14 +1,32 @@
+# ============================================================
+# BIOCHEM 3D03 | My Way Project
+# Metabolic Dysfunction Figures
+# ============================================================
+
 library(ggplot2)
 
-# Create figure directory
+# Create output directory
 
-dir.create("figures", showWarnings = FALSE)
+dir.create(
+  "figures",
+  showWarnings = FALSE,
+  recursive = TRUE
+)
 
-# ==========================================
-# PYRUVATE CONCENTRATION DATA
-# ==========================================
+# ============================================================
+# Website colour scheme
+# ============================================================
 
-pyruvate <- data.frame(
+navy <- "#102B38"
+teal <- "#287E78"
+text_colour <- "#263B45"
+grid_colour <- "#DCE5E8"
+
+# ============================================================
+# Updated pyruvate concentrations
+# ============================================================
+
+pyruvate_data <- data.frame(
   Sample = c(
     "Blood Pyruvate",
     "Blood Pyruvate",
@@ -16,32 +34,24 @@ pyruvate <- data.frame(
     "CSF Pyruvate"
   ),
   Group = c(
-    "Normal",
+    "Normal upper limit",
     "PDCD",
-    "Normal",
+    "Normal upper limit",
     "PDCD"
   ),
   Concentration = c(
-    0.16,
+    0.12,
     0.76,
-    0.19,
+    0.15,
     0.47
   )
 )
 
-pyruvate$Sample <- factor(
-  pyruvate$Sample,
-  levels = c(
-    "Blood Pyruvate",
-    "CSF Pyruvate"
-  )
-)
+# ============================================================
+# Updated lactate concentrations
+# ============================================================
 
-# ==========================================
-# LACTATE CONCENTRATION DATA
-# ==========================================
-
-lactate <- data.frame(
+lactate_data <- data.frame(
   Sample = c(
     "Blood Lactate",
     "Blood Lactate",
@@ -49,217 +59,289 @@ lactate <- data.frame(
     "CSF Lactate"
   ),
   Group = c(
-    "Normal",
+    "Normal upper limit",
     "PDCD",
-    "Normal",
+    "Normal upper limit",
     "PDCD"
   ),
   Concentration = c(
-    2.0,
-    7.8,
-    2.4,
-    6.1
+    2.44,
+    7.80,
+    2.09,
+    6.10
   )
 )
 
-lactate$Sample <- factor(
-  lactate$Sample,
+# ============================================================
+# Set plotting order
+# ============================================================
+
+pyruvate_data$Sample <- factor(
+  pyruvate_data$Sample,
+  levels = c(
+    "Blood Pyruvate",
+    "CSF Pyruvate"
+  )
+)
+
+lactate_data$Sample <- factor(
+  lactate_data$Sample,
   levels = c(
     "Blood Lactate",
     "CSF Lactate"
   )
 )
 
-# Preserve original group order
-
-pyruvate$Group <- factor(
-  pyruvate$Group,
-  levels = c("Normal", "PDCD")
+pyruvate_data$Group <- factor(
+  pyruvate_data$Group,
+  levels = c(
+    "Normal upper limit",
+    "PDCD"
+  )
 )
 
-lactate$Group <- factor(
-  lactate$Group,
-  levels = c("Normal", "PDCD")
+lactate_data$Group <- factor(
+  lactate_data$Group,
+  levels = c(
+    "Normal upper limit",
+    "PDCD"
+  )
 )
 
-# ==========================================
-# SHARED WEBSITE COLOURS
-# ==========================================
+# ============================================================
+# Shared figure theme
+# ============================================================
 
-group_colours <- c(
-  "Normal" = "#287E78",
-  "PDCD" = "#B44B4B"
-)
-
-# ==========================================
-# SHARED GRAPH THEME
-# ==========================================
-
-website_theme <- theme_minimal(
-  base_size = 14
+figure_theme <- theme_minimal(
+  base_size = 13,
+  base_family = "sans"
 ) +
   theme(
     plot.title = element_text(
-      colour = "#102B38",
-      face = "bold",
       size = 17,
+      face = "bold",
+      colour = navy,
       hjust = 0.5,
-      margin = margin(b = 25)
+      margin = margin(b = 20)
     ),
+
     axis.title.y = element_text(
-      colour = "#263B45",
       size = 13,
-      margin = margin(r = 15)
+      face = "bold",
+      colour = text_colour,
+      margin = margin(r = 12)
     ),
+
+    axis.title.x = element_blank(),
+
     axis.text.x = element_text(
-      colour = "#263B45",
-      size = 13
+      size = 12,
+      face = "bold",
+      colour = text_colour
     ),
+
     axis.text.y = element_text(
-      colour = "#52636C",
-      size = 12
+      size = 11,
+      colour = text_colour
     ),
+
     panel.grid.major.x = element_blank(),
+
     panel.grid.minor = element_blank(),
+
     panel.grid.major.y = element_line(
-      colour = "#DCE5E8"
+      colour = grid_colour,
+      linewidth = 0.5
     ),
+
     axis.line.x = element_line(
-      colour = "#A6B6BF"
+      colour = navy,
+      linewidth = 0.5
     ),
+
     legend.position = "bottom",
+
     legend.title = element_blank(),
+
     legend.text = element_text(
-      size = 13,
-      colour = "#263B45"
+      size = 12,
+      colour = text_colour
     ),
+
+    legend.margin = margin(t = 12),
+
     plot.background = element_rect(
       fill = "white",
       colour = NA
     ),
+
+    panel.background = element_rect(
+      fill = "white",
+      colour = NA
+    ),
+
     plot.margin = margin(
-      25, 30, 20, 25
+      t = 25,
+      r = 30,
+      b = 20,
+      l = 25
     )
   )
 
-# ==========================================
-# FIGURE 1: PYRUVATE
-# ==========================================
+# ============================================================
+# Figure 1: Pyruvate concentrations
+# ============================================================
 
-p_pyruvate <- ggplot(
-  pyruvate,
+pyruvate_plot <- ggplot(
+  pyruvate_data,
   aes(
     x = Sample,
     y = Concentration,
     fill = Group
   )
 ) +
+
   geom_col(
     position = position_dodge(width = 0.75),
     width = 0.68
   ) +
-  scale_fill_manual(
-    values = group_colours
+
+  geom_text(
+    aes(
+      label = sprintf("%.2f", Concentration)
+    ),
+    position = position_dodge(width = 0.75),
+    vjust = -0.6,
+    size = 4,
+    colour = navy,
+    fontface = "bold"
   ) +
+
+  scale_fill_manual(
+    values = c(
+      "Normal upper limit" = navy,
+      "PDCD" = teal
+    )
+  ) +
+
   scale_y_continuous(
-    breaks = seq(0, 0.8, 0.2),
-    limits = c(0, 0.85),
+    breaks = seq(0, 0.8, by = 0.2),
+    limits = c(0, 0.9),
     expand = expansion(mult = c(0, 0))
   ) +
+
   labs(
-    title = paste(
-      "Blood and CSF Pyruvate Concentration:",
-      "Normal vs PDCD",
-      sep = "\n"
+    title = paste0(
+      "Blood and CSF Pyruvate Concentration:\n",
+      "Normal vs PDCD"
     ),
-    x = NULL,
     y = "Concentration (mmol/L)"
   ) +
-  website_theme
 
-# Display pyruvate graph
+  figure_theme
 
-print(p_pyruvate)
+# ============================================================
+# Figure 2: Lactate concentrations
+# ============================================================
 
-# Save pyruvate graph
+lactate_plot <- ggplot(
+  lactate_data,
+  aes(
+    x = Sample,
+    y = Concentration,
+    fill = Group
+  )
+) +
+
+  geom_col(
+    position = position_dodge(width = 0.75),
+    width = 0.68
+  ) +
+
+  geom_text(
+    aes(
+      label = sprintf("%.2f", Concentration)
+    ),
+    position = position_dodge(width = 0.75),
+    vjust = -0.6,
+    size = 4,
+    colour = navy,
+    fontface = "bold"
+  ) +
+
+  scale_fill_manual(
+    values = c(
+      "Normal upper limit" = navy,
+      "PDCD" = teal
+    )
+  ) +
+
+  scale_y_continuous(
+    breaks = seq(0, 8, by = 2),
+    limits = c(0, 9),
+    expand = expansion(mult = c(0, 0))
+  ) +
+
+  labs(
+    title = paste0(
+      "Blood and CSF Lactate Concentration:\n",
+      "Normal vs PDCD"
+    ),
+    y = "Concentration (mmol/L)"
+  ) +
+
+  figure_theme
+
+# ============================================================
+# Export figures as SVG
+# Uses base R SVG device; svglite is not required
+# ============================================================
 
 grDevices::svg(
   filename = "figures/pyruvate-normal-vs-pdcd.svg",
   width = 9,
-  height = 6,
+  height = 5.8,
   bg = "white"
 )
 
-print(p_pyruvate)
+print(pyruvate_plot)
 
 dev.off()
 
-# ==========================================
-# FIGURE 2: LACTATE
-# ==========================================
-
-p_lactate <- ggplot(
-  lactate,
-  aes(
-    x = Sample,
-    y = Concentration,
-    fill = Group
-  )
-) +
-  geom_col(
-    position = position_dodge(width = 0.75),
-    width = 0.68
-  ) +
-  scale_fill_manual(
-    values = group_colours
-  ) +
-  scale_y_continuous(
-    breaks = seq(0, 8, 2),
-    limits = c(0, 8.5),
-    expand = expansion(mult = c(0, 0))
-  ) +
-  labs(
-    title = paste(
-      "Blood and CSF Lactate Concentration:",
-      "Normal vs PDCD",
-      sep = "\n"
-    ),
-    x = NULL,
-    y = "Concentration (mmol/L)"
-  ) +
-  website_theme
-
-# Display lactate graph
-
-print(p_lactate)
-
-# Save lactate graph
 
 grDevices::svg(
   filename = "figures/lactate-normal-vs-pdcd.svg",
   width = 9,
-  height = 6,
+  height = 5.8,
   bg = "white"
 )
 
-print(p_lactate)
+print(lactate_plot)
 
 dev.off()
 
-# ==========================================
-# CONFIRM OUTPUT FILES
-# ==========================================
+# ============================================================
+# Verify output
+# ============================================================
 
-message(
-  "Pyruvate figure saved to: ",
-  normalizePath(
+cat(
+  "\nPyruvate figure created:",
+  file.exists(
     "figures/pyruvate-normal-vs-pdcd.svg"
-  )
+  ),
+  "\n"
 )
 
-message(
-  "Lactate figure saved to: ",
-  normalizePath(
+cat(
+  "Lactate figure created:",
+  file.exists(
     "figures/lactate-normal-vs-pdcd.svg"
-  )
+  ),
+  "\n"
+)
+
+cat(
+  "\nOutput directory:",
+  normalizePath("figures"),
+  "\n"
 )

@@ -58,10 +58,27 @@
             max-width: 900px;
         }
 
-        .cgi-table {
-            width: 100%;
+        .figure-caption {
+            border-top: 1px solid #DCE5E8;
+            margin-top: 20px;
+            padding-top: 15px;
+            color: #52636C;
+            font-size: 14px;
+            line-height: 1.7;
+            text-align: left;
+        }
+
+        .figure-caption strong {
+            color: #102B38;
+        }
+
+        .table-container {
             max-width: 600px;
             margin: 30px auto;
+        }
+
+        .cgi-table {
+            width: 100%;
             border-collapse: separate;
             border-spacing: 0;
             border: 1px solid #DCE5E8;
@@ -100,6 +117,19 @@
             color: #A44343;
         }
 
+        .table-caption {
+            caption-side: bottom;
+            margin-top: 15px;
+            color: #52636C;
+            font-size: 14px;
+            line-height: 1.7;
+            text-align: left;
+        }
+
+        .table-caption strong {
+            color: #102B38;
+        }
+
         .article-link {
             color: #287E78;
             font-size: 14px;
@@ -108,19 +138,6 @@
 
         .article-link:hover {
             text-decoration: underline;
-        }
-
-        .pending-study {
-            min-height: 120px;
-            background: #F0F5F5;
-            border: 2px dashed #A6B6BF;
-            border-radius: 8px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
-            color: #647984;
-            padding: 20px;
         }
 
         .page-navigation {
@@ -177,6 +194,15 @@
             .cgi-table td {
                 padding: 10px 12px;
                 font-size: 14px;
+            }
+
+            .study-figure {
+                margin: 25px auto;
+            }
+
+            .figure-caption,
+            .table-caption {
+                font-size: 13px;
             }
 
             .page-navigation {
@@ -263,7 +289,7 @@
             <div class="section-divider"></div>
 
             <p>
-                The ketogenic diet involves consuming a diet high in fat and low in carbohydrates, mimicking the metabolic state of long-term fasting. This dietary plan must be individualized to each patient, taking into consideration patient-specific factors, such as feeding method, metabolic tolerance and expected ketosis (Madsen et al., 2026). By restricting carbohydrate intake, metabolism is shifted away from glycolysis, and towards beta-oxidation and ketogenesis. If ketosis is successfully attained and maintained, there is decreased reliance on PDH for the production of acetyl-CoA, as β-oxidation provides an alternate source. Furthermore, ketone bodies may be produced to supply energy to other tissues, such as the brain.
+                The ketogenic diet (KD) involves consuming meals high in fat and low in carbohydrates, mimicking the metabolic state of long-term fasting. This dietary plan must be individualized to each patient, taking into consideration patient-specific factors, such as feeding method, metabolic tolerance and expected ketosis (Madsen et al., 2026). By restricting carbohydrate intake, metabolism is shifted away from glycolysis, and towards beta-oxidation and ketogenesis. If ketosis is successfully attained and maintained, there is decreased reliance on PDH for the production of acetyl-CoA, as β-oxidation provides an alternate source. Furthermore, ketone bodies may be produced to supply energy to other tissues, such as the brain.
             </p>
 
         </section>
@@ -282,11 +308,15 @@
             <div class="section-divider"></div>
 
             <p>
-                Normally, the pyruvate dehydrogenase (PDH) complex catalyzes the conversion of pyruvate to acetyl-CoA, serving as the link between glycolysis and the TCA cycle. In patients with PDCD, this reaction is disrupted as PDH activity is impaired. This results in the accumulation of pyruvate, and consequently, lactate which may result in secondary lactic acidosis.
+                Normally, the pyruvate dehydrogenase (PDH) complex catalyzes the conversion of pyruvate to acetyl-CoA, providing a link between glycolysis and the TCA cycle. However, PDH activity is impaired in PDCD patients, resulting in the accumulation of pyruvate. Excess pyruvate is converted into lactate by lactate dehydrogenase, which may result in secondary lactic acidosis (Madsen et al., 2026).
             </p>
 
             <p>
-                The ketogenic diet (KD) provides an alternate source of acetyl-CoA, that does not rely on PDH. Instead, acetyl-CoA is generated through the β-oxidation of fatty acids, which can directly enter the TCA cycle. In the liver, acetyl-CoA can also be converted into ketone bodies through ketogenesis and transported to other tissues, such as the brain. At these tissues, ketone bodies are converted back into acetyl-CoA, where they can enter the TCA cycle to support energy production.
+                The ketogenic diet provides the body with an alternate mechanism of acetyl-CoA production that does not rely on PDH. By consuming a diet high in fat, acetyl-CoA can instead be generated through the β-oxidation of fatty acids. In the liver, acetyl-CoA can further be converted into ketone bodies (e.g. β-hydroxybutyrate and acetoacetate) and transported to other tissues, such as the brain. Ketone bodies can cross the blood-brain barrier with the support of monocarboxylate transporters (MCTs) (Ojeda and Hurley, 2023).
+            </p>
+
+            <p>
+                In the brain, ketone bodies are converted back into acetyl-CoA, where they can enter the TCA cycle to generate ATP. Specifically, β-hydroxybutyrate is converted into acetoacetate by BDH1, which is converted to acetoacetyl-CoA by SCOT, and finally acetyl-CoA by thiolase. This is especially important for the brain, which typically relies on glucose for energy under normal circumstances (Ojeda and Hurley, 2023). During carbohydrate deprivation, such as that induced by the ketogenic diet, ketone bodies can be used as an alternative source of energy (Ojeda and Hurley, 2023).
             </p>
 
         </section>
@@ -304,144 +334,13 @@
 
 
         <!-- =====================================
-             STUDY 1
-             ===================================== -->
-
-        <section class="content-section">
-
-            <h2>Study 1</h2>
-
-            <div class="section-divider"></div>
-
-            <p>
-                In a combined literature review by Madsen et al., seizure control was the most consistently reported benefit of ketogenic diet therapy, followed by improved developmental outcomes (Madsen et al., 2026). These findings were reported by 41 Registered Dietitians (RD) and 14 Medical Doctors (MD).
-            </p>
-
-
-            <!-- Madsen figure -->
-
-            <figure class="study-figure">
-
-                <img
-                    src="figures/madsen-ketosis-benefits.svg"
-                    alt="Benefits of Targeting Specific Levels of Ketosis"
-                    loading="lazy">
-
-            </figure>
-
-        </section>
-
-
-        <!-- =====================================
-             STUDY 2
-             ===================================== -->
-
-        <section class="content-section">
-
-            <h2>Study 2</h2>
-
-            <div class="section-divider"></div>
-
-            <p>
-                In a longitudinal cohort study performed by Sofou et al., 19 pediatric patients diagnosed with PDCD were treated with a ketogenic diet (Sofou et al., 2017). Overall treatment outcome was assessed using the Clinical Global Impression of Improvement (CGI-I) scale. This scale ranges from 1 to 7, comparing a patient's current condition to their baseline condition as follows:
-            </p>
-
-
-            <!-- CGI-I scale -->
-
-            <table class="cgi-table"
-                   aria-label="Clinical Global Impression of Improvement scale">
-
-                <tbody>
-
-                    <tr class="cgi-improved">
-
-                        <td class="cgi-score">1</td>
-
-                        <td>= Very much improved</td>
-
-                    </tr>
-
-                    <tr class="cgi-improved">
-
-                        <td class="cgi-score">2</td>
-
-                        <td>= Much improved</td>
-
-                    </tr>
-
-                    <tr class="cgi-improved">
-
-                        <td class="cgi-score">3</td>
-
-                        <td>= Minimally improved</td>
-
-                    </tr>
-
-                    <tr class="cgi-unchanged">
-
-                        <td class="cgi-score">4</td>
-
-                        <td>= No change from baseline</td>
-
-                    </tr>
-
-                    <tr class="cgi-worsened">
-
-                        <td class="cgi-score">5</td>
-
-                        <td>= Minimally worse</td>
-
-                    </tr>
-
-                    <tr class="cgi-worsened">
-
-                        <td class="cgi-score">6</td>
-
-                        <td>= Much worse</td>
-
-                    </tr>
-
-                    <tr class="cgi-worsened">
-
-                        <td class="cgi-score">7</td>
-
-                        <td>= Very much worse</td>
-
-                    </tr>
-
-                </tbody>
-
-            </table>
-
-
-            <p>
-                Of the 19 pediatric patients, 3 were very much improved, 9 much improved, 6 minimally improved, and 1 much worse (Soufou et al., 2017). Despite these findings, this study does not provide direct evidence attributing the diet to these improvements. Nonetheless, these results do support the potential benefits of ketogenic diet therapy for PDCD.
-            </p>
-
-
-            <!-- Sofou lactate figure -->
-
-            <figure class="study-figure">
-
-                <img
-                    src="figures/sofou-lactate-before-after.svg"
-                    alt="Lactate concentrations before and after ketogenic diet therapy in Sofou et al., 2017"
-                    loading="lazy">
-
-            </figure>
-
-        </section>
-
-
-        <!-- =====================================
-             STUDY 3
+             STUDY 1: OGAWA ET AL.
              ===================================== -->
 
         <section class="content-section">
 
             <h2>
-                Study 3: Metabolomic Analysis of KD Treated Individual
+                Study 1: Metabolomic Analysis in cerebrospinal fluid and serum of KD Treated Individual
             </h2>
 
             <div class="section-divider"></div>
@@ -460,44 +359,206 @@
             </p>
 
             <p>
-                In a study by Ogawa et al., an infant with PDCD was treated with vitamin B1 supplementation and ketogenic diet therapy (Ogawa et al., 2023). Following vitamin supplementation (day 0), the infant began ketogenic diet therapy on day 8 with a 1:1 ketogenic ratio, progressing to a 1.9:1 ratio by day 21, and eventually a 3:1 ratio by day 52. A metabolomic analysis was performed on serum and cerebrospinal fluid (CSF) samples prior to and following initiation of ketogenic diet therapy. Levels of lactate, pyruvate, ketone bodies, and TCA cycle intermediates were measured. The results are as follows:
+                In a study by Ogawa et al., an infant with PDCD was treated with vitamin B1 (thiamine) supplementation and ketogenic diet therapy (Ogawa et al., 2023). TPP (thiamine pyrophosphate) is a derivative of thiamine, which is a known cofactor for PDH (Mrowicka et al., 2023). The infant began with vitamin supplementation on day 0. Ketogenic diet therapy began on day 8 with a 1:1 ketogenic ratio, progressing to a 1.9:1 ratio by day 21, and eventually a 3:1 ratio by day 52. Ketogenic ratios are defined as the weight ratio of lipid to protein and carbohydrate.
+            </p>
+
+            <p>
+                A metabolomic analysis was performed on serum and cerebrospinal fluid (CSF) samples prior to and throughout ketogenic diet therapy. Levels of lactate, pyruvate, ketone bodies, and TCA cycle intermediates were measured. The results are as follows:
             </p>
 
 
-            <!-- Ogawa metabolomic figure -->
+            <!-- Figure 1: Ogawa metabolomic analysis -->
 
             <figure class="study-figure metabolomic-figure">
 
                 <img
                     src="figures/ogawa-metabolomic-analysis.png"
-                    alt="Metabolomic analysis of CSF and serum samples from Ogawa et al., 2023"
+                    alt="Metabolomic analysis of cerebrospinal fluid and blood serum before and throughout ketogenic diet therapy"
                     loading="lazy">
+
+                <figcaption class="figure-caption">
+
+                    <strong>Figure 1.</strong>
+                    Lactate, pyruvate, and TCA cycle intermediate concentrations in an infant, prior to and throughout ketogenic diet therapy in CSF (top graph) and blood serum (bottom graph). Ketogenic diet therapy began on day 8 (blue) with a 1:1 ketogenic ratio, progressing to a 1.9:1 ratio by day 21 (yellow), and eventually a 3:1 ratio by day 52 (green). A decrease in lactate and pyruvate was observed, while ketone bodies acetoacetate and β-hydroxybutyrate, and TCA cycle intermediates increased.
+
+                </figcaption>
 
             </figure>
 
 
             <p>
-                Lactate and pyruvate concentration decreased in both CSF and serum samples, while ketone body levels (acetoacetate and β-hydroxybutyrate) increased. These changes are reflective of the ketogenic diet. Reduced carbohydrate intake decreases the availability of glucose, resulting in decreased pyruvate and consequently, lactate. Meanwhile, the increases observed in ketone body levels (acetoacetate and β-hydroxybutyrate) can be explained by the increased intake of fatty acids. Furthermore, they observed an increase in the total amounts of TCA cycle substrates and glutamate, both of which were in proportion to the ketogenic ratio. The increase in TCA cycle substrates can be explained by the shift towards β-oxidation, which increases the availability of acetyl-CoA that can enter the TCA cycle. Meanwhile, glutamate is an excitatory neurotransmitter within the central nervous system. Prior to treatment, glutamate was absent in the patient’s CSF. By day 52, glutamate was detected in the patient’s CSF, which was accompanied by clinical improvement. The presence of glutamate in the CSF may serve as a potential biomarker for neuronal recovery (Ogawa et al., 2023).
+                Lactate and pyruvate concentration decreased in both CSF and serum samples, while ketone body levels (acetoacetate and β-hydroxybutyrate) increased. These changes are reflective of the ketogenic diet. Reduced carbohydrate intake decreases the availability of glucose, resulting in decreased pyruvate production and consequently, lactate. Meanwhile, the increases observed in ketone body levels (acetoacetate and β-hydroxybutyrate) can be explained by the increased intake of fatty acids. Furthermore, they observed an increase in the total amounts of TCA cycle substrates and glutamate, both of which were in proportion to the ketogenic ratio. The increase in TCA cycle substrates can be explained by the shift towards β-oxidation, which increases the availability of acetyl-CoA that can enter the TCA cycle.
+            </p>
+
+            <p>
+                Although the study does not propose an explanation for why glutamate increased, the change may be related to glutamate’s relationship to α-ketoglutarate during transamination. During transamination, α-ketoglutarate accepts an amino group from an amino acid, yielding glutamate and an α-keto acid. Glutamate is an excitatory neurotransmitter within the central nervous system (Ogawa et al., 2023). Prior to treatment, glutamate was absent in the patient’s CSF (Ogawa et al., 2023). However, by day 52, glutamate was detected in the patient’s CSF, which was accompanied by clinical improvement (Ogawa et al., 2023). The presence of glutamate in the CSF may serve as a potential biomarker for neuronal recovery (Ogawa et al., 2023).
             </p>
 
         </section>
 
 
         <!-- =====================================
-             STUDY 4 PLACEHOLDER
+             STUDY 2: SOFOU ET AL.
              ===================================== -->
 
         <section class="content-section">
 
-            <h2>Study 4:</h2>
+            <h2>
+                Study 2: Overall Treatment Outcomes of KD in Pediatric Patients
+            </h2>
 
             <div class="section-divider"></div>
 
-            <div class="pending-study">
+            <p>
+                In a longitudinal cohort study performed by Sofou et al., 19 pediatric patients diagnosed with PDCD were treated with a ketogenic diet (Sofou et al., 2017). Overall treatment outcome was assessed using the Clinical Global Impression of Improvement (CGI-I) scale. This scale ranges from 1 to 7, comparing a patient's current condition to their baseline condition as follows:
+            </p>
 
-                Additional study to be added.
+
+            <!-- Table 1: CGI-I scale -->
+
+            <div class="table-container">
+
+                <table class="cgi-table"
+                       aria-label="Clinical Global Impression of Improvement scale">
+
+                    <caption class="table-caption">
+
+                        <strong>Table 1.</strong>
+                        Clinical Global Impression of Improvement scale (Busner and Targum, 2007).
+
+                    </caption>
+
+                    <tbody>
+
+                        <tr class="cgi-improved">
+
+                            <td class="cgi-score">1</td>
+
+                            <td>= Very much improved</td>
+
+                        </tr>
+
+                        <tr class="cgi-improved">
+
+                            <td class="cgi-score">2</td>
+
+                            <td>= Much improved</td>
+
+                        </tr>
+
+                        <tr class="cgi-improved">
+
+                            <td class="cgi-score">3</td>
+
+                            <td>= Minimally improved</td>
+
+                        </tr>
+
+                        <tr class="cgi-unchanged">
+
+                            <td class="cgi-score">4</td>
+
+                            <td>= No change from baseline</td>
+
+                        </tr>
+
+                        <tr class="cgi-worsened">
+
+                            <td class="cgi-score">5</td>
+
+                            <td>= Minimally worse</td>
+
+                        </tr>
+
+                        <tr class="cgi-worsened">
+
+                            <td class="cgi-score">6</td>
+
+                            <td>= Much worse</td>
+
+                        </tr>
+
+                        <tr class="cgi-worsened">
+
+                            <td class="cgi-score">7</td>
+
+                            <td>= Very much worse</td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
 
             </div>
+
+
+            <p>
+                Of the 19 pediatric patients, 3 were very much improved, 9 much improved, 6 minimally improved, and 1 much worse (Soufou et al., 2017). Despite these findings, this study does not provide direct evidence attributing the diet to these improvements. Nonetheless, these results do support the potential benefits of ketogenic diet therapy for PDCD.
+            </p>
+
+
+            <!-- Figure 2: Sofou blood lactate levels -->
+
+            <figure class="study-figure">
+
+                <img
+                    src="figures/sofou-lactate-before-after.svg"
+                    alt="Blood lactate levels in pediatric patients before and after ketogenic diet therapy"
+                    loading="lazy">
+
+                <figcaption class="figure-caption">
+
+                    <strong>Figure 2.</strong>
+                    Blood lactate levels in 19 pediatric patients, prior to and following ketogenic diet therapy. Blood lactate concentrations above 2 mmol/l are considered to be elevated. Overall, a decrease in blood lactate was observed in the majority of patients, following treatment.
+
+                </figcaption>
+
+            </figure>
+
+
+            <p>
+                Prior to treatment, elevated blood lactate (&gt;2 mmol/l) was found in 12 of 18 patients (data for one patient is not available) (Soufou et al., 2017). At the last follow up, this decreased to only 4 of 19 patients (Soufou et al., 2017). An overall trend can be observed, of decreased blood lactate following treatment. This is because KD reduces the amount of glucose entering glycolysis, resulting in reduced pyruvate. Consequently, less pyruvate leads to decreased production of lactate by lactate dehydrogenase.
+            </p>
+
+        </section>
+
+
+        <!-- =====================================
+             STUDY 3: MADSEN ET AL.
+             ===================================== -->
+
+        <section class="content-section">
+
+            <h2>
+                Study 3: Symptom Improvements after Achieving Ketosis
+            </h2>
+
+            <div class="section-divider"></div>
+
+
+            <!-- Figure 3: Madsen ketosis benefits -->
+
+            <figure class="study-figure">
+
+                <img
+                    src="figures/madsen-ketosis-benefits.svg"
+                    alt="Reported symptom improvements after achieving ketosis according to registered dietitians and medical doctors"
+                    loading="lazy">
+
+                <figcaption class="figure-caption">
+
+                    <strong>Figure 3.</strong>
+                    Reported symptom improvements after achieving ketosis, according to 41 Registered Dietitians (RD) and 14 Medical Doctors (MD).
+
+                </figcaption>
+
+            </figure>
+
+
+            <p>
+                In a combined literature review by Madsen et al., seizure control was the most consistently reported benefit of ketogenic diet therapy, followed by improved developmental outcomes (Madsen et al., 2026).
+            </p>
 
         </section>
 

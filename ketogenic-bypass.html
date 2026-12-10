@@ -11,6 +11,8 @@
 
     <style>
 
+        /* Main content sections */
+
         .evidence-heading {
             color: #102B38;
             font-size: 30px;
@@ -43,34 +45,57 @@
             margin-bottom: 0;
         }
 
-        .study-figure {
-            max-width: 850px;
-            margin: 35px auto;
-        }
 
-        .study-figure img {
+        /* Scientific figures */
+
+        .content-section figure.study-figure {
             display: block;
             width: 100%;
-            height: auto;
+            max-width: 850px;
+            margin: 35px auto;
+            padding: 0;
         }
 
-        .metabolomic-figure {
+        .content-section figure.metabolomic-figure {
             max-width: 900px;
         }
 
-        .figure-caption {
+        .content-section figure.study-figure img {
+            display: block;
+            width: 100%;
+            max-width: 100%;
+            height: auto;
+            margin: 0 auto;
+        }
+
+
+        /* Dedicated scientific figure captions */
+
+        .content-section figure.study-figure > figcaption.study-caption {
+            display: block;
+            width: 100%;
+            box-sizing: border-box;
+            margin: 12px 0 0;
+            padding: 12px 0 0;
             border-top: 1px solid #DCE5E8;
-            margin-top: 20px;
-            padding-top: 15px;
+            background: transparent;
             color: #52636C;
-            font-size: 14px;
-            line-height: 1.7;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 13px;
+            font-weight: 400;
+            font-style: normal;
+            line-height: 1.65;
             text-align: left;
         }
 
-        .figure-caption strong {
+        .content-section figure.study-figure > figcaption.study-caption strong {
             color: #102B38;
+            font-size: inherit;
+            font-weight: 700;
         }
+
+
+        /* CGI-I scale table */
 
         .table-container {
             max-width: 600px;
@@ -117,18 +142,27 @@
             color: #A44343;
         }
 
-        .table-caption {
+
+        /* Table caption */
+
+        .content-section .cgi-table caption.table-caption {
             caption-side: bottom;
-            margin-top: 15px;
+            padding: 12px 0 0;
             color: #52636C;
-            font-size: 14px;
-            line-height: 1.7;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 13px;
+            font-weight: 400;
+            line-height: 1.65;
             text-align: left;
         }
 
         .table-caption strong {
             color: #102B38;
+            font-weight: 700;
         }
+
+
+        /* Research article links */
 
         .article-link {
             color: #287E78;
@@ -139,6 +173,9 @@
         .article-link:hover {
             text-decoration: underline;
         }
+
+
+        /* Previous and next page navigation */
 
         .page-navigation {
             display: grid;
@@ -173,6 +210,9 @@
             text-align: right;
         }
 
+
+        /* Mobile formatting */
+
         @media (max-width: 600px) {
 
             .evidence-heading {
@@ -196,13 +236,17 @@
                 font-size: 14px;
             }
 
-            .study-figure {
+            .content-section figure.study-figure {
                 margin: 25px auto;
             }
 
-            .figure-caption,
-            .table-caption {
-                font-size: 13px;
+            .content-section figure.study-figure > figcaption.study-caption {
+                font-size: 12px;
+                line-height: 1.6;
+            }
+
+            .content-section .cgi-table caption.table-caption {
+                font-size: 12px;
             }
 
             .page-navigation {
@@ -367,16 +411,18 @@
             </p>
 
 
-            <!-- Figure 1: Ogawa metabolomic analysis -->
+            <!-- Figure 1 and its caption -->
 
-            <figure class="study-figure metabolomic-figure">
+            <figure class="study-figure metabolomic-figure"
+                    aria-labelledby="figure-1-caption">
 
                 <img
                     src="figures/ogawa-metabolomic-analysis.png"
                     alt="Metabolomic analysis of cerebrospinal fluid and blood serum before and throughout ketogenic diet therapy"
                     loading="lazy">
 
-                <figcaption class="figure-caption">
+                <figcaption class="study-caption"
+                            id="figure-1-caption">
 
                     <strong>Figure 1.</strong>
                     Lactate, pyruvate, and TCA cycle intermediate concentrations in an infant, prior to and throughout ketogenic diet therapy in CSF (top graph) and blood serum (bottom graph). Ketogenic diet therapy began on day 8 (blue) with a 1:1 ketogenic ratio, progressing to a 1.9:1 ratio by day 21 (yellow), and eventually a 3:1 ratio by day 52 (green). A decrease in lactate and pyruvate was observed, while ketone bodies acetoacetate and β-hydroxybutyrate, and TCA cycle intermediates increased.
@@ -385,6 +431,8 @@
 
             </figure>
 
+
+            <!-- Figure 1 discussion -->
 
             <p>
                 Lactate and pyruvate concentration decreased in both CSF and serum samples, while ketone body levels (acetoacetate and β-hydroxybutyrate) increased. These changes are reflective of the ketogenic diet. Reduced carbohydrate intake decreases the availability of glucose, resulting in decreased pyruvate production and consequently, lactate. Meanwhile, the increases observed in ketone body levels (acetoacetate and β-hydroxybutyrate) can be explained by the increased intake of fatty acids. Furthermore, they observed an increase in the total amounts of TCA cycle substrates and glutamate, both of which were in proportion to the ketogenic ratio. The increase in TCA cycle substrates can be explained by the shift towards β-oxidation, which increases the availability of acetyl-CoA that can enter the TCA cycle.
@@ -414,7 +462,7 @@
             </p>
 
 
-            <!-- Table 1: CGI-I scale -->
+            <!-- Table 1 and its caption -->
 
             <div class="table-container">
 
@@ -498,16 +546,18 @@
             </p>
 
 
-            <!-- Figure 2: Sofou blood lactate levels -->
+            <!-- Figure 2 and its caption -->
 
-            <figure class="study-figure">
+            <figure class="study-figure"
+                    aria-labelledby="figure-2-caption">
 
                 <img
                     src="figures/sofou-lactate-before-after.svg"
                     alt="Blood lactate levels in pediatric patients before and after ketogenic diet therapy"
                     loading="lazy">
 
-                <figcaption class="figure-caption">
+                <figcaption class="study-caption"
+                            id="figure-2-caption">
 
                     <strong>Figure 2.</strong>
                     Blood lactate levels in 19 pediatric patients, prior to and following ketogenic diet therapy. Blood lactate concentrations above 2 mmol/l are considered to be elevated. Overall, a decrease in blood lactate was observed in the majority of patients, following treatment.
@@ -516,6 +566,8 @@
 
             </figure>
 
+
+            <!-- Figure 2 discussion -->
 
             <p>
                 Prior to treatment, elevated blood lactate (&gt;2 mmol/l) was found in 12 of 18 patients (data for one patient is not available) (Soufou et al., 2017). At the last follow up, this decreased to only 4 of 19 patients (Soufou et al., 2017). An overall trend can be observed, of decreased blood lactate following treatment. This is because KD reduces the amount of glucose entering glycolysis, resulting in reduced pyruvate. Consequently, less pyruvate leads to decreased production of lactate by lactate dehydrogenase.
@@ -537,16 +589,18 @@
             <div class="section-divider"></div>
 
 
-            <!-- Figure 3: Madsen ketosis benefits -->
+            <!-- Figure 3 and its caption -->
 
-            <figure class="study-figure">
+            <figure class="study-figure"
+                    aria-labelledby="figure-3-caption">
 
                 <img
                     src="figures/madsen-ketosis-benefits.svg"
                     alt="Reported symptom improvements after achieving ketosis according to registered dietitians and medical doctors"
                     loading="lazy">
 
-                <figcaption class="figure-caption">
+                <figcaption class="study-caption"
+                            id="figure-3-caption">
 
                     <strong>Figure 3.</strong>
                     Reported symptom improvements after achieving ketosis, according to 41 Registered Dietitians (RD) and 14 Medical Doctors (MD).
@@ -555,6 +609,8 @@
 
             </figure>
 
+
+            <!-- Figure 3 discussion -->
 
             <p>
                 In a combined literature review by Madsen et al., seizure control was the most consistently reported benefit of ketogenic diet therapy, followed by improved developmental outcomes (Madsen et al., 2026).
@@ -594,7 +650,7 @@
     </main>
 
 
-    <!-- Footer -->
+    <!-- Website footer -->
 
     <footer>
 
@@ -620,6 +676,7 @@
 
                 </div>
 
+
                 <div class="footer-author-section">
 
                     <div class="footer-label">
@@ -641,6 +698,7 @@
                 </div>
 
             </div>
+
 
             <div class="footer-bottom">
 

@@ -2,15 +2,195 @@
 <html lang="en">
 
 <head>
+
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
 
     <title>Conclusion &amp; Future Directions | BIOCHEM 3D03</title>
 
     <link rel="stylesheet" href="style.css">
+
+    <style>
+
+        /* Research question panel */
+
+        .research-question-panel {
+            background: #153D4B;
+            border-radius: 8px;
+            padding: 35px 50px;
+            margin-bottom: 30px;
+        }
+
+        .research-question-label {
+            color: #91D5C9;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+        }
+
+        .research-question-panel h2 {
+            color: #FFFFFF;
+            font-size: 24px;
+            line-height: 1.6;
+            font-weight: 600;
+            margin: 0;
+        }
+
+
+        /* Main content sections */
+
+        .content-section {
+            background: #FFFFFF;
+            border: 1px solid #DCE5E8;
+            border-radius: 8px;
+            padding: 40px 50px;
+            margin-bottom: 30px;
+        }
+
+        .content-section h2 {
+            color: #102B38;
+            font-size: 25px;
+            line-height: 1.4;
+            margin: 0;
+        }
+
+        .content-section p {
+            color: #263B45;
+            font-size: 17px;
+            line-height: 1.9;
+            margin: 0 0 20px;
+        }
+
+        .content-section p:last-child {
+            margin-bottom: 0;
+        }
+
+
+        /* Key finding panel */
+
+        .key-finding {
+            background: #F0F7F6;
+            border-left: 4px solid #287E78;
+            border-radius: 0 6px 6px 0;
+            padding: 25px 30px;
+            margin-top: 30px;
+        }
+
+        .key-finding-label {
+            color: #287E78;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .content-section .key-finding p {
+            color: #102B38;
+            font-size: 18px;
+            font-weight: 600;
+            line-height: 1.7;
+            margin: 0;
+        }
+
+
+        /* Previous and next page navigation */
+
+        .page-navigation {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-top: 40px;
+        }
+
+        .page-nav-link {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            background: #FFFFFF;
+            border: 1px solid #DCE5E8;
+            border-radius: 8px;
+            padding: 20px 25px;
+            text-decoration: none;
+            color: #287E78;
+            transition: border-color 0.2s;
+        }
+
+        .page-nav-link:hover {
+            border-color: #287E78;
+        }
+
+        .page-nav-label {
+            font-size: 13px;
+            color: #647984;
+        }
+
+        .next-page {
+            text-align: right;
+        }
+
+
+        /* Mobile formatting */
+
+        @media (max-width: 600px) {
+
+            .research-question-panel {
+                padding: 25px;
+            }
+
+            .research-question-label {
+                font-size: 11px;
+                letter-spacing: 1.5px;
+            }
+
+            .research-question-panel h2 {
+                font-size: 20px;
+            }
+
+            .content-section {
+                padding: 25px;
+            }
+
+            .content-section h2 {
+                font-size: 22px;
+            }
+
+            .content-section p {
+                font-size: 16px;
+            }
+
+            .key-finding {
+                padding: 20px;
+            }
+
+            .content-section .key-finding p {
+                font-size: 16px;
+            }
+
+            .page-navigation {
+                gap: 10px;
+            }
+
+            .page-nav-link {
+                padding: 15px;
+                font-size: 14px;
+            }
+
+        }
+
+    </style>
+
 </head>
 
+
 <body class="subpage" id="top">
+
+
+    <!-- Navigation -->
 
     <nav aria-label="Main navigation">
 
@@ -18,19 +198,34 @@
 
         <a href="pdcd.html">PDCD</a>
 
-        <a href="metabolic-pathways.html">Metabolic Pathways</a>
+        <a href="metabolic-pathways.html">
+            Metabolic Pathways
+        </a>
 
-        <a href="metabolic-dysfunction.html">Metabolic Dysfunction</a>
+        <a href="metabolic-dysfunction.html">
+            Metabolic Dysfunction
+        </a>
 
-        <a href="ketogenic-bypass.html">Ketogenic Bypass</a>
+        <a href="ketogenic-bypass.html">
+            Ketogenic Bypass
+        </a>
 
-        <a href="clinical-manifestations.html">Clinical Manifestations</a>
+        <a href="clinical-manifestations.html">
+            Clinical Manifestations
+        </a>
 
-        <a href="conclusion.html" class="active" aria-current="page">Conclusion</a>
+        <a href="conclusion.html"
+           class="active"
+           aria-current="page">
+            Conclusion
+        </a>
 
         <a href="references.html">References</a>
 
     </nav>
+
+
+    <!-- Page title -->
 
     <header class="title-banner">
 
@@ -44,11 +239,204 @@
 
     </header>
 
+
+    <!-- Main content -->
+
     <main>
 
-        <!-- Future scientific content -->
+
+        <!-- =====================================
+             RESEARCH QUESTION
+             ===================================== -->
+
+        <section class="research-question-panel"
+                 aria-labelledby="research-question-heading">
+
+            <div class="research-question-label">
+                Revisiting Our Research Question
+            </div>
+
+            <h2 id="research-question-heading">
+                How does ketone body metabolism bypass the pyruvate dehydrogenase complex in PDCD to restore mitochondrial acetyl-CoA production and ATP synthesis?
+            </h2>
+
+        </section>
+
+
+        <!-- =====================================
+             CONCLUSION
+             ===================================== -->
+
+        <section class="content-section">
+
+            <h2>Conclusion</h2>
+
+            <div class="section-divider"></div>
+
+            <p>
+                Pyruvate dehydrogenase complex deficiency disrupts the conversion of pyruvate to acetyl-CoA, reducing ATP production and causing the accumulation of pyruvate and lactate. The resulting energy deficit particularly affects the brain, contributing to neurological abnormalities, developmental delays and seizures (Sofou et al., 2017).
+            </p>
+
+            <p>
+                Ketogenic metabolism provides an alternative mechanism for mitochondrial acetyl-CoA production that is independent of the pyruvate dehydrogenase complex. Through fatty acid β-oxidation, ketogenesis and ketone body utilization, the ketogenic diet supports TCA cycle activity and ATP production while reducing reliance on glucose metabolism (Ojeda and Hurley, 2023).
+            </p>
+
+            <p>
+                The studies examined demonstrate that ketogenic diet therapy is associated with reduced lactate and pyruvate concentrations, increased levels of TCA cycle intermediates and improvements in clinical symptoms, particularly seizure control and developmental outcomes (Sofou et al., 2017; Ogawa et al., 2023; Madsen et al., 2026). Although the ketogenic diet does not correct the underlying genetic defect, it provides a metabolic bypass that can partially compensate for impaired glucose oxidation.
+            </p>
+
+
+            <!-- Key finding -->
+
+            <div class="key-finding">
+
+                <div class="key-finding-label">
+                    Key Finding
+                </div>
+
+                <p>
+                    Ketogenic metabolism provides a metabolic bypass rather than correcting the underlying enzymatic defect.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             FUTURE DIRECTIONS
+             ===================================== -->
+
+        <section class="content-section">
+
+            <h2>Future Directions</h2>
+
+            <div class="section-divider"></div>
+
+            <p>
+                Despite the observed benefits of ketogenic diet therapy, further research is needed to establish its long-term effectiveness and understand why treatment outcomes vary between patients (Sofou et al., 2017; Madsen et al., 2026).
+            </p>
+
+            <p>
+                Future studies could investigate the relationship between specific PDC mutations, residual enzymatic activity and responsiveness to ketogenic diet therapy. This could support the development of individualized dietary interventions based on a patient's genetic and metabolic characteristics.
+            </p>
+
+            <p>
+                Further metabolomic studies could also investigate whether changes in ketone bodies, TCA cycle intermediates and glutamate concentrations serve as reliable biomarkers of treatment response and neurological recovery, building upon the findings of Ogawa et al. (2023). Larger longitudinal studies incorporating these measurements alongside clinical outcomes could help establish the extent to which ketogenic metabolism compensates for impaired PDC activity.
+            </p>
+
+        </section>
+
+
+        <!-- Previous and next page navigation -->
+
+        <div class="page-navigation">
+
+            <a class="page-nav-link"
+               href="clinical-manifestations.html">
+
+                <span class="page-nav-label">
+                    &larr; Previous
+                </span>
+
+                <strong>Clinical Manifestations</strong>
+
+            </a>
+
+            <a class="page-nav-link next-page"
+               href="references.html">
+
+                <span class="page-nav-label">
+                    Next &rarr;
+                </span>
+
+                <strong>References</strong>
+
+            </a>
+
+        </div>
 
     </main>
+
+
+    <!-- Website footer -->
+
+    <footer>
+
+        <div class="footer-container">
+
+            <div class="footer-content">
+
+
+                <!-- Project information -->
+
+                <div class="footer-project">
+
+                    <div class="footer-label">
+                        BIOCHEM 3D03 | My Way Project
+                    </div>
+
+                    <h2 class="footer-title">
+                        Ketogenic Metabolic Bypass in PDCD
+                    </h2>
+
+                    <p>
+                        Department of Biochemistry and Biomedical Sciences
+                    </p>
+
+                    <p>McMaster University</p>
+
+                </div>
+
+
+                <!-- Project authors -->
+
+                <div class="footer-author-section">
+
+                    <div class="footer-label">
+                        Project Authors
+                    </div>
+
+                    <ul class="footer-authors">
+
+                        <li>Benjamin Goldenberg</li>
+
+                        <li>Benjamin LeRoij</li>
+
+                        <li>Lindsay Ngo</li>
+
+                        <li>Daniel Tsay</li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <!-- Footer bottom bar -->
+
+            <div class="footer-bottom">
+
+                <p>Fall 2026 | McMaster University</p>
+
+                <div class="footer-links">
+
+                    <a href="references.html">
+                        References
+                    </a>
+
+                    <a href="#top">
+                        Back to top &uarr;
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
 
 </body>
 

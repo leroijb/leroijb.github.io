@@ -2,23 +2,19 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Ketogenic Bypass | BIOCHEM 3D03</title>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Clinical Manifestations | BIOCHEM 3D03</title>
 
     <link rel="stylesheet" href="style.css">
 
     <style>
 
         /* Main content sections */
-
-        .evidence-heading {
-            color: #102B38;
-            font-size: 30px;
-            line-height: 1.4;
-            margin: 45px 0 15px;
-        }
 
         .content-section {
             background: #FFFFFF;
@@ -35,6 +31,12 @@
             margin: 0;
         }
 
+        .content-section h3 {
+            color: #102B38;
+            font-size: 19px;
+            margin: 25px 0 15px;
+        }
+
         .content-section p {
             font-size: 17px;
             line-height: 1.9;
@@ -46,181 +48,56 @@
         }
 
 
-        /* Scientific figures */
-
-        .content-section figure.study-figure {
-            display: block;
-            width: 100%;
-            max-width: 850px;
-            margin: 35px auto;
-            padding: 0;
-        }
-
-        .content-section figure.metabolomic-figure {
-            max-width: 900px;
-        }
-
-        .content-section figure.study-figure img {
-            display: block;
-            width: 100%;
-            max-width: 100%;
-            height: auto;
-            margin: 0 auto;
-        }
-
-
-        /* Ketogenic metabolic pathway diagram */
-
-        .content-section figure.bypass-diagram {
-            max-width: 780px;
-        }
-
-        .content-section figure.bypass-diagram svg {
-            display: block;
-            width: 100%;
-            height: auto;
-            margin: 0 auto;
-        }
-
-        .bypass-diagram .figure-legend {
-            display: flex;
-            justify-content: center;
-            flex-wrap: wrap;
-            gap: 12px 24px;
-            margin: 20px 0;
-        }
-
-        .bypass-diagram .legend-item {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            font-size: 13px;
-            color: #52636C;
-        }
-
-        .bypass-diagram .legend-colour {
-            display: inline-block;
-            width: 22px;
-            height: 4px;
-            border-radius: 2px;
-        }
-
-        .bypass-diagram .legend-red {
-            background: #B44B4B;
-        }
-
-        .bypass-diagram .legend-green {
-            background: #287E78;
-        }
-
-        .bypass-diagram .legend-grey {
-            background: #647984;
-        }
-
-
-        /* Dedicated scientific figure captions */
-
-        .content-section figure.study-figure > figcaption.study-caption {
-            display: block;
-            width: 100%;
-            box-sizing: border-box;
-            margin: 12px 0 0;
-            padding: 12px 0 0;
-            border-top: 1px solid #DCE5E8;
-            background: transparent;
-            color: #52636C;
-            font-family: Arial, Helvetica, sans-serif;
-            font-size: 13px;
-            font-weight: 400;
-            font-style: normal;
-            line-height: 1.65;
-            text-align: left;
-        }
-
-        .content-section figure.study-figure > figcaption.study-caption strong {
-            color: #102B38;
-            font-size: inherit;
-            font-weight: 700;
-        }
-
-
-        /* CGI-I scale table */
+        /* Research data table */
 
         .table-container {
-            max-width: 600px;
-            margin: 30px auto;
-        }
-
-        .cgi-table {
             width: 100%;
-            border-collapse: separate;
-            border-spacing: 0;
+            overflow-x: auto;
+            margin: 30px 0;
             border: 1px solid #DCE5E8;
             border-radius: 8px;
-            overflow: hidden;
         }
 
-        .cgi-table td {
-            padding: 12px 20px;
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .data-table thead {
+            background: #102B38;
+            color: #FFFFFF;
+        }
+
+        .data-table th {
+            padding: 15px 12px;
+            text-align: left;
+            vertical-align: middle;
+            font-weight: 600;
+        }
+
+        .data-table td {
+            padding: 13px 12px;
             border-bottom: 1px solid #DCE5E8;
-            font-size: 16px;
+            vertical-align: middle;
         }
 
-        .cgi-table tr:last-child td {
+        .data-table tbody tr:nth-child(even) {
+            background: #F4F7F8;
+        }
+
+        .data-table tbody tr:hover {
+            background: #E0F2EB;
+        }
+
+        .data-table tbody tr:last-child td {
             border-bottom: none;
         }
 
-        .cgi-score {
-            width: 45px;
+        .data-table tbody td:first-child {
             font-weight: bold;
-            text-align: center;
-        }
-
-        .cgi-improved {
-            background: #E0F2EB;
-            color: #215D55;
-        }
-
-        .cgi-unchanged {
-            background: #F0F3F5;
-            color: #52636C;
-        }
-
-        .cgi-worsened {
-            background: #F9E4E4;
-            color: #A44343;
-        }
-
-
-        /* Table caption */
-
-        .content-section .cgi-table caption.table-caption {
-            caption-side: bottom;
-            padding: 12px 0 0;
-            color: #52636C;
-            font-family: Arial, Helvetica, sans-serif;
-            font-size: 13px;
-            font-weight: 400;
-            line-height: 1.65;
-            text-align: left;
-        }
-
-        .table-caption strong {
             color: #102B38;
-            font-weight: 700;
-        }
-
-
-        /* Research article links */
-
-        .article-link {
-            color: #287E78;
-            font-size: 14px;
-            overflow-wrap: anywhere;
-        }
-
-        .article-link:hover {
-            text-decoration: underline;
         }
 
 
@@ -264,10 +141,6 @@
 
         @media (max-width: 600px) {
 
-            .evidence-heading {
-                font-size: 25px;
-            }
-
             .content-section {
                 padding: 25px;
             }
@@ -280,30 +153,9 @@
                 font-size: 16px;
             }
 
-            .cgi-table td {
-                padding: 10px 12px;
-                font-size: 14px;
-            }
-
-            .content-section figure.study-figure {
-                margin: 25px auto;
-            }
-
-            .content-section figure.study-figure > figcaption.study-caption {
-                font-size: 12px;
-                line-height: 1.6;
-            }
-
-            .content-section .cgi-table caption.table-caption {
-                font-size: 12px;
-            }
-
-            .bypass-diagram .figure-legend {
-                gap: 10px 15px;
-            }
-
-            .bypass-diagram .legend-item {
-                font-size: 11px;
+            .data-table {
+                min-width: 750px;
+                font-size: 13px;
             }
 
             .page-navigation {
@@ -320,6 +172,7 @@
     </style>
 
 </head>
+
 
 <body class="subpage" id="top">
 
@@ -340,13 +193,13 @@
             Metabolic Dysfunction
         </a>
 
-        <a href="ketogenic-bypass.html"
-           class="active"
-           aria-current="page">
+        <a href="ketogenic-bypass.html">
             Ketogenic Bypass
         </a>
 
-        <a href="clinical-manifestations.html">
+        <a href="clinical-manifestations.html"
+           class="active"
+           aria-current="page">
             Clinical Manifestations
         </a>
 
@@ -367,7 +220,7 @@
             BIOCHEM 3D03 | My Way Project
         </div>
 
-        <h1>Ketogenic Bypass</h1>
+        <h1>Clinical Manifestations</h1>
 
         <div class="title-divider"></div>
 
@@ -380,665 +233,98 @@
 
 
         <!-- =====================================
-             WHAT IS A KETOGENIC DIET?
+             COMMON CLINICAL SIGNS
              ===================================== -->
 
         <section class="content-section">
 
-            <h2>What is a Ketogenic Diet?</h2>
+            <h2>Common Clinical Signs</h2>
 
             <div class="section-divider"></div>
 
             <p>
-                The ketogenic diet (KD) involves consuming meals high in fat and low in carbohydrates, mimicking the metabolic state of long-term fasting. This dietary plan must be individualized to each patient, taking into consideration patient-specific factors, such as feeding method, metabolic tolerance and expected ketosis (Madsen et al., 2026). By restricting carbohydrate intake, metabolism is shifted away from glycolysis, and towards beta-oxidation and ketogenesis. If ketosis is successfully attained and maintained, there is decreased reliance on PDH for the production of acetyl-CoA, as β-oxidation provides an alternate source. Furthermore, ketone bodies may be produced to supply energy to other tissues, such as the brain.
+                As a result of the ATP depletion, the body lacks energy needed to support vital tissues, resulting in developmental delay which was found in ~57% of patients, hypotonia/hypertonia which was found in ~46% of patients, and seizures which was found in ~26% of patients (Patel et al., 2013).
             </p>
 
         </section>
 
 
         <!-- =====================================
-             HOW IS PDH BYPASSED?
+             AGE OF CLINICAL ONSET
              ===================================== -->
 
         <section class="content-section">
 
-            <h2>
-                How is PDH Bypassed by Ketogenic Metabolism?
-            </h2>
+            <h2>Age of Clinical Onset</h2>
 
             <div class="section-divider"></div>
 
             <p>
-                Normally, the pyruvate dehydrogenase (PDH) complex catalyzes the conversion of pyruvate to acetyl-CoA, providing a link between glycolysis and the TCA cycle. However, PDH activity is impaired in PDCD patients, resulting in the accumulation of pyruvate. Excess pyruvate is converted into lactate by lactate dehydrogenase, which may result in secondary lactic acidosis (Madsen et al., 2026).
-            </p>
-
-            <p>
-                The ketogenic diet provides the body with an alternate mechanism of acetyl-CoA production that does not rely on PDH. By consuming a diet high in fat, acetyl-CoA can instead be generated through the β-oxidation of fatty acids. In the liver, acetyl-CoA can further be converted into ketone bodies (e.g. β-hydroxybutyrate and acetoacetate) and transported to other tissues, such as the brain. Ketone bodies can cross the blood-brain barrier with the support of monocarboxylate transporters (MCTs) (Ojeda and Hurley, 2023).
-            </p>
-
-            <p>
-                In the brain, ketone bodies are converted back into acetyl-CoA, where they can enter the TCA cycle to generate ATP. Specifically, β-hydroxybutyrate is converted into acetoacetate by BDH1, which is converted to acetoacetyl-CoA by SCOT, and finally acetyl-CoA by thiolase. This is especially important for the brain, which typically relies on glucose for energy under normal circumstances (Ojeda and Hurley, 2023). During carbohydrate deprivation, such as that induced by the ketogenic diet, ketone bodies can be used as an alternative source of energy (Ojeda and Hurley, 2023).
-            </p>
-
-
-            <!-- Original homepage metabolic pathway diagram -->
-
-            <figure class="study-figure bypass-diagram"
-                    aria-labelledby="bypass-diagram-caption">
-
-                <svg viewBox="0 0 720 640"
-                     xmlns="http://www.w3.org/2000/svg"
-                     role="img"
-                     aria-labelledby="diagram-title diagram-description">
-
-                    <title id="diagram-title">
-                        Ketogenic metabolic bypass in PDCD
-                    </title>
-
-                    <desc id="diagram-description">
-                        Impaired pyruvate dehydrogenase activity
-                        limits glucose-derived acetyl-CoA production.
-                        Ketone body metabolism provides an alternative
-                        pathway for mitochondrial acetyl-CoA production,
-                        supporting the TCA cycle and ATP synthesis.
-                    </desc>
-
-
-                    <!-- Arrow definitions -->
-
-                    <defs>
-
-                        <marker id="arrow-grey"
-                                markerWidth="7"
-                                markerHeight="7"
-                                refX="6"
-                                refY="3.5"
-                                orient="auto">
-
-                            <path d="M0 0 L7 3.5 L0 7 Z"
-                                  fill="#647984"/>
-
-                        </marker>
-
-                        <marker id="arrow-green"
-                                markerWidth="7"
-                                markerHeight="7"
-                                refX="6"
-                                refY="3.5"
-                                orient="auto">
-
-                            <path d="M0 0 L7 3.5 L0 7 Z"
-                                  fill="#287E78"/>
-
-                        </marker>
-
-                        <marker id="arrow-red"
-                                markerWidth="7"
-                                markerHeight="7"
-                                refX="6"
-                                refY="3.5"
-                                orient="auto">
-
-                            <path d="M0 0 L7 3.5 L0 7 Z"
-                                  fill="#B44B4B"/>
-
-                        </marker>
-
-                    </defs>
-
-
-                    <!-- Mitochondrial compartment -->
-
-                    <rect x="15" y="195"
-                          width="690" height="430"
-                          rx="25"
-                          fill="#F0F7F6"
-                          stroke="#8FB6B2"
-                          stroke-width="1.5"
-                          stroke-dasharray="6 4"/>
-
-
-                    <!-- Compartment labels -->
-
-                    <g font-family="Arial"
-                       font-size="12"
-                       font-weight="bold"
-                       fill="#657D83">
-
-                        <text x="30" y="183">CYTOSOL</text>
-
-                        <text x="30" y="218">MITOCHONDRION</text>
-
-                    </g>
-
-
-                    <!-- Pathway headings -->
-
-                    <g font-family="Arial"
-                       font-size="17"
-                       font-weight="bold"
-                       text-anchor="middle">
-
-                        <text x="190" y="25" fill="#A44343">
-                            Impaired Glucose Oxidation
-                        </text>
-
-                        <text x="530" y="25" fill="#287E78">
-                            Ketogenic Bypass
-                        </text>
-
-                    </g>
-
-
-                    <!-- Glucose metabolism boxes -->
-
-                    <g fill="#F0F3F5"
-                       stroke="#A6B6BF"
-                       stroke-width="1.2">
-
-                        <rect x="110" y="45"
-                              width="160" height="38" rx="6"/>
-
-                        <rect x="110" y="120"
-                              width="160" height="38" rx="6"/>
-
-                        <rect x="110" y="240"
-                              width="160" height="38" rx="6"/>
-
-                    </g>
-
-
-                    <!-- Glucose metabolism labels -->
-
-                    <g font-family="Arial"
-                       font-size="15"
-                       text-anchor="middle"
-                       fill="#263B45">
-
-                        <text x="190" y="69">Glucose</text>
-
-                        <text x="190" y="144">Pyruvate</text>
-
-                        <text x="190" y="264">Pyruvate</text>
-
-                    </g>
-
-
-                    <!-- Glucose metabolism arrows -->
-
-                    <g fill="none"
-                       stroke="#647984"
-                       stroke-width="2"
-                       marker-end="url(#arrow-grey)">
-
-                        <path d="M190 83 V120"/>
-
-                        <path d="M190 158 V240"/>
-
-                    </g>
-
-                    <text x="202" y="105"
-                          font-family="Arial"
-                          font-size="12"
-                          fill="#647984">
-                        Glycolysis
-                    </text>
-
-
-                    <!-- Lactate production -->
-
-                    <rect x="15" y="120"
-                          width="75" height="38"
-                          rx="6"
-                          fill="#F9E4E4"
-                          stroke="#C47B7B"/>
-
-                    <text x="52.5" y="144"
-                          font-family="Arial"
-                          font-size="14"
-                          text-anchor="middle"
-                          fill="#A44343">
-                        Lactate
-                    </text>
-
-                    <path d="M110 139 H90"
-                          fill="none"
-                          stroke="#B44B4B"
-                          stroke-width="2"
-                          marker-end="url(#arrow-red)"/>
-
-                    <text x="100" y="110"
-                          font-family="Arial"
-                          font-size="11"
-                          text-anchor="middle"
-                          fill="#A44343">
-                        LDH
-                    </text>
-
-
-                    <!-- Impaired PDH pathway -->
-
-                    <path d="M190 278 V420 H280"
-                          fill="none"
-                          stroke="#B44B4B"
-                          stroke-width="2"
-                          stroke-dasharray="6 4"/>
-
-                    <rect x="110" y="310"
-                          width="160" height="52"
-                          rx="6"
-                          fill="#F9E4E4"
-                          stroke="#B44B4B"
-                          stroke-width="1.5"/>
-
-                    <text x="190" y="331"
-                          font-family="Arial"
-                          font-size="14"
-                          font-weight="bold"
-                          text-anchor="middle"
-                          fill="#A44343">
-                        PDH Complex
-                    </text>
-
-                    <text x="190" y="349"
-                          font-family="Arial"
-                          font-size="12"
-                          text-anchor="middle"
-                          fill="#A44343">
-                        Reduced activity
-                    </text>
-
-
-                    <!-- PDH inhibition symbol -->
-
-                    <path d="M178 380 L202 404
-                             M202 380 L178 404"
-                          stroke="#B44B4B"
-                          stroke-width="4"
-                          stroke-linecap="round"/>
-
-
-                    <!-- Ketogenic pathway boxes -->
-
-                    <g fill="#E0F2EB"
-                       stroke="#78B5A5"
-                       stroke-width="1.2">
-
-                        <rect x="440" y="45"
-                              width="180" height="38" rx="6"/>
-
-                        <rect x="440" y="240"
-                              width="180" height="38" rx="6"/>
-
-                        <rect x="440" y="310"
-                              width="180" height="38" rx="6"/>
-
-                        <rect x="440" y="380"
-                              width="180" height="38" rx="6"/>
-
-                    </g>
-
-
-                    <!-- Ketogenic pathway labels -->
-
-                    <g font-family="Arial"
-                       font-size="14"
-                       text-anchor="middle"
-                       fill="#263B45">
-
-                        <text x="530" y="69">
-                            β-Hydroxybutyrate
-                        </text>
-
-                        <text x="530" y="264">
-                            β-Hydroxybutyrate
-                        </text>
-
-                        <text x="530" y="334">
-                            Acetoacetate
-                        </text>
-
-                        <text x="530" y="404">
-                            Acetoacetyl-CoA
-                        </text>
-
-                    </g>
-
-
-                    <!-- Ketogenic pathway arrows -->
-
-                    <g fill="none"
-                       stroke="#287E78"
-                       stroke-width="2"
-                       marker-end="url(#arrow-green)">
-
-                        <path d="M530 83 V240"/>
-
-                        <path d="M530 278 V310"/>
-
-                        <path d="M530 348 V380"/>
-
-                        <path d="M530 418 V445 H440"/>
-
-                    </g>
-
-
-                    <!-- Ketogenic enzyme labels -->
-
-                    <g font-family="Arial"
-                       font-size="12"
-                       fill="#287E78">
-
-                        <text x="542" y="299">BDH1</text>
-
-                        <text x="542" y="369">SCOT</text>
-
-                        <text x="540" y="438">Thiolase</text>
-
-                    </g>
-
-
-                    <!-- Shared metabolic pathway -->
-
-                    <g fill="#D5EBE3"
-                       stroke="#287E78"
-                       stroke-width="1.5">
-
-                        <rect x="280" y="426"
-                              width="160" height="38" rx="6"/>
-
-                        <rect x="280" y="492"
-                              width="160" height="38" rx="6"/>
-
-                    </g>
-
-                    <path d="M280 420 V426"
-                          stroke="#B44B4B"
-                          stroke-width="2"
-                          stroke-dasharray="4 3"/>
-
-
-                    <!-- Shared pathway labels -->
-
-                    <g font-family="Arial"
-                       font-size="15"
-                       font-weight="bold"
-                       text-anchor="middle"
-                       fill="#263B45">
-
-                        <text x="360" y="450">Acetyl-CoA</text>
-
-                        <text x="360" y="516">TCA Cycle</text>
-
-                    </g>
-
-
-                    <!-- Shared pathway arrows -->
-
-                    <g fill="none"
-                       stroke="#287E78"
-                       stroke-width="2"
-                       marker-end="url(#arrow-green)">
-
-                        <path d="M360 464 V492"/>
-
-                        <path d="M360 530 V580"/>
-
-                    </g>
-
-
-                    <!-- Oxidative phosphorylation -->
-
-                    <text x="373" y="550"
-                          font-family="Arial"
-                          font-size="12"
-                          fill="#287E78">
-                        NADH / FADH₂
-                    </text>
-
-                    <text x="373" y="566"
-                          font-family="Arial"
-                          font-size="12"
-                          fill="#287E78">
-                        Oxidative phosphorylation
-                    </text>
-
-
-                    <!-- ATP production -->
-
-                    <rect x="255" y="580"
-                          width="210" height="36"
-                          rx="6"
-                          fill="#287E78"
-                          stroke="#287E78"/>
-
-                    <text x="360" y="603"
-                          font-family="Arial"
-                          font-size="15"
-                          font-weight="bold"
-                          text-anchor="middle"
-                          fill="#FFFFFF">
-                        ATP Production
-                    </text>
-
-                </svg>
-
-
-                <!-- Figure legend -->
-
-                <div class="figure-legend">
-
-                    <div class="legend-item">
-
-                        <span class="legend-colour legend-red"></span>
-
-                        Impaired pathway
-
-                    </div>
-
-                    <div class="legend-item">
-
-                        <span class="legend-colour legend-green"></span>
-
-                        Alternative pathway
-
-                    </div>
-
-                    <div class="legend-item">
-
-                        <span class="legend-colour legend-grey"></span>
-
-                        Conventional metabolism
-
-                    </div>
-
-                </div>
-
-
-                <!-- Pathway diagram caption -->
-
-                <figcaption class="study-caption"
-                            id="bypass-diagram-caption">
-
-                    <strong>
-                        Pathway diagram. Conventional glucose metabolism and ketogenic metabolic bypass in PDCD.
-                    </strong>
-
-                    Reduced pyruvate dehydrogenase complex activity impairs glucose-derived acetyl-CoA production. Ketone body metabolism provides an alternative route for acetyl-CoA production, supporting the TCA cycle and mitochondrial ATP synthesis.
-
-                </figcaption>
-
-            </figure>
-
-        </section>
-
-
-        <!-- =====================================
-             OBSERVED BENEFITS
-             ===================================== -->
-
-        <h2 class="evidence-heading">
-            Observed Benefits of Ketogenic Diet in Patients with PDCD
-        </h2>
-
-        <div class="section-divider"></div>
-
-
-        <!-- =====================================
-             STUDY 1: OGAWA ET AL.
-             ===================================== -->
-
-        <section class="content-section">
-
-            <h2>
-                Study 1: Metabolomic Analysis in cerebrospinal fluid and serum of KD Treated Individual
-            </h2>
-
-            <div class="section-divider"></div>
-
-            <p>
-
-                <a class="article-link"
-                   href="https://www.sciencedirect.com/science/article/pii/S2214426923000149?via%3Dihub"
-                   target="_blank"
-                   rel="noopener noreferrer">
-
-                    https://www.sciencedirect.com/science/article/pii/S2214426923000149?via%3Dihub
-
-                </a>
-
-            </p>
-
-            <p>
-                In a study by Ogawa et al., an infant with PDCD was treated with vitamin B1 (thiamine) supplementation and ketogenic diet therapy (Ogawa et al., 2023). TPP (thiamine pyrophosphate) is a derivative of thiamine, which is a known cofactor for PDH (Mrowicka et al., 2023). The infant began with vitamin supplementation on day 0. Ketogenic diet therapy began on day 8 with a 1:1 ketogenic ratio, progressing to a 1.9:1 ratio by day 21, and eventually a 3:1 ratio by day 52. Ketogenic ratios are defined as the weight ratio of lipid to protein and carbohydrate.
-            </p>
-
-            <p>
-                A metabolomic analysis was performed on serum and cerebrospinal fluid (CSF) samples prior to and throughout ketogenic diet therapy. Levels of lactate, pyruvate, ketone bodies, and TCA cycle intermediates were measured. The results are as follows:
-            </p>
-
-
-            <!-- Figure 1 and its caption -->
-
-            <figure class="study-figure metabolomic-figure"
-                    aria-labelledby="figure-1-caption">
-
-                <img
-                    src="figures/ogawa-metabolomic-analysis.png"
-                    alt="Metabolomic analysis of cerebrospinal fluid and blood serum before and throughout ketogenic diet therapy"
-                    loading="lazy">
-
-                <figcaption class="study-caption"
-                            id="figure-1-caption">
-
-                    <strong>Figure 1.</strong>
-                    Lactate, pyruvate, and TCA cycle intermediate concentrations in an infant, prior to and throughout ketogenic diet therapy in CSF (top graph) and blood serum (bottom graph). Ketogenic diet therapy began on day 8 (blue) with a 1:1 ketogenic ratio, progressing to a 1.9:1 ratio by day 21 (yellow), and eventually a 3:1 ratio by day 52 (green). A decrease in lactate and pyruvate was observed, while ketone bodies acetoacetate and β-hydroxybutyrate, and TCA cycle intermediates increased.
-
-                </figcaption>
-
-            </figure>
-
-
-            <!-- Figure 1 discussion -->
-
-            <p>
-                Lactate and pyruvate concentration decreased in both CSF and serum samples, while ketone body levels (acetoacetate and β-hydroxybutyrate) increased. These changes are reflective of the ketogenic diet. Reduced carbohydrate intake decreases the availability of glucose, resulting in decreased pyruvate production and consequently, lactate. Meanwhile, the increases observed in ketone body levels (acetoacetate and β-hydroxybutyrate) can be explained by the increased intake of fatty acids. Furthermore, they observed an increase in the total amounts of TCA cycle substrates and glutamate, both of which were in proportion to the ketogenic ratio. The increase in TCA cycle substrates can be explained by the shift towards β-oxidation, which increases the availability of acetyl-CoA that can enter the TCA cycle.
-            </p>
-
-            <p>
-                Although the study does not propose an explanation for why glutamate increased, the change may be related to glutamate’s relationship to α-ketoglutarate during transamination. During transamination, α-ketoglutarate accepts an amino group from an amino acid, yielding glutamate and an α-keto acid. Glutamate is an excitatory neurotransmitter within the central nervous system (Ogawa et al., 2023). Prior to treatment, glutamate was absent in the patient’s CSF (Ogawa et al., 2023). However, by day 52, glutamate was detected in the patient’s CSF, which was accompanied by clinical improvement (Ogawa et al., 2023). The presence of glutamate in the CSF may serve as a potential biomarker for neuronal recovery (Ogawa et al., 2023).
+                Residual PDC activity is also correlated with the age of clinical onset as seen with E3BP and E1b having enzymatic activities of 18.1 ± 13.2% and 24.2 ± 22.2%, respectively, while being presented at 5.0 ± 10.2 months and 3.1 ± 6.2 months, respectively.
             </p>
 
         </section>
 
 
         <!-- =====================================
-             STUDY 2: SOFOU ET AL.
+             IMPACT OF MUTATION TYPE
              ===================================== -->
 
         <section class="content-section">
 
-            <h2>
-                Study 2: Overall Treatment Outcomes of KD in Pediatric Patients
-            </h2>
+            <h2>Impact of Mutation Type</h2>
 
             <div class="section-divider"></div>
 
             <p>
-                In a longitudinal cohort study performed by Sofou et al., 19 pediatric patients diagnosed with PDCD were treated with a ketogenic diet (Sofou et al., 2017). Overall treatment outcome was assessed using the Clinical Global Impression of Improvement (CGI-I) scale. This scale ranges from 1 to 7, comparing a patient's current condition to their baseline condition as follows:
+                Frameshift mutations causing PDCD cause a residual enzymatic activity average of 32.7 ± 29.3% of the normal, which was found to be more severe compared to missense mutations with an average of 37.8 ± 35.2% (Patel et al., 2013). Additionally, frameshift mutation clinical onset appears more than twice as early compared to missense mutation PDCD (3.60 ± 7.70 months vs 7.78 ± 12.9 months).
             </p>
 
 
-            <!-- Table 1 and its caption -->
+            <!-- Original mutation comparison table -->
 
             <div class="table-container">
 
-                <table class="cgi-table"
-                       aria-label="Clinical Global Impression of Improvement scale">
+                <table class="data-table"
+                       aria-label="Missense and frameshift mutation comparison">
 
-                    <caption class="table-caption">
+                    <thead>
 
-                        <strong>Table 1.</strong>
-                        Clinical Global Impression of Improvement scale (Busner and Targum, 2007).
+                        <tr>
+                            <th>Mutation</th>
+                            <th>% Males</th>
+                            <th>% Females</th>
+                            <th>Enzyme Activity</th>
+                            <th>Age of Clinical Onset</th>
+                            <th>Max. Blood Lactate</th>
+                            <th>% Alive</th>
+                            <th>% Deceased</th>
+                        </tr>
 
-                    </caption>
+                    </thead>
 
                     <tbody>
 
-                        <tr class="cgi-improved">
-
-                            <td class="cgi-score">1</td>
-
-                            <td>= Very much improved</td>
-
+                        <tr>
+                            <td>Missense</td>
+                            <td>62.7 (96)</td>
+                            <td>36.3 (57)</td>
+                            <td>37.8 ± 35.20 (142)</td>
+                            <td>7.78 ± 12.90 (111)</td>
+                            <td>7.81 ± 5.70 (95)</td>
+                            <td>65.6 (86)</td>
+                            <td>34.3 (45)</td>
                         </tr>
 
-                        <tr class="cgi-improved">
-
-                            <td class="cgi-score">2</td>
-
-                            <td>= Much improved</td>
-
-                        </tr>
-
-                        <tr class="cgi-improved">
-
-                            <td class="cgi-score">3</td>
-
-                            <td>= Minimally improved</td>
-
-                        </tr>
-
-                        <tr class="cgi-unchanged">
-
-                            <td class="cgi-score">4</td>
-
-                            <td>= No change from baseline</td>
-
-                        </tr>
-
-                        <tr class="cgi-worsened">
-
-                            <td class="cgi-score">5</td>
-
-                            <td>= Minimally worse</td>
-
-                        </tr>
-
-                        <tr class="cgi-worsened">
-
-                            <td class="cgi-score">6</td>
-
-                            <td>= Much worse</td>
-
-                        </tr>
-
-                        <tr class="cgi-worsened">
-
-                            <td class="cgi-score">7</td>
-
-                            <td>= Very much worse</td>
-
+                        <tr>
+                            <td>Frameshift</td>
+                            <td>38.6 (27)</td>
+                            <td>61.4 (43)</td>
+                            <td>32.7 ± 29.30 (64)</td>
+                            <td>3.60 ± 7.70 (47)</td>
+                            <td>7.41 ± 4.20 (35)</td>
+                            <td>63.5 (33)</td>
+                            <td>36.5 (19)</td>
                         </tr>
 
                     </tbody>
@@ -1047,80 +333,30 @@
 
             </div>
 
-
-            <p>
-                Of the 19 pediatric patients, 3 were very much improved, 9 much improved, 6 minimally improved, and 1 much worse (Soufou et al., 2017). Despite these findings, this study does not provide direct evidence attributing the diet to these improvements. Nonetheless, these results do support the potential benefits of ketogenic diet therapy for PDCD.
-            </p>
-
-
-            <!-- Figure 2 and its caption -->
-
-            <figure class="study-figure"
-                    aria-labelledby="figure-2-caption">
-
-                <img
-                    src="figures/sofou-lactate-before-after.svg"
-                    alt="Blood lactate levels in pediatric patients before and after ketogenic diet therapy"
-                    loading="lazy">
-
-                <figcaption class="study-caption"
-                            id="figure-2-caption">
-
-                    <strong>Figure 2.</strong>
-                    Blood lactate levels in 19 pediatric patients, prior to and following ketogenic diet therapy. Blood lactate concentrations above 2 mmol/l are considered to be elevated. Overall, a decrease in blood lactate was observed in the majority of patients, following treatment.
-
-                </figcaption>
-
-            </figure>
-
-
-            <!-- Figure 2 discussion -->
-
-            <p>
-                Prior to treatment, elevated blood lactate (&gt;2 mmol/l) was found in 12 of 18 patients (data for one patient is not available) (Soufou et al., 2017). At the last follow up, this decreased to only 4 of 19 patients (Soufou et al., 2017). An overall trend can be observed, of decreased blood lactate following treatment. This is because KD reduces the amount of glucose entering glycolysis, resulting in reduced pyruvate. Consequently, less pyruvate leads to decreased production of lactate by lactate dehydrogenase.
-            </p>
-
         </section>
 
 
         <!-- =====================================
-             STUDY 3: MADSEN ET AL.
+             NEUROLOGICAL EFFECTS OF PDCD
+             JAKKEMSETTI ET AL. (2019)
              ===================================== -->
 
         <section class="content-section">
 
-            <h2>
-                Study 3: Symptom Improvements after Achieving Ketosis
-            </h2>
+            <h2>Neurological Effects of PDCD</h2>
 
             <div class="section-divider"></div>
 
-
-            <!-- Figure 3 and its caption -->
-
-            <figure class="study-figure"
-                    aria-labelledby="figure-3-caption">
-
-                <img
-                    src="figures/madsen-ketosis-benefits.svg"
-                    alt="Reported symptom improvements after achieving ketosis according to registered dietitians and medical doctors"
-                    loading="lazy">
-
-                <figcaption class="study-caption"
-                            id="figure-3-caption">
-
-                    <strong>Figure 3.</strong>
-                    Reported symptom improvements after achieving ketosis, according to 41 Registered Dietitians (RD) and 14 Medical Doctors (MD).
-
-                </figcaption>
-
-            </figure>
-
-
-            <!-- Figure 3 discussion -->
+            <p>
+                In a study conducted on a brain-specific Pdha1 deficient mouse model, there was a 51% decrease in cortical Pdha1 protein expression compared to the normal. Additionally, the overall residual PDC enzymatic activity decreased to 32% compared to the normal. The TCA cycle was stalled due to the glucose derived acetyl-CoA enrichment in the cortex of the PDCD mouse only being 60% of the normal.
+            </p>
 
             <p>
-                In a combined literature review by Madsen et al., seizure control was the most consistently reported benefit of ketogenic diet therapy, followed by improved developmental outcomes (Madsen et al., 2026).
+                As a result, cerebral glutamate levels decreased to 6.59 ± 0.39 µmol/g, while alanine levels saw a 3x increase to 2.26 ± 0.19 µmol/g from 0.67 ± 0.04 µmol/g compared to normal mice.
+            </p>
+
+            <p>
+                Due to the reduction in cerebral energy and glutamate, PDCD mice displayed impaired inhibition and decreased cortical activation, ultimately resulting in paroxysmal seizures, as well as structural brain abnormalities such as microencephaly, hypoplasia of the corpus callosum, and cortical atrophy (Jakkemsetti et al., 2019).
             </p>
 
         </section>
@@ -1131,24 +367,24 @@
         <div class="page-navigation">
 
             <a class="page-nav-link"
-               href="metabolic-dysfunction.html">
+               href="ketogenic-bypass.html">
 
                 <span class="page-nav-label">
                     &larr; Previous
                 </span>
 
-                <strong>Metabolic Dysfunction</strong>
+                <strong>Ketogenic Bypass</strong>
 
             </a>
 
             <a class="page-nav-link next-page"
-               href="clinical-manifestations.html">
+               href="treatments.html">
 
                 <span class="page-nav-label">
                     Next &rarr;
                 </span>
 
-                <strong>Clinical Manifestations</strong>
+                <strong>Treatment Strategies</strong>
 
             </a>
 
@@ -1164,6 +400,9 @@
         <div class="footer-container">
 
             <div class="footer-content">
+
+
+                <!-- Project information -->
 
                 <div class="footer-project">
 
@@ -1183,6 +422,8 @@
 
                 </div>
 
+
+                <!-- Project authors -->
 
                 <div class="footer-author-section">
 
@@ -1206,6 +447,8 @@
 
             </div>
 
+
+            <!-- Footer bottom bar -->
 
             <div class="footer-bottom">
 

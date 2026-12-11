@@ -13,6 +13,20 @@
 
     <style>
 
+        /* Major research headings */
+
+        .research-heading {
+            color: #102B38;
+            font-size: 30px;
+            line-height: 1.4;
+            margin: 45px 0 15px;
+        }
+
+        .research-heading:first-child {
+            margin-top: 0;
+        }
+
+
         /* Main content sections */
 
         .content-section {
@@ -47,7 +61,17 @@
         }
 
 
-        /* Research data table */
+        /* Study identification */
+
+        .study-source {
+            color: #647984;
+            font-size: 14px;
+            line-height: 1.6;
+            margin: 10px 0 0;
+        }
+
+
+        /* Research data tables */
 
         .table-container {
             width: 100%;
@@ -208,6 +232,10 @@
 
         @media (max-width: 600px) {
 
+            .research-heading {
+                font-size: 25px;
+            }
+
             .content-section {
                 padding: 25px;
             }
@@ -216,13 +244,25 @@
                 font-size: 22px;
             }
 
+            .content-section h3 {
+                font-size: 18px;
+            }
+
             .content-section p {
                 font-size: 16px;
+            }
+
+            .study-source {
+                font-size: 12px;
             }
 
             .data-table {
                 min-width: 650px;
                 font-size: 13px;
+            }
+
+            .mutation-table {
+                min-width: 750px;
             }
 
             .study-figure {
@@ -274,10 +314,6 @@
             Ketogenic Bypass
         </a>
 
-        <a href="clinical-manifestations.html">
-            Clinical Manifestations
-        </a>
-
         <a href="conclusion.html">Conclusion</a>
 
         <a href="references.html">References</a>
@@ -306,12 +342,29 @@
 
 
         <!-- =====================================
-             RESIDUAL PDC ACTIVITY
+             PYRUVATE DEHYDROGENASE COMPLEX ACTIVITY
+             ===================================== -->
+
+        <h2 class="research-heading">
+            Pyruvate Dehydrogenase Complex Activity
+        </h2>
+
+        <div class="section-divider"></div>
+
+
+        <!-- =====================================
+             STUDY 1: PATEL ET AL. (2013)
              ===================================== -->
 
         <section class="content-section">
 
-            <h2>Residual PDC Activity</h2>
+            <h2>
+                Study 1: PDC Activity in PDCD Patients
+            </h2>
+
+            <div class="study-source">
+                Patel et al. (2013) | Review of 371 patients
+            </div>
 
             <div class="section-divider"></div>
 
@@ -420,6 +473,122 @@
 
             </div>
 
+
+            <!-- Age of clinical onset -->
+
+            <h3>Age of Clinical Onset</h3>
+
+            <p>
+                Residual PDC activity is also correlated with the age of clinical onset as seen with E3BP and E1b having enzymatic activities of 18.1 ± 13.2% and 24.2 ± 22.2%, respectively, while being presented at 5.0 ± 10.2 months and 3.1 ± 6.2 months, respectively.
+            </p>
+
+
+            <!-- Impact of mutation type -->
+
+            <h3>Impact of Mutation Type</h3>
+
+            <p>
+                Frameshift mutations causing PDCD cause a residual enzymatic activity average of 32.7 ± 29.3% of the normal, which was found to be more severe compared to missense mutations with an average of 37.8 ± 35.2% (Patel et al., 2013). Additionally, frameshift mutation clinical onset appears more than twice as early compared to missense mutation PDCD (3.60 ± 7.70 months vs 7.78 ± 12.9 months).
+            </p>
+
+
+            <!-- Original mutation comparison table -->
+
+            <div class="table-container">
+
+                <table class="data-table mutation-table"
+                       aria-label="Missense and frameshift mutation comparison">
+
+                    <thead>
+
+                        <tr>
+                            <th>Mutation</th>
+                            <th>% Males</th>
+                            <th>% Females</th>
+                            <th>Enzyme Activity</th>
+                            <th>Age of Clinical Onset</th>
+                            <th>Max. Blood Lactate</th>
+                            <th>% Alive</th>
+                            <th>% Deceased</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>Missense</td>
+                            <td>62.7 (96)</td>
+                            <td>36.3 (57)</td>
+                            <td>37.8 ± 35.20 (142)</td>
+                            <td>7.78 ± 12.90 (111)</td>
+                            <td>7.81 ± 5.70 (95)</td>
+                            <td>65.6 (86)</td>
+                            <td>34.3 (45)</td>
+                        </tr>
+
+                        <tr>
+                            <td>Frameshift</td>
+                            <td>38.6 (27)</td>
+                            <td>61.4 (43)</td>
+                            <td>32.7 ± 29.30 (64)</td>
+                            <td>3.60 ± 7.70 (47)</td>
+                            <td>7.41 ± 4.20 (35)</td>
+                            <td>63.5 (33)</td>
+                            <td>36.5 (19)</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+
+            <!-- Clinical manifestations -->
+
+            <h3>Clinical Implications</h3>
+
+            <p>
+                As a result of the ATP depletion, the body lacks energy needed to support vital tissues, resulting in developmental delay which was found in ~57% of patients, hypotonia/hypertonia which was found in ~46% of patients, and seizures which was found in ~26% of patients (Patel et al., 2013).
+            </p>
+
+        </section>
+
+
+        <!-- =====================================
+             STUDY 2: JAKKEMSETTI ET AL. (2019)
+             ===================================== -->
+
+        <section class="content-section">
+
+            <h2>
+                Study 2: PDC Activity in a Brain-Specific Mouse Model
+            </h2>
+
+            <div class="study-source">
+                Jakkemsetti et al. (2019) | Experimental mouse study
+            </div>
+
+            <div class="section-divider"></div>
+
+            <p>
+                In a study conducted on a brain-specific Pdha1 deficient mouse model, there was a 51% decrease in cortical Pdha1 protein expression compared to the normal. Additionally, the overall residual PDC enzymatic activity decreased to 32% compared to the normal. The TCA cycle was stalled due to the glucose derived acetyl-CoA enrichment in the cortex of the PDCD mouse only being 60% of the normal.
+            </p>
+
+            <p>
+                As a result, cerebral glutamate levels decreased to 6.59 ± 0.39 µmol/g, while alanine levels saw a 3x increase to 2.26 ± 0.19 µmol/g from 0.67 ± 0.04 µmol/g compared to normal mice.
+            </p>
+
+
+            <!-- Neurological effects -->
+
+            <h3>Neurological Implications</h3>
+
+            <p>
+                Due to the reduction in cerebral energy and glutamate, PDCD mice displayed impaired inhibition and decreased cortical activation, ultimately resulting in paroxysmal seizures, as well as structural brain abnormalities such as microencephaly, hypoplasia of the corpus callosum, and cortical atrophy (Jakkemsetti et al., 2019).
+            </p>
+
         </section>
 
 
@@ -427,9 +596,26 @@
              LACTATE AND PYRUVATE CONCENTRATIONS
              ===================================== -->
 
+        <h2 class="research-heading">
+            Lactate and Pyruvate Concentrations
+        </h2>
+
+        <div class="section-divider"></div>
+
+
+        <!-- =====================================
+             STUDY 1: PATEL ET AL. (2013)
+             ===================================== -->
+
         <section class="content-section">
 
-            <h2>Lactate and Pyruvate Concentrations</h2>
+            <h2>
+                Study 1: Metabolite Accumulation in PDCD
+            </h2>
+
+            <div class="study-source">
+                Patel et al. (2013) | Review of 371 patients
+            </div>
 
             <div class="section-divider"></div>
 
@@ -446,7 +632,7 @@
             </p>
 
 
-            <!-- Updated R-generated figures -->
+            <!-- Existing R-generated figures -->
 
             <div class="figure-grid">
 
@@ -480,14 +666,18 @@
 
 
         <!-- =====================================
-             CLARKE ET AL. (2014)
+             STUDY 2: CLARKE ET AL. (2014)
              ===================================== -->
 
         <section class="content-section">
 
             <h2>
-                Blood Lactate and Pyruvate in PDCD Patients
+                Study 2: Blood Lactate and Pyruvate in PDCD Patients
             </h2>
+
+            <div class="study-source">
+                Clarke et al. (2014) | Patient and control comparison
+            </div>
 
             <div class="section-divider"></div>
 

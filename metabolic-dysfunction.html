@@ -76,7 +76,7 @@
         .table-container {
             width: 100%;
             overflow-x: auto;
-            margin: 30px 0;
+            margin: 30px 0 12px;
             border: 1px solid #DCE5E8;
             border-radius: 8px;
         }
@@ -126,6 +126,31 @@
         .total-row {
             background: #E0F2EB;
             font-weight: 600;
+        }
+
+
+        /* Table captions */
+
+        .table-caption {
+            display: block;
+            width: 100%;
+            box-sizing: border-box;
+            margin: 0 0 30px;
+            padding: 12px 0 0;
+            border-top: 1px solid #DCE5E8;
+            color: #52636C;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 13px;
+            font-weight: 400;
+            font-style: normal;
+            line-height: 1.65;
+            text-align: left;
+        }
+
+        .table-caption strong {
+            color: #102B38;
+            font-size: inherit;
+            font-weight: 700;
         }
 
 
@@ -265,6 +290,11 @@
                 min-width: 750px;
             }
 
+            .table-caption {
+                font-size: 12px;
+                line-height: 1.6;
+            }
+
             .study-figure {
                 padding: 10px;
             }
@@ -378,7 +408,8 @@
             <div class="table-container">
 
                 <table class="data-table"
-                       aria-label="PDC activity and clinical onset">
+                       aria-label="PDC activity and clinical onset"
+                       aria-describedby="table-1-caption">
 
                     <thead>
 
@@ -474,6 +505,17 @@
             </div>
 
 
+            <!-- Table 1 caption -->
+
+            <div class="table-caption"
+                 id="table-1-caption">
+
+                <strong>Table 1.</strong>
+                Residual pyruvate dehydrogenase complex activity and age of clinical onset in individuals with PDCD. Individuals with E3BP and E1b deficiencies exhibited the lowest average residual PDC activity and earlier clinical onset (Patel et al., 2013).
+
+            </div>
+
+
             <!-- Age of clinical onset -->
 
             <h3>Age of Clinical Onset</h3>
@@ -497,7 +539,8 @@
             <div class="table-container">
 
                 <table class="data-table mutation-table"
-                       aria-label="Missense and frameshift mutation comparison">
+                       aria-label="Missense and frameshift mutation comparison"
+                       aria-describedby="table-2-caption">
 
                     <thead>
 
@@ -541,6 +584,17 @@
                     </tbody>
 
                 </table>
+
+            </div>
+
+
+            <!-- Table 2 caption -->
+
+            <div class="table-caption"
+                 id="table-2-caption">
+
+                <strong>Table 2.</strong>
+                Comparison of clinical indicators between missense and frameshift mutations in individuals with PDCD. Individuals with frameshift mutations exhibited lower average residual PDC activity and earlier clinical onset compared to those with missense mutations (Patel et al., 2013).
 
             </div>
 
@@ -639,24 +693,42 @@
 
                 <!-- Pyruvate concentration figure -->
 
-                <figure class="study-figure">
+                <figure class="study-figure"
+                        aria-labelledby="figure-1-caption">
 
                     <img
                         src="figures/pyruvate-normal-vs-pdcd.svg"
                         alt="Blood and CSF Pyruvate Concentration: Normal vs PDCD"
                         loading="lazy">
 
+                    <figcaption class="study-caption"
+                                id="figure-1-caption">
+
+                        <strong>Figure 1.</strong>
+                        Average blood pyruvate (n = 118) and CSF pyruvate concentration (n = 43) levels in individuals with PDCD compared to normal upper limit levels. Average pyruvate concentrations in individuals with PDCD exceeded the normal upper limits by approximately 6.3-fold in blood and 3.1-fold in CSF (Patel et al., 2013; Shetye et al., 2025; Zhang &amp; Natowicz, 2012).
+
+                    </figcaption>
+
                 </figure>
 
 
                 <!-- Lactate concentration figure -->
 
-                <figure class="study-figure">
+                <figure class="study-figure"
+                        aria-labelledby="figure-2-caption">
 
                     <img
                         src="figures/lactate-normal-vs-pdcd.svg"
                         alt="Blood and CSF Lactate Concentration: Normal vs PDCD"
                         loading="lazy">
+
+                    <figcaption class="study-caption"
+                                id="figure-2-caption">
+
+                        <strong>Figure 2.</strong>
+                        Average blood lactate (n = 216) and CSF lactate concentration (n = 123) levels in individuals with PDCD compared to normal upper limit levels. Average lactate concentrations in individuals with PDCD exceeded the normal upper limits by approximately 3.2-fold in blood and 2.9-fold in CSF (Patel et al., 2013; Schollin-Borg et al., 2016; Zhang &amp; Natowicz, 2012).
+
+                    </figcaption>
 
                 </figure>
 

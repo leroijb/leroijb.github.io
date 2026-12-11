@@ -2,15 +2,180 @@
 <html lang="en">
 
 <head>
+
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
 
     <title>References | BIOCHEM 3D03</title>
 
     <link rel="stylesheet" href="style.css">
+
+    <style>
+
+        /* References content panel */
+
+        .references-section {
+            background: #FFFFFF;
+            border: 1px solid #DCE5E8;
+            border-radius: 8px;
+            padding: 40px 50px;
+            margin-bottom: 30px;
+        }
+
+        .references-section h2 {
+            color: #102B38;
+            font-size: 25px;
+            line-height: 1.4;
+            margin: 0;
+        }
+
+
+        /* Numbered Vancouver-style reference list */
+
+        .reference-list {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            counter-reset: reference;
+        }
+
+        .reference-list li {
+            position: relative;
+            counter-increment: reference;
+            padding: 22px 20px 22px 55px;
+            border-bottom: 1px solid #DCE5E8;
+            border-radius: 4px;
+            font-size: 16px;
+            line-height: 1.8;
+            color: #263B45;
+            scroll-margin-top: 110px;
+            overflow-wrap: anywhere;
+            transition: background-color 0.3s;
+        }
+
+        .reference-list li::before {
+            content: counter(reference) ".";
+            position: absolute;
+            top: 22px;
+            left: 15px;
+            font-weight: 700;
+            color: #102B38;
+        }
+
+        .reference-list li:last-child {
+            border-bottom: none;
+        }
+
+
+        /* Highlight the selected reference */
+
+        .reference-list li:target {
+            background: #E0F2EB;
+            box-shadow: inset 4px 0 0 #287E78;
+        }
+
+
+        /* Reference hyperlinks */
+
+        .reference-list a {
+            color: #287E78;
+            text-decoration: none;
+            overflow-wrap: anywhere;
+        }
+
+        .reference-list a:hover {
+            color: #153D4B;
+            text-decoration: underline;
+        }
+
+        .reference-list a:focus-visible {
+            outline: 2px solid #287E78;
+            outline-offset: 3px;
+        }
+
+
+        /* Previous page navigation */
+
+        .page-navigation {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-top: 40px;
+        }
+
+        .page-nav-link {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            background: #FFFFFF;
+            border: 1px solid #DCE5E8;
+            border-radius: 8px;
+            padding: 20px 25px;
+            text-decoration: none;
+            color: #287E78;
+            transition: border-color 0.2s;
+        }
+
+        .page-nav-link:hover {
+            border-color: #287E78;
+        }
+
+        .page-nav-label {
+            font-size: 13px;
+            color: #647984;
+        }
+
+        .next-page {
+            text-align: right;
+        }
+
+
+        /* Mobile formatting */
+
+        @media (max-width: 600px) {
+
+            .references-section {
+                padding: 25px 20px;
+            }
+
+            .references-section h2 {
+                font-size: 22px;
+            }
+
+            .reference-list li {
+                padding: 18px 10px 18px 35px;
+                font-size: 14px;
+                line-height: 1.8;
+                scroll-margin-top: 160px;
+            }
+
+            .reference-list li::before {
+                top: 18px;
+                left: 8px;
+            }
+
+            .page-navigation {
+                gap: 10px;
+            }
+
+            .page-nav-link {
+                padding: 15px;
+                font-size: 14px;
+            }
+
+        }
+
+    </style>
+
 </head>
 
+
 <body class="subpage" id="top">
+
+
+    <!-- Navigation -->
 
     <nav aria-label="Main navigation">
 
@@ -18,17 +183,30 @@
 
         <a href="pdcd.html">PDCD</a>
 
-        <a href="metabolic-pathways.html">Metabolic Pathways</a>
+        <a href="metabolic-pathways.html">
+            Metabolic Pathways
+        </a>
 
-        <a href="metabolic-dysfunction.html">Metabolic Dysfunction</a>
+        <a href="metabolic-dysfunction.html">
+            Metabolic Dysfunction
+        </a>
 
-        <a href="ketogenic-bypass.html">Ketogenic Bypass</a>
+        <a href="ketogenic-bypass.html">
+            Ketogenic Bypass
+        </a>
 
         <a href="conclusion.html">Conclusion</a>
 
-        <a href="references.html" class="active" aria-current="page">References</a>
+        <a href="references.html"
+           class="active"
+           aria-current="page">
+            References
+        </a>
 
     </nav>
+
+
+    <!-- Page title -->
 
     <header class="title-banner">
 
@@ -42,11 +220,402 @@
 
     </header>
 
+
+    <!-- Main content -->
+
     <main>
 
-        <!-- Future scientific content -->
+
+        <!-- =====================================
+             VANCOUVER-STYLE REFERENCES
+             ===================================== -->
+
+        <section class="references-section">
+
+            <h2>References</h2>
+
+            <div class="section-divider"></div>
+
+            <ol class="reference-list">
+
+
+                <!-- Reference 1 -->
+
+                <li id="ref-1">
+
+                    Patel KP, O'Brien TW, Subramony SH, Shuster J, Stacpoole PW. The spectrum of pyruvate dehydrogenase complex deficiency: Clinical, biochemical and genetic features in 371 patients. Mol Genet Metab. 2012 Jul 1;106(3):385–94.
+
+                    doi:<a href="https://doi.org/10.1016/j.ymgme.2012.03.017"
+                           target="_blank"
+                           rel="noopener noreferrer">10.1016/j.ymgme.2012.03.017</a>.
+
+                </li>
+
+
+                <!-- Reference 2 -->
+
+                <li id="ref-2">
+
+                    Gray LR, Tompkins SC, Taylor EB. Regulation of pyruvate metabolism and human disease. Cell Mol Life Sci. 2014 Jul 1;71(14):2577–604.
+
+                    doi:<a href="https://doi.org/10.1007/s00018-013-1539-2"
+                           target="_blank"
+                           rel="noopener noreferrer">10.1007/s00018-013-1539-2</a>.
+
+                </li>
+
+
+                <!-- Reference 3 -->
+
+                <li id="ref-3">
+
+                    DeBrosse SD, Okajima K, Zhang S, Nakouzi G, Schmotzer CL, Lusk-Kopp M, et al. Spectrum of neurological and survival outcomes in pyruvate dehydrogenase complex (PDC) deficiency: Lack of correlation with genotype. Mol Genet Metab. 2012 Nov 1;107(3):394–402.
+
+                    doi:<a href="https://doi.org/10.1016/j.ymgme.2012.09.001"
+                           target="_blank"
+                           rel="noopener noreferrer">10.1016/j.ymgme.2012.09.001</a>.
+
+                </li>
+
+
+                <!-- Reference 4 -->
+
+                <li id="ref-4">
+
+                    Betesh-Abay B, Shany E, Staretz-Chacham O, Shelef I, Azab AN. Pyruvate Dehydrogenase Complex Deficiency: A Review of Treatments and Case Series. Int J Mol Sci. 2026 Mar 17;27(6):2732.
+
+                    doi:<a href="https://doi.org/10.3390/ijms27062732"
+                           target="_blank"
+                           rel="noopener noreferrer">10.3390/ijms27062732</a>.
+
+                    PubMed PMID:
+                    <a href="https://pubmed.ncbi.nlm.nih.gov/41898592/"
+                       target="_blank"
+                       rel="noopener noreferrer">41898592</a>;
+
+                    PubMed Central PMCID:
+                    <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13026973/"
+                       target="_blank"
+                       rel="noopener noreferrer">PMC13026973</a>.
+
+                </li>
+
+
+                <!-- Reference 5 -->
+
+                <li id="ref-5">
+
+                    Tech K, Gershon TR. Energy metabolism in neurodevelopment and medulloblastoma. Transl Pediatr. 2015 Jan;4(1):129–119.
+
+                    doi:<a href="https://doi.org/10.3978/j.issn.2224-4336.2015.01.03"
+                           target="_blank"
+                           rel="noopener noreferrer">10.3978/j.issn.2224-4336.2015.01.03</a>.
+
+                </li>
+
+
+                <!-- Reference 6 -->
+
+                <li id="ref-6">
+
+                    Jakkamsetti V, Marin-Valencia I, Ma Q, Good LB, Terrill T, Rajasekaran K, et al. Brain metabolism modulates neuronal excitability in a mouse model of pyruvate dehydrogenase deficiency. Sci Transl Med. 2019 Feb 20;11(480):eaan0457.
+
+                    doi:<a href="https://doi.org/10.1126/scitranslmed.aan0457"
+                           target="_blank"
+                           rel="noopener noreferrer">10.1126/scitranslmed.aan0457</a>.
+
+                </li>
+
+
+                <!-- Reference 7 -->
+
+                <li id="ref-7">
+
+                    Shetye S, Patil A, Suryakanth VB, Bhat RY, Kamath SU. Lactate and pyruvate as inborn errors of metabolism screening markers and their analytical challenges—a review. Discov Appl Sci. 2025 Jun 1;7(6):581.
+
+                    doi:<a href="https://doi.org/10.1007/s42452-025-07173-0"
+                           target="_blank"
+                           rel="noopener noreferrer">10.1007/s42452-025-07173-0</a>.
+
+                </li>
+
+
+                <!-- Reference 8 -->
+
+                <li id="ref-8">
+
+                    Schollin-Borg M, Nordin P, Zetterström H, Johansson J. Blood Lactate Is a Useful Indicator for the Medical Emergency Team. Crit Care Res Pract. 2016;2016:5765202.
+
+                    doi:<a href="https://doi.org/10.1155/2016/5765202"
+                           target="_blank"
+                           rel="noopener noreferrer">10.1155/2016/5765202</a>.
+
+                    PubMed PMID:
+                    <a href="https://pubmed.ncbi.nlm.nih.gov/27042345/"
+                       target="_blank"
+                       rel="noopener noreferrer">27042345</a>;
+
+                    PubMed Central PMCID:
+                    <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4794570/"
+                       target="_blank"
+                       rel="noopener noreferrer">PMC4794570</a>.
+
+                </li>
+
+
+                <!-- Reference 9 -->
+
+                <li id="ref-9">
+
+                    Zhang WM, Natowicz MR. Cerebrospinal fluid lactate and pyruvate concentrations and their ratio. Clin Biochem. 2013 May 1;46(7):694–7.
+
+                    doi:<a href="https://doi.org/10.1016/j.clinbiochem.2012.11.008"
+                           target="_blank"
+                           rel="noopener noreferrer">10.1016/j.clinbiochem.2012.11.008</a>.
+
+                </li>
+
+
+                <!-- Reference 10 -->
+
+                <li id="ref-10">
+
+                    Clarke C, Xiao R, Place E, Zhang Z, Sondheimer N, Bennett M, et al. Mitochondrial respiratory chain disease discrimination by retrospective cohort analysis of blood metabolites. Mol Genet Metab. 2013;110(0):10.1016/j.ymgme.2013.07.011.
+
+                    doi:<a href="https://doi.org/10.1016/j.ymgme.2013.07.011"
+                           target="_blank"
+                           rel="noopener noreferrer">10.1016/j.ymgme.2013.07.011</a>.
+
+                    PubMed PMID:
+                    <a href="https://pubmed.ncbi.nlm.nih.gov/23920046/"
+                       target="_blank"
+                       rel="noopener noreferrer">23920046</a>;
+
+                    PubMed Central PMCID:
+                    <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3812452/"
+                       target="_blank"
+                       rel="noopener noreferrer">PMC3812452</a>.
+
+                </li>
+
+
+                <!-- Reference 11 -->
+
+                <li id="ref-11">
+
+                    Madsen S, Allender B, Blackford R, Bollard T, Comerford A, Johnson ML, et al. Ketogenic diet therapy in pyruvate dehydrogenase deficiency: Global clinical practice from literature and survey data. Mol Genet Metab. 2026 Aug 1;148(4):110190.
+
+                    doi:<a href="https://doi.org/10.1016/j.ymgme.2026.110190"
+                           target="_blank"
+                           rel="noopener noreferrer">10.1016/j.ymgme.2026.110190</a>.
+
+                </li>
+
+
+                <!-- Reference 12 -->
+
+                <li id="ref-12">
+
+                    López-Ojeda W, Hurley RA. Ketone Bodies and Brain Metabolism: New Insights and Perspectives for Neurological Diseases. J Neuropsychiatry Clin Neurosci. 2023 Apr;35:104–9.
+
+                    doi:<a href="https://doi.org/10.1176/appi.neuropsych.20230017"
+                           target="_blank"
+                           rel="noopener noreferrer">10.1176/appi.neuropsych.20230017</a>.
+
+                </li>
+
+
+                <!-- Reference 13 -->
+
+                <li id="ref-13">
+
+                    Ogawa E, Hishiki T, Hayakawa N, Suzuki H, Kosaki K, Suematsu M, et al. Ketogenic diet in action: Metabolic profiling of pyruvate dehydrogenase deficiency. Mol Genet Metab Rep. 2023 Jun 1;35:100968.
+
+                    doi:<a href="https://doi.org/10.1016/j.ymgmr.2023.100968"
+                           target="_blank"
+                           rel="noopener noreferrer">10.1016/j.ymgmr.2023.100968</a>.
+
+                </li>
+
+
+                <!-- Reference 14 -->
+
+                <li id="ref-14">
+
+                    Mrowicka M, Mrowicki J, Dragan G, Majsterek I. The importance of thiamine (vitamin B1) in humans. Biosci Rep. 2023 Oct 10;43(10):BSR20230374.
+
+                    doi:<a href="https://doi.org/10.1042/BSR20230374"
+                           target="_blank"
+                           rel="noopener noreferrer">10.1042/BSR20230374</a>.
+
+                    PubMed PMID:
+                    <a href="https://pubmed.ncbi.nlm.nih.gov/37389565/"
+                       target="_blank"
+                       rel="noopener noreferrer">37389565</a>;
+
+                    PubMed Central PMCID:
+                    <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10568373/"
+                       target="_blank"
+                       rel="noopener noreferrer">PMC10568373</a>.
+
+                </li>
+
+
+                <!-- Reference 15 -->
+
+                <li id="ref-15">
+
+                    Sofou K, Dahlin M, Hallböök T, Lindefeldt M, Viggedal G, Darin N. Ketogenic diet in pyruvate dehydrogenase complex deficiency: short- and long-term outcomes. J Inherit Metab Dis. 2017;40(2):237–45.
+
+                    doi:<a href="https://doi.org/10.1007/s10545-016-0011-5"
+                           target="_blank"
+                           rel="noopener noreferrer">10.1007/s10545-016-0011-5</a>.
+
+                    PubMed PMID:
+                    <a href="https://pubmed.ncbi.nlm.nih.gov/28101805/"
+                       target="_blank"
+                       rel="noopener noreferrer">28101805</a>;
+
+                    PubMed Central PMCID:
+                    <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5306430/"
+                       target="_blank"
+                       rel="noopener noreferrer">PMC5306430</a>.
+
+                </li>
+
+
+                <!-- Reference 16 -->
+
+                <li id="ref-16">
+
+                    Busner J, Targum SD. The Clinical Global Impressions Scale. Psychiatry Edgmont. 2007 Jul;4(7):28–37.
+
+                    PubMed PMID:
+                    <a href="https://pubmed.ncbi.nlm.nih.gov/20526405/"
+                       target="_blank"
+                       rel="noopener noreferrer">20526405</a>;
+
+                    PubMed Central PMCID:
+                    <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2880930/"
+                       target="_blank"
+                       rel="noopener noreferrer">PMC2880930</a>.
+
+                </li>
+
+            </ol>
+
+        </section>
+
+
+        <!-- Previous page and return to homepage -->
+
+        <div class="page-navigation">
+
+            <a class="page-nav-link"
+               href="conclusion.html">
+
+                <span class="page-nav-label">
+                    &larr; Previous
+                </span>
+
+                <strong>Conclusion &amp; Future Directions</strong>
+
+            </a>
+
+            <a class="page-nav-link next-page"
+               href="index.html">
+
+                <span class="page-nav-label">
+                    Return to &rarr;
+                </span>
+
+                <strong>Home</strong>
+
+            </a>
+
+        </div>
 
     </main>
+
+
+    <!-- Website footer -->
+
+    <footer>
+
+        <div class="footer-container">
+
+            <div class="footer-content">
+
+
+                <!-- Project information -->
+
+                <div class="footer-project">
+
+                    <div class="footer-label">
+                        BIOCHEM 3D03 | My Way Project
+                    </div>
+
+                    <h2 class="footer-title">
+                        Ketogenic Metabolic Bypass in PDCD
+                    </h2>
+
+                    <p>
+                        Department of Biochemistry and Biomedical Sciences
+                    </p>
+
+                    <p>McMaster University</p>
+
+                </div>
+
+
+                <!-- Project authors -->
+
+                <div class="footer-author-section">
+
+                    <div class="footer-label">
+                        Project Authors
+                    </div>
+
+                    <ul class="footer-authors">
+
+                        <li>Benjamin Goldenberg</li>
+
+                        <li>Benjamin LeRoij</li>
+
+                        <li>Lindsay Ngo</li>
+
+                        <li>Daniel Tsay</li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <!-- Footer bottom bar -->
+
+            <div class="footer-bottom">
+
+                <p>Fall 2026 | McMaster University</p>
+
+                <div class="footer-links">
+
+                    <a href="references.html">
+                        References
+                    </a>
+
+                    <a href="#top">
+                        Back to top &uarr;
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
 
 </body>
 

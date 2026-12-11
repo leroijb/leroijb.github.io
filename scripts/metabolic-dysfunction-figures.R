@@ -1,5 +1,5 @@
 # ============================================================
-# BIOCHEM 3D03 | Our Way Project
+# BIOCHEM 3D03 | Your Way Project
 # Metabolic Dysfunction Figures
 # ============================================================
 

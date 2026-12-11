@@ -15,22 +15,18 @@
 
         .explore .topic-grid {
             display: grid;
-            grid-template-columns: repeat(6, minmax(0, 1fr));
+            grid-template-columns: repeat(2, minmax(0, 1fr));
             gap: 25px;
         }
 
         .explore .topic-grid > .topic-card {
-            grid-column: span 2;
-        }
-
-        .explore .topic-grid > .topic-card:nth-child(4),
-        .explore .topic-grid > .topic-card:nth-child(5) {
-            grid-column: span 3;
+            grid-column: span 1;
         }
 
         .explore .topic-grid > .conclusion-card {
             grid-column: 1 / -1;
         }
+
 
         /* Tablet formatting */
 
@@ -45,16 +41,12 @@
                 grid-column: span 1;
             }
 
-            .explore .topic-grid > .topic-card:nth-child(4) {
-                grid-column: span 1;
-            }
-
-            .explore .topic-grid > .topic-card:nth-child(5),
             .explore .topic-grid > .conclusion-card {
                 grid-column: 1 / -1;
             }
 
         }
+
 
         /* Mobile formatting */
 
@@ -66,8 +58,6 @@
             }
 
             .explore .topic-grid > .topic-card,
-            .explore .topic-grid > .topic-card:nth-child(4),
-            .explore .topic-grid > .topic-card:nth-child(5),
             .explore .topic-grid > .conclusion-card {
                 grid-column: 1 / -1;
             }
@@ -94,8 +84,6 @@
         <a href="metabolic-dysfunction.html">Metabolic Dysfunction</a>
 
         <a href="ketogenic-bypass.html">Ketogenic Bypass</a>
-
-        <a href="clinical-manifestations.html">Clinical Manifestations</a>
 
         <a href="conclusion.html">Conclusion</a>
 
@@ -752,7 +740,7 @@
                     <h3>Metabolic Dysfunction</h3>
 
                     <p>
-                        Examine changes in PDC activity, lactate and pyruvate concentrations, and downstream energy metabolism.
+                        Examine changes in PDC activity, lactate and pyruvate concentrations, and their relationship to impaired energy metabolism and clinical manifestations.
                     </p>
 
                     <span class="topic-link">
@@ -804,51 +792,6 @@
                 </a>
 
 
-                <!-- Topic 5: Clinical Manifestations -->
-
-                <a class="topic-card"
-                   href="clinical-manifestations.html">
-
-                    <div class="card-top">
-
-                        <span class="topic-icon">
-
-                            <svg viewBox="0 0 24 24"
-                                 aria-hidden="true">
-
-                                <path d="M20.8 4.6
-                                         a5.5 5.5 0 0 0-7.8 0
-                                         L12 5.7
-                                         l-1.1-1.1
-                                         a5.5 5.5 0 0 0-7.8 7.8
-                                         L12 21
-                                         l8.8-8.6
-                                         a5.5 5.5 0 0 0 0-7.8Z"/>
-
-                                <path d="M3 12h5
-                                         l2-4 3 7 2-3h6"/>
-
-                            </svg>
-
-                        </span>
-
-                        <span class="topic-number">05</span>
-
-                    </div>
-
-                    <h3>Clinical Manifestations</h3>
-
-                    <p>
-                        Explore the relationship between mutation type, residual enzyme activity, clinical onset and patient symptoms.
-                    </p>
-
-                    <span class="topic-link">
-                        Explore topic &rarr;
-                    </span>
-
-                </a>
-
-
                 <!-- Conclusion and Future Directions -->
 
                 <a class="topic-card conclusion-card"
@@ -878,7 +821,9 @@
                             Conclusion &amp; Future Directions
                         </h3>
 
-                        <!-- Description to be added -->
+                        <p>
+                            Summarize the biochemical and clinical evidence supporting ketogenic metabolic bypass in PDCD and explore future directions in individualized treatment and metabolic biomarkers.
+                        </p>
 
                     </div>
 

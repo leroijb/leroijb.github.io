@@ -11,6 +11,29 @@
 
     <style>
 
+        /* Vancouver-style superscript citations */
+
+        sup.citation {
+            font-size: 0.75em;
+            font-weight: 600;
+            vertical-align: super;
+            line-height: 0;
+            margin-left: 1px;
+        }
+
+        sup.citation a {
+            color: #287E78;
+            text-decoration: none;
+        }
+
+        sup.citation a:hover {
+            color: #153D4B;
+            text-decoration: underline;
+        }
+
+
+        /* Main content sections */
+
         .content-section {
             background: #FFFFFF;
             border: 1px solid #DCE5E8;
@@ -41,6 +64,9 @@
             margin: 0 0 20px;
         }
 
+
+        /* Scientific figures */
+
         .scientific-figure {
             margin: 35px auto 0;
         }
@@ -55,14 +81,34 @@
             height: auto;
         }
 
-        .figure-caption {
+
+        /* Scientific figure captions */
+
+        .scientific-figure > figcaption.figure-caption {
+            display: block;
+            width: 100%;
+            box-sizing: border-box;
+            margin: 12px 0 0;
+            padding: 12px 0 0;
             border-top: 1px solid #DCE5E8;
-            margin-top: 25px;
-            padding-top: 20px;
+            background: transparent;
             color: #52636C;
-            font-size: 14px;
-            line-height: 1.7;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 13px;
+            font-weight: 400;
+            font-style: normal;
+            line-height: 1.65;
+            text-align: left;
         }
+
+        .scientific-figure > figcaption.figure-caption strong {
+            color: #102B38;
+            font-size: inherit;
+            font-weight: 700;
+        }
+
+
+        /* Previous and next page navigation */
 
         .page-navigation {
             display: grid;
@@ -97,6 +143,9 @@
             text-align: right;
         }
 
+
+        /* Mobile formatting */
+
         @media (max-width: 600px) {
 
             .content-section {
@@ -115,8 +164,9 @@
                 margin-top: 25px;
             }
 
-            .figure-caption {
-                font-size: 13px;
+            .scientific-figure > figcaption.figure-caption {
+                font-size: 12px;
+                line-height: 1.6;
             }
 
             .page-navigation {
@@ -201,13 +251,14 @@
             <div class="section-divider"></div>
 
             <p>
-                In the cytosol, glucose is broken down through glycolysis into two molecules of pyruvate, yielding 2 net ATP per glucose. Pyruvate then enters into the mitochondrial matrix through the mitochondrial pyruvate carrier. Once in the matrix, pyruvate dehydrogenase (PDH) irreversibly converts pyruvate and NAD+ into acetyl-CoA, NADH, and CO2. Acetyl-CoA then enters the tricarboxylic acid (TCA) cycle, where NADH and FADH2 are produced, and subsequently used to generate the proton gradient necessary for oxidative phosphorylation. PDH serves as a bridge between glycolytic metabolism in the cytosol, and the TCA cycle and oxidative phosphorylation. Since acetyl-CoA cannot be converted back to pyruvate, PDH is tightly regulated, with activity matched to cellular energy state. It is also rapidly controlled through reversible phosphorylation, inactivated via phosphorylation by PDH kinase (e.g. during fasting to save pyruvate for gluconeogenesis), and reactivated via dephosphorylation by PDH phosphatase.
+                In the cytosol, glucose is broken down through glycolysis into two molecules of pyruvate, yielding 2 net ATP per glucose. Pyruvate then enters into the mitochondrial matrix through the mitochondrial pyruvate carrier. Once in the matrix, pyruvate dehydrogenase (PDH) irreversibly converts pyruvate and NAD+ into acetyl-CoA, NADH, and CO2. Acetyl-CoA then enters the tricarboxylic acid (TCA) cycle, where NADH and FADH2 are produced, and subsequently used to generate the proton gradient necessary for oxidative phosphorylation.<sup class="citation"><a href="references.html#ref-2" aria-label="Reference 2">2</a></sup> PDH serves as a bridge between glycolytic metabolism in the cytosol, and the TCA cycle and oxidative phosphorylation. Since acetyl-CoA cannot be converted back to pyruvate, PDH is tightly regulated, with activity matched to cellular energy state. It is also rapidly controlled through reversible phosphorylation, inactivated via phosphorylation by PDH kinase (e.g. during fasting to save pyruvate for gluconeogenesis), and reactivated via dephosphorylation by PDH phosphatase.<sup class="citation"><a href="references.html#ref-2" aria-label="Reference 2">2</a></sup>
             </p>
 
 
-            <!-- Figure: Normal glucose oxidation -->
+            <!-- Figure 1: Normal glucose oxidation -->
 
-            <figure class="scientific-figure wide-figure pathway-diagram">
+            <figure class="scientific-figure wide-figure pathway-diagram"
+                    aria-labelledby="figure-1-caption">
 
                 <svg viewBox="0 0 620 660"
                      xmlns="http://www.w3.org/2000/svg"
@@ -265,9 +316,7 @@
                           font-weight="bold"
                           text-anchor="middle"
                           fill="#102B38">
-
                         Normal Glucose Oxidation
-
                     </text>
 
 
@@ -390,9 +439,7 @@
                           font-weight="bold"
                           text-anchor="middle"
                           fill="#263B45">
-
                         PDC
-
                     </text>
 
                     <text x="310" y="345"
@@ -400,9 +447,7 @@
                           font-size="12"
                           text-anchor="middle"
                           fill="#287E78">
-
                         Normal activity
-
                     </text>
 
 
@@ -418,18 +463,14 @@
                           font-family="Arial"
                           font-size="12"
                           fill="#287E78">
-
                         NADH + CO₂
-
                     </text>
 
                     <text x="325" y="391"
                           font-family="Arial"
                           font-size="11"
                           fill="#647984">
-
                         Oxidative decarboxylation
-
                     </text>
 
 
@@ -508,9 +549,7 @@
                           font-weight="bold"
                           text-anchor="middle"
                           fill="#FFFFFF">
-
                         ATP Production
-
                     </text>
 
                 </svg>
@@ -539,12 +578,13 @@
                 </div>
 
 
-                <!-- Figure caption placeholder -->
+                <!-- Figure 1 caption -->
 
-                <figcaption class="figure-caption">
+                <figcaption class="figure-caption"
+                            id="figure-1-caption">
 
-                    <strong>Figure placeholder.</strong>
-                    Caption and source to be added.
+                    <strong>Figure 1.</strong>
+                    Normal aerobic glucose metabolism. Glucose-derived pyruvate is converted into acetyl-CoA by the pyruvate dehydrogenase complex, supporting TCA cycle activity and ATP production through oxidative phosphorylation.<sup class="citation"><a href="references.html#ref-2" aria-label="Reference 2">2</a></sup>
 
                 </figcaption>
 
@@ -568,13 +608,14 @@
             <div class="section-divider"></div>
 
             <p>
-                PDCD activity is reduced due to one of many possible mutations, with the most common being the X-linked mutation PDHA1 affecting the <i>E1α </i>subunit <span class="citation">(gray)</span>. Defective PDC blocks mitochondrial conversion of pyruvate to acetyl-CoA, starving the TCA cycle of carbon input and sharply reducing NADH/FADH2 production and delivery to the electron transport chain (ETC). This forces the cell to rely on low yield glycolysis for energy (providing only 2 ATP per glucose), leading to high consumption of cytosolic NAD+. To prevent glycolysis from stalling due to lack of NAD+, lactate dehydrogenase (LDH) rapidly reduces accumulating pyruvate to lactate, while oxidizing NADH back to NAD+ <span class="citation">(gray)</span>. This allows glycolysis to continue, but causes massive lactate and proton accumulation, leading to lactic acidosis <span class="citation">(gray)</span>. This process provides limited energy, but far less than complete aerobic oxidation of glucose (2 ATP vs. theoretical yield of 38 ATP) <span class="citation">(find source for ATP numbers)</span>.
+                PDCD activity is reduced due to one of many possible mutations, with the most common being the X-linked mutation PDHA1 affecting the <i>E1α </i>subunit.<sup class="citation"><a href="references.html#ref-2" aria-label="Reference 2">2</a></sup> Defective PDC blocks mitochondrial conversion of pyruvate to acetyl-CoA, starving the TCA cycle of carbon input and sharply reducing NADH/FADH2 production and delivery to the electron transport chain (ETC). This forces the cell to rely on low yield glycolysis for energy (providing only 2 ATP per glucose), leading to high consumption of cytosolic NAD+.<sup class="citation"><a href="references.html#ref-2" aria-label="Reference 2">2</a></sup> To prevent glycolysis from stalling due to lack of NAD+, lactate dehydrogenase (LDH) rapidly reduces accumulating pyruvate to lactate, while oxidizing NADH back to NAD+. This allows glycolysis to continue, but causes massive lactate and proton accumulation, leading to lactic acidosis.<sup class="citation"><a href="references.html#ref-2" aria-label="Reference 2">2</a></sup> This process provides limited energy, but far less than complete aerobic oxidation of glucose (2 ATP vs. theoretical yield of 38 ATP).<sup class="citation"><a href="references.html#ref-5" aria-label="Reference 5">5</a></sup>
             </p>
 
 
-            <!-- Figure: Impaired glucose oxidation -->
+            <!-- Figure 2: Impaired glucose oxidation -->
 
-            <figure class="scientific-figure wide-figure pathway-diagram">
+            <figure class="scientific-figure wide-figure pathway-diagram"
+                    aria-labelledby="figure-2-caption">
 
                 <svg viewBox="0 0 620 660"
                      xmlns="http://www.w3.org/2000/svg"
@@ -633,9 +674,7 @@
                           font-weight="bold"
                           text-anchor="middle"
                           fill="#102B38">
-
                         Impaired Glucose Oxidation in PDCD
-
                     </text>
 
 
@@ -749,9 +788,7 @@
                           font-weight="bold"
                           text-anchor="middle"
                           fill="#A44343">
-
                         Lactate ↑
-
                     </text>
 
 
@@ -768,9 +805,7 @@
                           font-size="12"
                           text-anchor="middle"
                           fill="#A44343">
-
                         LDH
-
                     </text>
 
                     <text x="180" y="155"
@@ -778,9 +813,7 @@
                           font-size="10"
                           text-anchor="middle"
                           fill="#A44343">
-
                         NADH → NAD⁺
-
                     </text>
 
 
@@ -808,9 +841,7 @@
                           font-weight="bold"
                           text-anchor="middle"
                           fill="#A44343">
-
                         Defective PDC
-
                     </text>
 
                     <text x="310" y="345"
@@ -818,9 +849,7 @@
                           font-size="12"
                           text-anchor="middle"
                           fill="#A44343">
-
                         Reduced activity
-
                     </text>
 
 
@@ -846,18 +875,14 @@
                           font-family="Arial"
                           font-size="12"
                           fill="#A44343">
-
                         Reduced pyruvate oxidation
-
                     </text>
 
                     <text x="335" y="392"
                           font-family="Arial"
                           font-size="11"
                           fill="#A44343">
-
                         Reduced NADH production
-
                     </text>
 
 
@@ -884,15 +909,11 @@
                        fill="#52636C">
 
                         <text x="310" y="425">
-
                             Acetyl-CoA ↓
-
                         </text>
 
                         <text x="310" y="500">
-
                             TCA Cycle Flux ↓
-
                         </text>
 
                     </g>
@@ -920,21 +941,15 @@
                        fill="#647984">
 
                         <text x="325" y="538">
-
                             Reduced NADH / FADH₂
-
                         </text>
 
                         <text x="325" y="554">
-
                             Reduced electron transport
-
                         </text>
 
                         <text x="325" y="570">
-
                             Reduced oxidative phosphorylation
-
                         </text>
 
                     </g>
@@ -955,9 +970,7 @@
                           font-weight="bold"
                           text-anchor="middle"
                           fill="#A44343">
-
                         ATP Production ↓
-
                     </text>
 
                 </svg>
@@ -986,12 +999,13 @@
                 </div>
 
 
-                <!-- Figure caption placeholder -->
+                <!-- Figure 2 caption -->
 
-                <figcaption class="figure-caption">
+                <figcaption class="figure-caption"
+                            id="figure-2-caption">
 
-                    <strong>Figure placeholder.</strong>
-                    Caption and source to be added.
+                    <strong>Figure 2.</strong>
+                    Impaired aerobic glucose metabolism in PDCD. Reduced pyruvate dehydrogenase complex activity limits acetyl-CoA production, decreasing mitochondrial ATP synthesis and promoting the conversion of accumulated pyruvate to lactate.<sup class="citation"><a href="references.html#ref-2" aria-label="Reference 2">2</a></sup>
 
                 </figcaption>
 
